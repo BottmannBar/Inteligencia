@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-11-28T18:15:46.525742+00:00",
+  "coletado_em": "2026-11-29T03:04:05.534074+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
@@ -50,6 +50,22 @@
       "data_iso": "2026-11-25T09:04:16+00:00"
     },
     {
+      "titulo": "Petróleo cai e caminha para terceira semana consecutiva de perdas - BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVkg1dzBvWC1uRkZsVm5jS0RYd3hzSzJoVnYyeVNfWE5UeFFUcElGWkRQMzIzWXZtd1lGQmQxWGtUS09Sel80aU9nb1p5cV9Udjc2Y2dGSkRvQW1VNVBkbjFrQlF0SDFvcjNuWG1USEhNXzQ4bTQ1eE9faDY4UnRVR0h3Z09UZS04ME50cGRucDdQYWUtR0J0NWdqMHZXSUhuWGc?oc=5",
+      "categoria": "Commodities",
+      "fonte": "BPMoney",
+      "data_publicacao": "20/11/2026",
+      "data_iso": "2026-11-20T16:01:00+00:00"
+    },
+    {
+      "titulo": "EWZ cai em dia de feriado no Brasil; veja como operam as ações brasileiras no exterior - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUmlRVGk0a1MzU2tVc0tWSHYzeXhUS0FScW5mdUhZTVNtWnhGQjFEQUY0MUQ3MzQxSEFzNFRudkd0NWFLUnZ4X3NmNEx4SFVSMHplMHhkNjItRjNseEFaUmgwM0ttb0VibHZLMVpyYzc2Zk5PTkpBZUVwdllsbDhVc21IaWhQZ3g4bGd3QlVFakZfam5TQ0JjYkNuNG1UZGtkdXFzTlVrd2gxSHFraXRLTEt2ZUQwLWVDRmVpODd3?oc=5",
+      "categoria": "Ações",
+      "fonte": "Money Times",
+      "data_publicacao": "20/11/2026",
+      "data_iso": "2026-11-20T08:00:00+00:00"
+    },
+    {
       "titulo": "Ibovespa abre as portas para empresas 'made in Brazil' listadas nos EUA; veja quais podem entrar no índice - Seu Dinheiro",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZVpMLUdXT0EzdkxZcnRVRnVZQ00zVFZjS0RyVTF1RFEzT3lFeVQxT2pQeU5HdTNmdFZRN0VQdXk2V0VIOXZGZ0NtSjE2djR3Z3lIR3RXbm1UOU84MnBRWUI5d1lIVjBfRzVxSjNzWjJzQmkyUjFubzYyZ3ZGY3VmSUppcVFMcEZ6YzRCem5MNFI5UmRXNnZUS01jU1VYaTFKWnZzeFMyZnI2WGNkNGNNem56Y1pnWlVwa29jRlp5SzRaajByVU1yLXI5eFVKWFdJenhB?oc=5",
       "categoria": "Ações",
@@ -72,14 +88,6 @@
       "fonte": "InfoMoney",
       "data_publicacao": "17/11/2026",
       "data_iso": "2026-11-17T08:00:00+00:00"
-    },
-    {
-      "titulo": "B3 amplia horário de negociação a partir desta terça (3); veja o que muda - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWlRlam94QjN2NnJjVXREYjluMXZrNWY3dndSbkktQkdKdVF4MlpJMWZQbFdyd1N4LUdjemZBYURGZEN0c1ZITlRZYTZ4dDBJZ1lHMkdQcmFscC13VDRESXhKTjVJdjVPdEhiWS0yM2tFNXlobnBkUktWZUFKWnBQdlNZQ2lCWE4tdjhOZnRNWmU1UGdCVVkyMjNoNlBUSU81WW1idXdUbS1jZVdZNEE?oc=5",
-      "categoria": "Ações",
-      "fonte": "Money Times",
-      "data_publicacao": "03/11/2026",
-      "data_iso": "2026-11-03T08:00:00+00:00"
     },
     {
       "titulo": "Empresas perdem R$ 948,8 bilhões em valor de mercado em uma semana - Poder360",
@@ -114,12 +122,12 @@
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
     {
-      "titulo": "Entenda o Circuit Breaker, acionado pela 24ª vez na Bolsa brasileira - UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeWRHWWw4aTdrTlZzQkVETUp2czZkQ0RuYU53VHZYSF9UdWFQXzlzYzk1XzJJMGNidWk0Q0NPbjlLYWR2QkxoUk5NT0d5cU5qNER6dHdEZEw5cEkxaWE0WFIzVURLMXl1UHF6Z3l4YXl5VTJqemFSUUFNRUJSWDIzZGJmOHBuUVdTV29lSENPRkJVLWI0ZWJFcThFZw?oc=5",
-      "categoria": "Ações",
-      "fonte": "UOL Economia",
-      "data_publicacao": "26/10/2026",
-      "data_iso": "2026-10-26T07:00:00+00:00"
+      "titulo": "Brasil começa a procurar dinheiro na China, o que muda para as empresas? - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPczJoZnpUWHNUQ1M4dWNnM09PT293Rnc3YlpleHNYRHhocEhfZ21xVVNZb3huVHdrRWEtRVJFaDhRODE4QTExVGRzVHJIVTA0OWhNU1FHY1ZrMl9CRjVsTUdQX2JSVVJfR2w0azVabHZOTmt0TGRvcWtqYjVsNXRVeTZnRjF5eDdFdVV4amtWalluQnVyTU1qZ1pLMVd4SlVuNXU2MTdtLXp3YnRJYlZEeVdYSUpCOXlKc2huanV5RlJ3X2hlUnVMOVozaG95YTVnWnhQYjZtZGRPQQ?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "CNN Brasil",
+      "data_publicacao": "23/10/2026",
+      "data_iso": "2026-10-23T07:00:00+00:00"
     },
     {
       "titulo": "Agenda de dividendos dos FIIs: confira os fundos que pagam nesta terceira semana de outubro - Bora Investir",
@@ -130,12 +138,28 @@
       "data_iso": "2026-10-19T07:00:00+00:00"
     },
     {
+      "titulo": "China rebate críticas internacionais e nega depreciação competitiva do yuan - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOE9xMmFfOVRzZ1pCSEptWlpXSGRuYm9kMFdMbGl5cHUyeWNJcmZvUUtpNlBSQnpQaUJhOExLZmZUVVdFYi10SUFtalZpbEhneTlDbUJSZ1FjcDlUQVpocHIwZTRoNjBWRTF4bWRncUw5NU1PNlE1ZTI2ZVI3YjlVNGVmYU9YVmNxMDN0Mk9FdmRhdVMxOEk0eF9UYzR6clNncGtTcUszVU85Z2hXT2pVejJva0ZTejBVOWp2VVk4VWY1dnpzUURQQ1BGbDVIWkk?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "CNN Brasil",
+      "data_publicacao": "08/10/2026",
+      "data_iso": "2026-10-08T07:00:00+00:00"
+    },
+    {
       "titulo": "FIIs em garantia e termo ampliam opções ao investidor - Bora Investir",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbE42R3pNQmIxejU5ZmZSVVlPRFhQMjhwQW0yRVdGSzV3Y1RkSE5jc3JfVFBCVDUzcWVuUWs3SllzUUtodkxucnktQjlJUWZ1Uk56WHJwazRzOHdDTGdMNWFnNGtGd1NJbEp3dFU5a3BHTW5WR0l5YzBJQU5ua3VRQWVOTlYtM1JwdkhzcVpsOVlTRVB5Z2diRkhQRlo4Ny02RFpQS1pQM1pwZjQ4MFZmY1hBMVZKeEhjYkhOUGE3YzBucnhHLXg4QXEwNTNtSnZaQk9YcUt5UUN1VWM?oc=5",
       "categoria": "FIIs",
       "fonte": "Bora Investir",
       "data_publicacao": "06/10/2026",
       "data_iso": "2026-10-06T07:00:00+00:00"
+    },
+    {
+      "titulo": "Ibovespa supera 200 mil pontos pela primeira vez após 1º turno das eleições - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdkgxRmZFMThQUmdmSjBOYlkwOW1INEw2RGd5M1Zuc1BSay1sRVVyR1phdkhvN0xKLXpQbkZtYW50YXl3YnhKeVNzNUgwY1RIZjJjb1JlREVkRkJRUTF4YWxOX2FuMzZlaERBQXo5WEFYUFZfVWVMUXB0QXd5ZWdkSTFFTFlBTjBUcXY5d1dZZWtienp0YWp0ajRvQWpsTjFoT3VWOEZrN0dLdDcxQ0IzTVZFSjlLNVBjbkxUT3o4ZktqeHIt?oc=5",
+      "categoria": "Ações",
+      "fonte": "UOL Economia",
+      "data_publicacao": "05/10/2026",
+      "data_iso": "2026-10-05T07:00:00+00:00"
     },
     {
       "titulo": "Comprar hoje e pagar depois: entenda como funciona a operação a termo de FIIs pela B3 - InfoMoney",
@@ -168,6 +192,14 @@
       "fonte": "Notícias Agrícolas",
       "data_publicacao": "17/09/2026",
       "data_iso": "2026-09-17T07:00:00+00:00"
+    },
+    {
+      "titulo": "Tempo real: Ibovespa cai aos 185 mil pontos com exterior e cenário político; dólar sobe - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBscDg0c0dTb0FkdmY3R0tWMGR5Sl9WNG1HQTJvSlY1aUdsaVVrWjdwcUFlWE8yV3gtellHV2JWT1RPWEVSTDl6YnVhNzh4OUN0bF9ZZnhxWVpvTE8yVjhhZG41enlSclRTOGlB?oc=5",
+      "categoria": "Commodities",
+      "fonte": "Money Times",
+      "data_publicacao": "14/09/2026",
+      "data_iso": "2026-09-14T07:00:00+00:00"
     },
     {
       "titulo": "Quais empresas movem a B3? Conheça as principais ações e setores da bolsa de valores do Brasil - ADVFN",
@@ -274,10 +306,10 @@
       "data_iso": "2026-03-16T07:00:00+00:00"
     },
     {
-      "titulo": "Irã é principal comprador de milho brasileiro; Como conflito impacta commodities? - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMEExbV9NSlc2NVBOeC1xMzF5Z0F5S2lWOTN2MzB6TzQwZ00tM0tTTnpHNUZmdWM4b3JKOEIxVG5FczNtUnVXRmhuek5BeWJEQU9pTDFGRnJ0WnF3dmRGaTZiQ2ZlRzdHakROMHo3dzd0WnM4eV9uU0VRZ1JvZkZEX2tEalEwQnltZ01FM1pyUEtXeGU4Nkg0X0sxaG5Yc2lnNGhfenhfV2xZSDA1RjExSENtMEhQREZsMVHSAb8BQVVfeXFMTzBPSk5LQl9zSmVLVlozaTA2aXVCX3RBZDF4YkEtMEZDekVZclI5SmppbDZ0RUhaUmdocDlJZ2JYNE1mdlNjQmNtSTBTV0IzMVd6dUQyWVN5ZHVyZnJBRS01YkN3cEk4dXdTODhlUThMRjNDX2FpSm42cjduRDhjVlJBLXZoaC1hdzQ4bUlhTG5GY0hpcFJoS1ZCQTNRN1ZROTBCeDJTdFJPeVpVV01fTlFhTXlKUHJPVS1aRzdHNzg?oc=5",
+      "titulo": "Guerra no Oriente Médio aumenta busca de investidores por ativos seguros - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMFNzbGxWbjV3UnQweFg5OHdVZ0kxb19DMWwwcHVYRWdLWFFWSkZoTl93Y18ybGYwR0g4ZVJiNkRtMHdHOVYtYmd3OExWaVBMdVlOckhfaVI4QmlBOGkycHIwM1I3cmROUjBYeHJvSGhaWWJQQzh3YkpJOW83SmhZN25TZlpDOUVIOXJKa25ZQ1BiNTZhOVZaU2psVURWdHVEVEU4X0prcmozLTVCa2t4dUhvdXZ6XzNjWEV0bnE2VkRBbVAzbzRCVQ?oc=5",
       "categoria": "Commodities",
-      "fonte": "InfoMoney",
+      "fonte": "UOL Economia",
       "data_publicacao": "03/03/2026",
       "data_iso": "2026-03-03T08:00:00+00:00"
     },
@@ -288,6 +320,14 @@
       "fonte": "ISTOÉ DINHEIRO",
       "data_publicacao": "03/03/2026",
       "data_iso": "2026-03-03T08:00:00+00:00"
+    },
+    {
+      "titulo": "Como commodities agrícolas são afetadas pela escalada do conflito no Oriente Médio? - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOEpibFd2WHBuMTZoMDdFb1ByS3FjV2pGQWxCbXFZRnRucUwxdG1rbmxrdjVLbVhrSFFzeV8wNGJadmRxTjJ6WVpEU2lnUWkyUnB5VGc0WGdOd3lTR0RNV29wSkFIWW5iYThVMFBXWWlHanp0ekM4bk9TOFQ2dndWVnR5WW1rMTVELUM2eWNaM3FEbVRvMkRjUU5IRFdGc3BPLUZ6Qm4zanM3QXpvbTZjREtyQmpyRDhMQW9RYTJR0gHDAUFVX3lxTE53TVVqSnVDV3daYTRINTJ5RlFxcEJZM1Mwc3AyZkwxTlNVQzR6dzQwSU5GX3k2X0JnVFFNLWtiX21Ua21icG1XcTA2SE1oT2IwbEMyV1RheE5famd3V3Fmam1rR3BDSWZSZ1loTVpzZjB6T3dPakY0YzdTaEtHR3dBaFdseTY3SnZHdTJZaGQ2NXY4UzEtdmo3R0tCeFJEejNBSjFMUFZWRmY5V0tKQjZGMFczR0xndzlON2N6VWpuYkRkZw?oc=5",
+      "categoria": "Commodities",
+      "fonte": "InfoMoney",
+      "data_publicacao": "02/03/2026",
+      "data_iso": "2026-03-02T08:00:00+00:00"
     },
     {
       "titulo": "FIIs Atingem R$ 200 Bi e B3 Prepara Nova Fase com Derivativos - Forbes Brasil",
@@ -322,20 +362,12 @@
       "data_iso": "2025-05-01T07:00:00+00:00"
     },
     {
-      "titulo": "Como investir em commodities no mercado internacional? - Exame",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmtBTVJSYTVMY1RzckExRGZmTXY4dkRYek1jNWdOUnJjYlhpSTVDX3lsc29DRjB6a0NFTFF1LXQydGVvVlNfa0FIUVptWGVNWUtfRGV2cXNRVDMyZjQ4eWlEQ1hCRmlFd3FPRGVnR1p4c3RGTXlaRi1yR3VKUkJTb1M5SjRmejhEVUE1ZlphU0NTZ2xPR3VTSg?oc=5",
-      "categoria": "Commodities",
-      "fonte": "Exame",
-      "data_publicacao": "25/09/2024",
-      "data_iso": "2024-09-25T07:00:00+00:00"
-    },
-    {
-      "titulo": "6 ETFs para quem quer investir em commodities - Bora Investir",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX3ZkQ0VQVHVPa0RzSlF4TjlUT3IyaURaQTdGNmlvMjBwc29CdXZOQW56cGVqaUtYR2syRlh6SzBjR09NRGtqSlVWR1lXQnU4SkdLTUNFeWFvSmIwcDBoN1VPbzVPSkctdnk4UHJ4QmNsYUdQcndlX09QMjNwRFZ1SEFJRE82SG9COWhGYVpnNzFLZ2dySTMyVkdJdFhpUU9JanJnREJ6WW5pZHVHb3dQazh1ejhTU1VCTDRacEd4cnBjMjhtS0E?oc=5",
-      "categoria": "Commodities",
-      "fonte": "Bora Investir",
-      "data_publicacao": "04/06/2024",
-      "data_iso": "2024-06-04T07:00:00+00:00"
+      "titulo": "Dólar: por que alguns países acusam moeda de ser uma arma dos EUA - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51Y1E5WE9oSnliTzJTYkQ2aHZzWHZKZHdxMVRIMjUwS1FDTmg0RlZfUFZjc0NoN2VBMjk0Y0phazAxcW9xcGl4b1ZoYXdfY1MwVXFfMUtwcUJ4elRlYi1sS0t30gFnQVVfeXFMT01tSTRCaDByT0hBdVB6d2Uxd3hURU5VTmF6Rl9aOFBTMDc2TFFiSDNIWkNMSnU0b0RPSHphZjFnLWJmUS1sX1lZNk9ZbjJZV0I3MlJXVEVqOUliQVJkR0pKNUxtWDRXWQ?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "BBC",
+      "data_publicacao": "13/10/2023",
+      "data_iso": "2023-10-13T07:00:00+00:00"
     },
     {
       "titulo": "Comércio Brasil-China faz primeira transação em moedas nacionais, sem o dólar - Gazeta do Povo",
@@ -354,20 +386,20 @@
       "data_iso": "2023-06-07T07:00:00+00:00"
     },
     {
-      "titulo": "Operações comerciais entre Brasil e China sem uso de dólar devem ter início em julho - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUVBDRDZyOGtDS0MyZHRWc2FvRFI5MHRrZEZTcWVMOFR5ZGlKdzM5X2hjOVZHMmZiQkFJcG9rTHZuWURMMnpsSERzMEpyVU03d19qYjZ2a1hydjZhSkxPMlZHU2xpSVZSRWxiYXUxRUxJQU1JTWJNdFdXRGlHdmhkZVo2NFBKSlVVT2MzS1RrUF93bzh4dWlfaGE4Vkl5MUZfdlVtelk2c3RLQUp1Si1lYXAwZnh0YTJYWVFyOThiMXRydkJOVkludE0wbmhQQVkzSFdr?oc=5",
+      "titulo": "Brasil e China avançam em acordo para comércio sem o uso do dólar - Exame",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV25FT2Roa0VFTlBRWWVacklldEVNT2N1UHItT1JoVVd0UkhrV0UyS1JWeGpfTDBqVWZTbHlRRkxuYVAzVWdiZ0xVOW1BLVRORzNEUDViSWVDdHlaYl9mZ01BX0NjcnI1Zm5iRm9mTXZObGdsVzhaaXhCRXpjV3QtaHlDOXp6NGV2MTZudGU5RjdVU0cteWNpWg?oc=5",
       "categoria": "Câmbio",
-      "fonte": "CNN Brasil",
-      "data_publicacao": "03/04/2023",
-      "data_iso": "2023-04-03T07:00:00+00:00"
+      "fonte": "Exame",
+      "data_publicacao": "30/03/2023",
+      "data_iso": "2023-03-30T07:00:00+00:00"
     },
     {
-      "titulo": "A exposição a commodities dentro dos fundos multimercados - XP Investimentos",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdmxyMC11b0I4Vl9wQmpvbExkNFJ0Tld1YnE5N0Zwc3FIZTBDaHJHYmFNdk5pRVljTGJHX0JTRTlWY2ZiNl9QSElnUVdQWWluYU50STlxcHZjRkFlMHlCQzhZSFA4VVFfMzdDVlpRNzV4MUlnWWY2aVg5TFExY0RwMzFidWNLakdKTTRhR3dnenJBQ1BwYTNWSHBtdzAtTFlJeUdkWjNUNG1vQkNWeFZUUHFNMWlRdjdoWWllMGdn?oc=5",
-      "categoria": "Commodities",
-      "fonte": "XP Investimentos",
-      "data_publicacao": "24/10/2021",
-      "data_iso": "2021-10-24T20:35:23+00:00"
+      "titulo": "China desafia Trump, afunda o yuan e desencadeia o medo de guerra cambial - El País Brasil",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQjRnem5MX2ZRNk03eVNPcjBCWE8zTnRqdHZkU3NXcHlEdFliemlzb3BWb3pUZEkyZkR1aUFONC1mQVFpRXdjTlBSSnRhSmNVcVVXUVhSMDdrOWRvemNKVHZ3b2oxVjFhbkZWalM4YzZycW9hTEpWX2dMUk9LbVlHatIBlAFBVV95cUxQRXVodUY3NVQyclhOQmNsQVNOaHplMjlUaG9tcFlPOW9PeW1JVTdmMThaUTVDMmYyR3hhM3FqazRRV0pTTWJ2cXZ1T2hfSEs3Q3Nlem5EQXpQMUFVWmc1VlZkOW93YWczdV9YYTVialhvTFZpTl92UURPeF91WXM1OWlfZnpjMWxCWGdtYzQwYnJmN2pp?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "El País Brasil",
+      "data_publicacao": "05/08/2019",
+      "data_iso": "2019-08-05T07:00:00+00:00"
     },
     {
       "titulo": "Cotações: Câmbio, conversor de moedas, bolsas e índices - UOL Economia",
@@ -376,14 +408,6 @@
       "fonte": "UOL Economia",
       "data_publicacao": "30/08/2016",
       "data_iso": "2016-08-30T23:42:51+00:00"
-    },
-    {
-      "titulo": "Dólar Comercial: Cotação de Hoje, Gráficos e tabelas - UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Rd0ZoR0dwUFFCTjdUZUk0NjMxNWQtSlhqSTRHeEdGaHFYSzd3YWJLMlNUR04tT180T3hsNnd6TUFOZ21pazZwTHVYeE0ySkh6LTN1RnRaRQ?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "UOL Economia",
-      "data_publicacao": "24/08/2016",
-      "data_iso": "2016-08-24T11:05:05+00:00"
     },
     {
       "titulo": "Por que a China desvaloriza sua moeda? Há duas grandes razões - O GLOBO",
