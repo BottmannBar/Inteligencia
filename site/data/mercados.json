@@ -1,22 +1,22 @@
 {
-  "coletado_em": "2026-12-02T08:02:37.551681+00:00",
+  "coletado_em": "2026-12-03T12:40:21.601791+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
-      "venda": 5.5686,
-      "data": "01/12/2026",
-      "data_iso": "2026-12-01",
-      "variacao_pct": 0.333,
+      "venda": 5.5912,
+      "data": "02/12/2026",
+      "data_iso": "2026-12-02",
+      "variacao_pct": 0.406,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
     },
     "EUR": {
       "codigo": "EUR",
-      "venda": 6.0553,
-      "data": "01/12/2026",
-      "data_iso": "2026-12-01",
-      "variacao_pct": 0.268,
+      "venda": 6.0698,
+      "data": "02/12/2026",
+      "data_iso": "2026-12-02",
+      "variacao_pct": 0.239,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
@@ -33,14 +33,6 @@
     }
   },
   "noticias": [
-    {
-      "titulo": "Ibovespa terá duas novas ações em 2027, de acordo com a primeira prévia da B3; veja quais - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdlZjSEtrb3FEZXEzUHFBMFRwNERoVnllN2ZlOUVDQy1TcGVPWTdVZFhiamxPdTRZdVJMR3lmZWE5SHBqUG0tQjZJbUxuUnI5eDVVN3dGZVo5MHdNYUtLSUlCRHlZYnpYR1dpQ1pqTFU5amFhTWFRS1hMaUNsNmVYUDFtaGdFXzJuTkZVTTNDcDQzSy1tdVJwenZvMGNnWDBpX09sTGVVOHBXQXg4NkJhTjFtUVJpa1diX3duM0V3Wlc?oc=5",
-      "categoria": "Ações",
-      "fonte": "Money Times",
-      "data_publicacao": "01/12/2026",
-      "data_iso": "2026-12-01T11:12:00+00:00"
-    },
     {
       "titulo": "MXRF11 dividendos: Fundo e outros 176 FIIs anunciam rendimentos hoje (30/11) - FiiBrasil",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHlzc2dNMVJFakdUVllHQkU5TzRrUURueFBCX1BtRG1PMk9ta2hBZ0RadWJmYkhPSTdtVjRzRkl4V1ZXYzRsNmlXMnN5RU9nbmFlamJaTGo0OTZwQUVNVXBpY1pkTWVmYjdfbTh3Tk9nSjBpTFBTTGhDUnFxYnBKSFROQUFub0xL?oc=5",
@@ -66,12 +58,20 @@
       "data_iso": "2026-11-18T08:00:00+00:00"
     },
     {
-      "titulo": "Agenda de dividendos dos FIIs: confira os fundos que pagam nesta terceira semana de outubro - Bora Investir B3",
+      "titulo": "Agenda de dividendos dos FIIs: confira os fundos que pagam nesta terceira semana de outubro - Bora Investir",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQV3E1Ry0xbm1ldzFkZGFWMzdCMm5WbkJ6ODJpWWR0NWVsTmJBOFZqSi1PV3ZRaWJUZ0xRLWNRSWFtZEpvNVBjTGJpdTZJNnNjNnJ2TERiMXF0RU05QUpZTzJueFd4U1FCb2hrVUJLTnlaLTIwaF9aT2VqODRGbG5uYVhBcXpwUXVSM3czMmxFNFduM1ZwS3ZwVVNPSHluYWgxZFdWZmxGOElkTFBRQXBkZEJQUS1KNW1uZ2RKbFk4Ym9rVjQ4d1VPT0stOTlVV0FQQXNQNVo4aG5fMTVhNDg1dzF6cjZZREVuRUw4Mi1XaWt4MTJDdUdSX0dNeXdpNTFUSWtmQWZzTUZrakJp?oc=5",
       "categoria": "FIIs",
-      "fonte": "Bora Investir B3",
+      "fonte": "Bora Investir",
       "data_publicacao": "19/10/2026",
       "data_iso": "2026-10-19T07:00:00+00:00"
+    },
+    {
+      "titulo": "Ibovespa B3 sobe 0,46%, com apoio de ações de petroleiras; dólar vai a R$ 5,22 - Bora Investir",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOGZYZU8wVXpnaXMxd1lqZkY2Wi1iREtmVGZkMzZzT0pkbUQtRHFCaWNZMUY4bkxOU1F5aXZ5Q0IxNlFOSFJod2swaFJsQnNmUThlTlRNN01sYnF6Y3lBNHBIRzdQN2N1ck9OZmdFT24ySTVhbkdMaFhqLXVpT3o3WUtJVmQ1X3BRNWFyV1FtQ2p6ekJaS1dzWHNJS3ZxX1kydjZ5U3FaeUstOWp3cVJuTkR3RWV0TXVtU2VtN0h3?oc=5",
+      "categoria": "Ações",
+      "fonte": "Bora Investir",
+      "data_publicacao": "01/10/2026",
+      "data_iso": "2026-10-01T07:00:00+00:00"
     },
     {
       "titulo": "“Novo Mercado” dos FIIs? B3 revela o que vem sendo feito para melhorar governança - InfoMoney",
@@ -90,10 +90,10 @@
       "data_iso": "2026-09-17T07:00:00+00:00"
     },
     {
-      "titulo": "Ibovespa B3 sobe 1,42% e vai aos 188 mil pontos, com Petrobras e eleições no radar; dólar cai a R$ 5,10 - Bora Investir B3",
+      "titulo": "Ibovespa B3 sobe 1,42% e vai aos 188 mil pontos, com Petrobras e eleições no radar; dólar cai a R$ 5,10 - Bora Investir",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMGo5YmpRQ0JXQUU0TTE5bDRTc3pUOTZaQ0k2QmlWWHBLOXByZUtUWVhWR2Y3NFQwdnQ1VE9WOVZySG1RUmZUaHROQkQ4RmkzdHVmRHFyQmNISlJ1Z1loNGljbFJySTA2aW9CelR1Q2F5b003ampYa3lSYzZIUTJuTmRsYkZJZXd1RjRibVM3VVpsMmlqTmhUQ0hPMVdzMG84MzJoWnd0X1NwSFNySlA5RnE0Y2ZDdlJ6d2tWMGNMUWV2YkM0emk3VEk3SVBFSktmNFFVbE5uNlIzV0RlREdv?oc=5",
       "categoria": "Ações",
-      "fonte": "Bora Investir B3",
+      "fonte": "Bora Investir",
       "data_publicacao": "10/09/2026",
       "data_iso": "2026-09-10T07:00:00+00:00"
     },
@@ -112,6 +112,14 @@
       "fonte": "Acontecendo Aqui",
       "data_publicacao": "17/08/2026",
       "data_iso": "2026-08-17T07:00:00+00:00"
+    },
+    {
+      "titulo": "As 10 moedas que mais valorizaram em 2026 - Remessa Online",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTMnB3OWxLQkZ3YVl2cU9JZlVvNU42aG53UWt6MUpRWFJBdVBLeFNUS3A2OFEweFVuRlFOdGtqWkZBekxUOGtVbW01RUdKYnNrN1drTHl5V3RUdnJWQ01aNko3eVNsdXlHTy02WnFIakFSaV9ZcTRLeHNfRQ?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "Remessa Online",
+      "data_publicacao": "27/07/2026",
+      "data_iso": "2026-07-27T07:00:00+00:00"
     },
     {
       "titulo": "Quais são as commodities mais negociadas do mundo? - EBC Financial Group",
@@ -274,18 +282,10 @@
       "data_iso": "2026-01-20T08:00:00+00:00"
     },
     {
-      "titulo": "Conheça as ações que mais pagaram dividendos em 2025 - Bora Investir",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeTYxb2VlRmNQWFZQc2t6ZVRIUVhJREgtdHAxZFBGLXpHZENkSTB1OE5uMXhnb3FOVkFseTIwbERQbUptXzJQV0tZMWdBdDd2ZS1mQlFWY2J3dk5XalcxYXZzU0tPeVd0ZThubG5DMGxySk1tbnV2enh6NHZpeHE5X0c0RGJHdWQ3NWhxVXpkdm5PNTEteUZwRUxpazBZdmF4Y2lQdk5QaXNyM3hTcXVzem1EMWRvNFFNeUVzNy1jbmJpNldLVHBN?oc=5",
-      "categoria": "Ações",
-      "fonte": "Bora Investir",
-      "data_publicacao": "08/01/2026",
-      "data_iso": "2026-01-08T08:00:00+00:00"
-    },
-    {
-      "titulo": "Conheça as ações do Ibovespa B3 que mais pagaram dividendos em 2025 até agora - Bora Investir B3",
+      "titulo": "Conheça as ações do Ibovespa B3 que mais pagaram dividendos em 2025 até agora - Bora Investir",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ1V6enJ6TVk0bGQ4R2ZQUC1YMTFxdFo4bnlmTkFEMUYwY0JfeENrTFhuOFppOUt4VFZSVU5OVjdFV0hTSGJMOTUxOVQ2anFZNE01QlRidThHZnN5SlRVbjhFcTVfZDdJNFhSTlVHa2xoMENPNWtfYVMwYnlWWDhKNFhsSlFkMWtoazJidWdFYTNxbXQyV0JaeEZWMXNWTnlYRkRIZFhNUTVVUGpuODRKOEdEVjJseUs4ekJLSFVtX2xDTDN4SzU1cGZxUDNYYmhZT0FvcUtkLXpfTzYzTGc?oc=5",
       "categoria": "Ações",
-      "fonte": "Bora Investir B3",
+      "fonte": "Bora Investir",
       "data_publicacao": "18/12/2025",
       "data_iso": "2025-12-18T08:00:00+00:00"
     },
@@ -298,10 +298,10 @@
       "data_iso": "2025-11-08T08:00:00+00:00"
     },
     {
-      "titulo": "As 12 ações do Ibovespa B3 que renderam mais que o CDI nos últimos 5 anos - Bora Investir B3",
+      "titulo": "As 12 ações do Ibovespa B3 que renderam mais que o CDI nos últimos 5 anos - Bora Investir",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQS1Vua1VDYkVHQWswV3dHNjJUTHcyX19uaWVWdnNHWUw3am12Nkk1WWg3bEFqWDdhbG5Sbm53UUtrM2VxbnlQVEhlWkxvc0JxWTdxbXdJc0QwU19DSTZwa2ZyNXNoVkxkY2FYQXRlemNobzVsM0VBYi00SnM0a3M3UkVmb1c0c0ZaSy1yRW1VS1RtZV81Sk1JVEQ0UUVheU5qT244NVlldWI3RGwwWXozOU80QnNISkRvVm53b3VSV3Z6SGQtU3J5Vk9LZ1hxRUZ6RVBXU3pNSzQ1TnVHekF3OTFMRQ?oc=5",
       "categoria": "Ações",
-      "fonte": "Bora Investir B3",
+      "fonte": "Bora Investir",
       "data_publicacao": "24/10/2025",
       "data_iso": "2025-10-24T07:00:00+00:00"
     },
@@ -322,6 +322,14 @@
       "data_iso": "2024-09-25T07:00:00+00:00"
     },
     {
+      "titulo": "A volatilidade do Ibovespa está menor. O que isso significa – para o país e para seus investimentos? - Bora Investir",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaHlKQm55NXNrUGEzdlRuRW5WLWVqMFZzVnpfWEEwSk1PWTRmQmVKeHpxNnBFZ2NpVnJYQ3FIVEljUTFZd0dINjlyZ29aREJ0dldldkE0QzM0T1NuV3FRcjQzR3NqN1M5NjBFVmZ4TUlrVlVibTBnc0k0dVd0WTcxSFhlOFpXcm42aURRRkctMEdwV1pWOVhLbzZJWUhvZ2RmeENTQUZ4VG9IYlljZGFxQWxTOEpPNy04ZVVmMl9JZGFiUnFHdVBiRXRSZnJqX1lpcFJjSFdvVmZZb1BhNmc?oc=5",
+      "categoria": "Ações",
+      "fonte": "Bora Investir",
+      "data_publicacao": "17/06/2024",
+      "data_iso": "2024-06-17T07:00:00+00:00"
+    },
+    {
       "titulo": "6 ETFs para quem quer investir em commodities - Bora Investir",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX3ZkQ0VQVHVPa0RzSlF4TjlUT3IyaURaQTdGNmlvMjBwc29CdXZOQW56cGVqaUtYR2syRlh6SzBjR09NRGtqSlVWR1lXQnU4SkdLTUNFeWFvSmIwcDBoN1VPbzVPSkctdnk4UHJ4QmNsYUdQcndlX09QMjNwRFZ1SEFJRE82SG9COWhGYVpnNzFLZ2dySTMyVkdJdFhpUU9JanJnREJ6WW5pZHVHb3dQazh1ejhTU1VCTDRacEd4cnBjMjhtS0E?oc=5",
       "categoria": "Commodities",
@@ -336,6 +344,14 @@
       "fonte": "Gazeta do Povo",
       "data_publicacao": "03/10/2023",
       "data_iso": "2023-10-03T07:00:00+00:00"
+    },
+    {
+      "titulo": "Dólar? Euro? Libra? Yuan? Saiba como escolher a melhor moeda para formar uma reserva internacional - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQWZvdGhrR2VtX1dHODVodmRsa0haVGZqRHFpWjJac2VFdVV4aDhSX0RHUC1UMThocmhDNTZuSkNZSmRXY05xWDFuYzM5TnhHUW1vVzNoOWZIZnQxTU9QU29ZT3JES0Jfalo2UXJnZEpBd1JiRVl2NkRmZ3I2cTlPN0hmb3R5QWVHZEdGMWFXbFZycWt2WU5lZ1FQTl9NeE9ZeXg3OUhhX1F5SHV5YldnNmphUTFyNDFyMjR3MEdCRjJmaFVxbFVzM09tdktUUWRDMldrZdIB2gFBVV95cUxPOE56eFIybUZpcGswOHZsSUtMN09LSkZrMlN4clFHaVpJOWJlUnFWTm9ZVzhfUGVGay0tTDU3SlMwWlpoTTlkUy1aQ0ptWjlkSVJnckEyNHVjOEpLb1dZR1JMU0tDMm5PLWhkbmpySllqdEdvT29QeWpVWmxFTjdyMXNjSGpmYW94cVhvU01nbEMxRTRzc185TkxiRHdidmhkX3FYYjhvQTg5Q210VE9ibDNUWnpXOEFMdV9pOFAwUGxlVHhJMXJld1l0RG9VTUlHcV9TX29vb3ZJZw?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "InfoMoney",
+      "data_publicacao": "07/06/2023",
+      "data_iso": "2023-06-07T07:00:00+00:00"
     },
     {
       "titulo": "Operações comerciais entre Brasil e China sem uso de dólar devem ter início em julho - CNN Brasil",
@@ -362,12 +378,12 @@
       "data_iso": "2016-08-30T23:42:51+00:00"
     },
     {
-      "titulo": "Dólar Comercial: Cotação de Hoje, Gráficos e tabelas - UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Rd0ZoR0dwUFFCTjdUZUk0NjMxNWQtSlhqSTRHeEdGaHFYSzd3YWJLMlNUR04tT180T3hsNnd6TUFOZ21pazZwTHVYeE0ySkh6LTN1RnRaRQ?oc=5",
+      "titulo": "Yuan: Cotação de Hoje, Gráficos e tabelas - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6WU9vQ2JTa202WGVZMTVtQjdKMW9xVjh5cUZwZzBHSDRjeU5XRGZhYUphb29YQ045cER2bGtMb29mYVdWMlNVNEQwdTlHN3Vpa0F6eEhnN0dkVDFaQUhqY19mdEdKZw?oc=5",
       "categoria": "Câmbio",
       "fonte": "UOL Economia",
       "data_publicacao": "24/08/2016",
-      "data_iso": "2016-08-24T11:05:05+00:00"
+      "data_iso": "2016-08-24T11:03:29+00:00"
     },
     {
       "titulo": "Por que a China desvaloriza sua moeda? Há duas grandes razões - O GLOBO",
