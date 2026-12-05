@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-05T03:39:50.394459+00:00",
+  "coletado_em": "2026-12-05T18:47:46.207369+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
@@ -82,6 +82,14 @@
       "data_iso": "2026-11-17T08:00:00+00:00"
     },
     {
+      "titulo": "Ibovespa vai mudar: índice passará por segunda grande alteração em quase 60 anos - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSUhBREZ6UnMxbEtvYXdQcmJuVWxBZkY0UnVlRzZMVjVrYW13WjVvRzhBTHpuSHFZSlBxLVk1MlFLNzU4VWRvcDNNbld0ZkhYOWduWk9QUmJ4WFFtejJoeFR1dHl4ZFhFUTJHaG1DY1ZwVmplcXcySmJJVDdMYzJNT05OVGViODV2bHhkZEpkRFBBRGUxQzBtSFN5SFZsTGV3Yk5ZMkd4dXdjcno3LVVTbjF5bnoyUQ?oc=5",
+      "categoria": "Ações",
+      "fonte": "Money Times",
+      "data_publicacao": "17/11/2026",
+      "data_iso": "2026-11-17T08:00:00+00:00"
+    },
+    {
       "titulo": "Empresas perdem R$ 948,8 bilhões em valor de mercado em uma semana - Poder360",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWNBMHhyVlJMTXVJM1JRNWtuN2QzMDEzYWdIekRfblRtcWphOW1HSFRWdXk3M18tWGgtQ2RCSnlGZVp4UmJIWFJYZGhuMnFBZHpFc1RWRm43dVd0Z3pGME1Mc0hlTnVPdjJYTnR3dU5VM3BiUU5PeDVfaU9tZU5ZZFBFbVhnMjZrQ3VoZnZ6SUxadVpUclRjMU9BMllzV25MVUZV?oc=5",
       "categoria": "Ações",
@@ -102,14 +110,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmlRdHk1dHZpUkhtWE1CUURjS3FBUXpkRGhmeGg4WmZLZUxPc3cwUVJEaTExQVZ5NzNSdW00QXh4Q0hNSmhqeVZQQ0QybHVHN2RBWDVqSk9CTm5zSXZxWWhILTkzMzZDaTBTakI4YXNXd3Y0Ry1jaGhNODhjZ1hhWkt4d1hiMEFBWVVCWWt1NnliSEdIYnVJSU90TUF0TEpUSmR4WkxYYWdublk1SDV4THgwck5QZ1VzWGtTbFF4OTZmQQ?oc=5",
       "categoria": "Ações",
       "fonte": "UOL Economia",
-      "data_publicacao": "26/10/2026",
-      "data_iso": "2026-10-26T07:00:00+00:00"
-    },
-    {
-      "titulo": "Ibovespa desaba 13% após eleição, em dia de circuit breaker; dólar dispara 8% - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDA4WW8xM2FMNUpXZTEtX0U0Qlh4bVFFa3kwaEpuMUJSNVhDN3F3TFktVUJzdzZ6RGswaUJxd1hOWllGUVZsS00yeWh1SzhOUlFScjZaUkxTRGtWcS16MldJZlo2aEVyZ1Z6Unh0M1BoUlJuMHliTTlCc0ZCN3d2OWhyQ1dkbDdwQWVROVFBcw?oc=5",
-      "categoria": "Ações",
-      "fonte": "InfoMoney",
       "data_publicacao": "26/10/2026",
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
@@ -160,6 +160,14 @@
       "fonte": "InfoMoney",
       "data_publicacao": "25/09/2026",
       "data_iso": "2026-09-25T07:00:00+00:00"
+    },
+    {
+      "titulo": "FIIs: TRXF11 e GGRC11 lideram liquidez em agosto na B3 - Suno - Investimentos Inteligentes",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb21NdEdBcEY1MU5hRjBBNkVQd2dkY1ZiWEF1MnZ4VGwzcmpZbUM4bC1Kb29ZRENfcXNjNk1HalBqZEtUTDIxLWlvRVZmYTJKN2hhanhzRXlNYUpOREE3Q1JwY1pzVFNFNlR0enFqTllESHhqdFZkSEptQlNsQVhfeWJFa0NIQUpfMWgzQjRzazPSAYMCQVVfeXFMTkhvcGR3Zm02N3JfYXN3UWFwZzJnTG5YOV9OZjhPQ0xaV25YWExzeVZlb0NzZHRxMnd4eHVsZjRGR1JaU3NJM0M3SjMxV0l2cmU5RXpocURNV1g2aWpXMnM3RVpnNTRaS2plVXZKRzhsUmNFZmF0Z0hGQ1FqZGdZc2RreUJ1TVV0Z3FMN2JjZlhFeHh4bGdyUHV2N0RpWTVzcVBNVENrdHJBNHQ1QlR6UXZMRm5ZNDhoZUJpYTFtcU1qQUFBM2o2QkVqMUlkc01HQ1pMNWs2dklfNTYzdnR0SUVuMUUybld3YnhDVktRMXhBX2Jsem1qTEViS1dOUWgtZHhVcw?oc=5",
+      "categoria": "FIIs",
+      "fonte": "Suno - Investimentos Inteligentes",
+      "data_publicacao": "18/09/2026",
+      "data_iso": "2026-09-18T07:00:00+00:00"
     },
     {
       "titulo": "Commodities caem em bloco nesta 5ª; petróleo desaba e pressão chega a grãos, café, açúcar e algodão - Notícias Agrícolas",
@@ -290,14 +298,6 @@
       "data_iso": "2026-05-07T07:00:00+00:00"
     },
     {
-      "titulo": "FIIs poderão ser usados como garantia na B3; medida começa em 11 de maio - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkVhNzMza09WbFd4bXE1VWhYWldTcUdySU8tZVBaeHFYbXlWU2ZYQVZvX3pNdEtUOVllQWVUajlzVFByZXhIRXJxb0psZ1dJWFNrS09GQ1kzMXdkVFk1bFpwQWh6OWxTM2V2OEN4TF9hbXl5Rml4cDY2aGwxQTVFckNUOTRsaHdqMnRmQkRKRl9GTDlYak5UZnRvcGh4enNHNlctTnRtNTI1QmtUaExvLW01bG55QdIBuwFBVV95cUxPeC1HeGVGOVF6N3VHWU0ycjlRRWNvTVZWYWNYUl8xRTEyTlcycGNLS19qOHNpYXlzZHBOWldkclJwVTZfTWxIZkotbm1mUV9yYVQtUWV3SnhTOWxPZzNnZzgtbUpNUVF1U1dIcWw5TDV2M0J0Y09KWEIwQnJxNjVTWWNfX2pkY2F1Z2U3c1Fwb1hNVGFGNlU4VXMtQkdueFlrVjV3dXlhUWtESDIxeHREN0hIUHNRM2N3UHV3?oc=5",
-      "categoria": "FIIs",
-      "fonte": "InfoMoney",
-      "data_publicacao": "06/05/2026",
-      "data_iso": "2026-05-06T07:00:00+00:00"
-    },
-    {
       "titulo": "Como o conflito no Oriente Médio mexe com proteínas, grãos e açúcar, segundo o Rabobank - AgFeed",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLTNlTFBoR2xZcDhyVzEtNlJHdnVSQ3NDSUpFWG1ZY25RTGVIUlFab0xKcFJNNTlpQ0JNOUtPTFBZS0NZQVZaUVZNMUtRRk90WXdXSGNuMTZzUTF0STBLMWUwNFp4VVZGemRiUHVxZDVHZTQxQTR6aDl4bFpza3c4WlQ0Q1o2SjRIckVIRVlST1Z6UDJNU3ZZVFI1S2dBWkVDMElsaFJjelRVbGg1dFpvMVBpb2VLMGFX?oc=5",
       "categoria": "Commodities",
@@ -410,12 +410,12 @@
       "data_iso": "2016-08-30T23:42:51+00:00"
     },
     {
-      "titulo": "Dólar Comercial: Cotação de Hoje, Gráficos e tabelas - UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Rd0ZoR0dwUFFCTjdUZUk0NjMxNWQtSlhqSTRHeEdGaHFYSzd3YWJLMlNUR04tT180T3hsNnd6TUFOZ21pazZwTHVYeE0ySkh6LTN1RnRaRQ?oc=5",
+      "titulo": "Por que a China desvaloriza sua moeda? Há duas grandes razões - O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeDZuX05lS01iUUlwYUpPSlQ0SnZsbGh6d1NLVG9MM0pqeU5QVHBtLWpaUjM0MTduUzZlN0FDSjNtSDBuaml0OXVoMDFEby1DQi1jUFExNDhmaGFLZEw3c3lGd3BPSVBlRGNoMFktazlmVHVCNTNkd3dDVUdWcGxXV3RZYmxQSHgtV3RETVF1MHY5aXF6SnRBelZwdWQ4RDZzZ3phRGtHZGVocnZmelNR0gG-AUFVX3lxTE9OX2VRTVdfWGsyZ0dPSkpPT2xRckNOQV8yb0RiWkJEZnZNUy1qSTVfR0xuaURtOWx0MXd4LVlFcENzOG93SDgtdjYtYV91NzhvVGRRWjFsSUlMYkc4dTl2Z1l5N1p5R1BNSVRuTnJNZXJFal9BTG4yaWhldnBORHg1Qy0wbW1Jd3dKX3hwUjZaV2NwZi0zcWhJTUxVcUlTcmdsUEtsTklZQjhuOGctNWRSQ3NndE5INXVaWTZqRHc?oc=5",
       "categoria": "Câmbio",
-      "fonte": "UOL Economia",
-      "data_publicacao": "24/08/2016",
-      "data_iso": "2016-08-24T11:05:05+00:00"
+      "fonte": "O GLOBO",
+      "data_publicacao": "13/08/2015",
+      "data_iso": "2015-08-13T07:00:00+00:00"
     }
   ],
   "avisos": [
