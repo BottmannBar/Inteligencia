@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-05T18:47:46.207369+00:00",
+  "coletado_em": "2026-12-06T03:17:15.203158+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
@@ -82,14 +82,6 @@
       "data_iso": "2026-11-17T08:00:00+00:00"
     },
     {
-      "titulo": "Ibovespa vai mudar: índice passará por segunda grande alteração em quase 60 anos - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSUhBREZ6UnMxbEtvYXdQcmJuVWxBZkY0UnVlRzZMVjVrYW13WjVvRzhBTHpuSHFZSlBxLVk1MlFLNzU4VWRvcDNNbld0ZkhYOWduWk9QUmJ4WFFtejJoeFR1dHl4ZFhFUTJHaG1DY1ZwVmplcXcySmJJVDdMYzJNT05OVGViODV2bHhkZEpkRFBBRGUxQzBtSFN5SFZsTGV3Yk5ZMkd4dXdjcno3LVVTbjF5bnoyUQ?oc=5",
-      "categoria": "Ações",
-      "fonte": "Money Times",
-      "data_publicacao": "17/11/2026",
-      "data_iso": "2026-11-17T08:00:00+00:00"
-    },
-    {
       "titulo": "Empresas perdem R$ 948,8 bilhões em valor de mercado em uma semana - Poder360",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWNBMHhyVlJMTXVJM1JRNWtuN2QzMDEzYWdIekRfblRtcWphOW1HSFRWdXk3M18tWGgtQ2RCSnlGZVp4UmJIWFJYZGhuMnFBZHpFc1RWRm43dVd0Z3pGME1Mc0hlTnVPdjJYTnR3dU5VM3BiUU5PeDVfaU9tZU5ZZFBFbVhnMjZrQ3VoZnZ6SUxadVpUclRjMU9BMllzV25MVUZV?oc=5",
       "categoria": "Ações",
@@ -110,6 +102,14 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmlRdHk1dHZpUkhtWE1CUURjS3FBUXpkRGhmeGg4WmZLZUxPc3cwUVJEaTExQVZ5NzNSdW00QXh4Q0hNSmhqeVZQQ0QybHVHN2RBWDVqSk9CTm5zSXZxWWhILTkzMzZDaTBTakI4YXNXd3Y0Ry1jaGhNODhjZ1hhWkt4d1hiMEFBWVVCWWt1NnliSEdIYnVJSU90TUF0TEpUSmR4WkxYYWdublk1SDV4THgwck5QZ1VzWGtTbFF4OTZmQQ?oc=5",
       "categoria": "Ações",
       "fonte": "UOL Economia",
+      "data_publicacao": "26/10/2026",
+      "data_iso": "2026-10-26T07:00:00+00:00"
+    },
+    {
+      "titulo": "Ibovespa desaba 13% após eleição, em dia de circuit breaker; dólar dispara 8% - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDA4WW8xM2FMNUpXZTEtX0U0Qlh4bVFFa3kwaEpuMUJSNVhDN3F3TFktVUJzdzZ6RGswaUJxd1hOWllGUVZsS00yeWh1SzhOUlFScjZaUkxTRGtWcS16MldJZlo2aEVyZ1Z6Unh0M1BoUlJuMHliTTlCc0ZCN3d2OWhyQ1dkbDdwQWVROVFBcw?oc=5",
+      "categoria": "Ações",
+      "fonte": "InfoMoney",
       "data_publicacao": "26/10/2026",
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
@@ -160,14 +160,6 @@
       "fonte": "InfoMoney",
       "data_publicacao": "25/09/2026",
       "data_iso": "2026-09-25T07:00:00+00:00"
-    },
-    {
-      "titulo": "FIIs: TRXF11 e GGRC11 lideram liquidez em agosto na B3 - Suno - Investimentos Inteligentes",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb21NdEdBcEY1MU5hRjBBNkVQd2dkY1ZiWEF1MnZ4VGwzcmpZbUM4bC1Kb29ZRENfcXNjNk1HalBqZEtUTDIxLWlvRVZmYTJKN2hhanhzRXlNYUpOREE3Q1JwY1pzVFNFNlR0enFqTllESHhqdFZkSEptQlNsQVhfeWJFa0NIQUpfMWgzQjRzazPSAYMCQVVfeXFMTkhvcGR3Zm02N3JfYXN3UWFwZzJnTG5YOV9OZjhPQ0xaV25YWExzeVZlb0NzZHRxMnd4eHVsZjRGR1JaU3NJM0M3SjMxV0l2cmU5RXpocURNV1g2aWpXMnM3RVpnNTRaS2plVXZKRzhsUmNFZmF0Z0hGQ1FqZGdZc2RreUJ1TVV0Z3FMN2JjZlhFeHh4bGdyUHV2N0RpWTVzcVBNVENrdHJBNHQ1QlR6UXZMRm5ZNDhoZUJpYTFtcU1qQUFBM2o2QkVqMUlkc01HQ1pMNWs2dklfNTYzdnR0SUVuMUUybld3YnhDVktRMXhBX2Jsem1qTEViS1dOUWgtZHhVcw?oc=5",
-      "categoria": "FIIs",
-      "fonte": "Suno - Investimentos Inteligentes",
-      "data_publicacao": "18/09/2026",
-      "data_iso": "2026-09-18T07:00:00+00:00"
     },
     {
       "titulo": "Commodities caem em bloco nesta 5ª; petróleo desaba e pressão chega a grãos, café, açúcar e algodão - Notícias Agrícolas",
@@ -274,14 +266,6 @@
       "data_iso": "2026-07-03T07:00:00+00:00"
     },
     {
-      "titulo": "Como usar ETFs na carteira? Conheça a variedade de fundos de índice disponíveis e veja como montar um portfólio só com eles - Seu Dinheiro",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORFV1Nml0VWNDYk4tQ0hKSkhYYmNLaXg1Z01jQ013S3QtS091SVpaS09rcTFjdlJ5STkxU1FOdWc3MU80UnJqTGFrcFQyNjlfYmNHTXViY0ZfS3FsNWVOak5DZC1rTEowS0ZyX3NpWGxHRjF6WmJaYlB2Mnl0eHRCd3lDdDQ0YXlIQnhVbnhaeXJrbEo5U0d3dVVRUV8tUFdnQmhGV2dKOEl6ampDMFRqbU9tclRJbWk1Qk9SLTNMcW1feUk1azBadmM5VzZkSm4zTGhiLXUwZ1d5SE1Mak9EelpwWk9zcmpOT3VfNnlGWkNreURZQkdGZVYtMzZhUQ?oc=5",
-      "categoria": "Commodities",
-      "fonte": "Seu Dinheiro",
-      "data_publicacao": "25/05/2026",
-      "data_iso": "2026-05-25T07:00:00+00:00"
-    },
-    {
       "titulo": "ETFs de Commodities da B3: guia para investir - Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkX3ZMamNyd2U5Ym91NklkcXRmckxYS01seU5ZbXptS2pTOVRTZW9YQUNYR1B6TkRZSFdiMlJXZ05zQktOWEQtbXNmalB4ZERsWm5kUlppNXlQNGJXOFlFQi1PYVV1dXQ3Vnc?oc=5",
       "categoria": "Commodities",
@@ -298,12 +282,28 @@
       "data_iso": "2026-05-07T07:00:00+00:00"
     },
     {
+      "titulo": "Por que analistas estrangeiros indicam que Brasil vive 'momento de ouro' na economia - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOeTFwT3I2OGFvQXU4U1JsNnAyN1RBTUxtZ0xTLXZ3M0xyOGxaeUxmZWtBYXlVSWNfTVFUVHNsTkp5TUF1Z2dWZWdDNGNEc0FlUlVDY282SVEwdVRVNEgteExn0gFnQVVfeXFMT1JZbkJHaUNQME1NUU9WV0NvVy1FeEhsMWh0SWRPdVVUbFd5dzlIWG1zdkpTSDBiQVB1Yjh1S3FiajlLTzlGQThBQkVUaTVSWW5tQzRUUTZ4aXdvNmFWNXBNb0ZhRERrWQ?oc=5",
+      "categoria": "Commodities",
+      "fonte": "BBC",
+      "data_publicacao": "28/04/2026",
+      "data_iso": "2026-04-28T07:00:00+00:00"
+    },
+    {
       "titulo": "Como o conflito no Oriente Médio mexe com proteínas, grãos e açúcar, segundo o Rabobank - AgFeed",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLTNlTFBoR2xZcDhyVzEtNlJHdnVSQ3NDSUpFWG1ZY25RTGVIUlFab0xKcFJNNTlpQ0JNOUtPTFBZS0NZQVZaUVZNMUtRRk90WXdXSGNuMTZzUTF0STBLMWUwNFp4VVZGemRiUHVxZDVHZTQxQTR6aDl4bFpza3c4WlQ0Q1o2SjRIckVIRVlST1Z6UDJNU3ZZVFI1S2dBWkVDMElsaFJjelRVbGg1dFpvMVBpb2VLMGFX?oc=5",
       "categoria": "Commodities",
       "fonte": "AgFeed",
       "data_publicacao": "26/03/2026",
       "data_iso": "2026-03-26T07:00:00+00:00"
+    },
+    {
+      "titulo": "FIIs superam 3,07 milhões de investidores na B3 em 2026 - Suno - Investimentos Inteligentes",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ1VBTk9lRm1MOFdLd2tTR2tBMzBrSlVlMlBQLTVOaHNPTngyaFVzTHVtZTVsLXM1dlNVeUZyRlFCeVdTSUc1VkI1U0JOV3ZLeGE5U2xMOGlpRTBHVDVZY3JkRXNQel9TLWlpblJobE1lNlBTc1I5bmVmQlRVMHlFbmRBa9IBiAFBVV95cUxNdHcwaE1jVzJuVk1uVnhkYUhLeVN4ZGpaZXpaNWRqYUZkRXhvOC1DdDRZTVNvUWdVUzZiRVR2RXowb0NrTThMNTFQMURaWktfQ3VxOFRQOS12bHpDZndSZ1MtSllUWmNUTUZiWnBieHdialA1cXlKR1ZhaGp4S2RBV0UxR1V4NmI4?oc=5",
+      "categoria": "FIIs",
+      "fonte": "Suno - Investimentos Inteligentes",
+      "data_publicacao": "16/03/2026",
+      "data_iso": "2026-03-16T07:00:00+00:00"
     },
     {
       "titulo": "Melhor Plataforma para Negociação de Commodities no Brasil em 2026: Top 7 Corretoras para Começar - Mitrade",
@@ -362,6 +362,14 @@
       "data_iso": "2025-05-01T07:00:00+00:00"
     },
     {
+      "titulo": "Dólar e tarifas de Trump: por que moeda americana caiu e bolsas subiram forte após EUA paralisarem tarifas por 90 dias - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTcEl4Q2Y1R1pRTERrbEF2blZRRkpZOF9heEdJc0lMVlZqY2o0SHZsczRRc0pDajdYUTRqczg5b0ljazJqMjduR0Q4VlZ1TE9HZkt5V2RGREY3YUlpWU9WOVNB0gFnQVVfeXFMTml5b2RHWHYtRFN3TGNtWEp5UEhOS0lRT09CRnpEWnFldHBRRGtXbXFCRkpPQjhoWHZvSkRzN09LNUl6STlLcklEM3BsQlZuSjlTc1doRWI5aEdoME1GN3Y1ZU9EWWtJYw?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "BBC",
+      "data_publicacao": "09/04/2025",
+      "data_iso": "2025-04-09T07:00:00+00:00"
+    },
+    {
       "titulo": "Dólar: por que alguns países acusam moeda de ser uma arma dos EUA - BBC",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51Y1E5WE9oSnliTzJTYkQ2aHZzWHZKZHdxMVRIMjUwS1FDTmg0RlZfUFZjc0NoN2VBMjk0Y0phazAxcW9xcGl4b1ZoYXdfY1MwVXFfMUtwcUJ4elRlYi1sS0t30gFnQVVfeXFMT01tSTRCaDByT0hBdVB6d2Uxd3hURU5VTmF6Rl9aOFBTMDc2TFFiSDNIWkNMSnU0b0RPSHphZjFnLWJmUS1sX1lZNk9ZbjJZV0I3MlJXVEVqOUliQVJkR0pKNUxtWDRXWQ?oc=5",
       "categoria": "Câmbio",
@@ -408,14 +416,6 @@
       "fonte": "UOL Economia",
       "data_publicacao": "30/08/2016",
       "data_iso": "2016-08-30T23:42:51+00:00"
-    },
-    {
-      "titulo": "Por que a China desvaloriza sua moeda? Há duas grandes razões - O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeDZuX05lS01iUUlwYUpPSlQ0SnZsbGh6d1NLVG9MM0pqeU5QVHBtLWpaUjM0MTduUzZlN0FDSjNtSDBuaml0OXVoMDFEby1DQi1jUFExNDhmaGFLZEw3c3lGd3BPSVBlRGNoMFktazlmVHVCNTNkd3dDVUdWcGxXV3RZYmxQSHgtV3RETVF1MHY5aXF6SnRBelZwdWQ4RDZzZ3phRGtHZGVocnZmelNR0gG-AUFVX3lxTE9OX2VRTVdfWGsyZ0dPSkpPT2xRckNOQV8yb0RiWkJEZnZNUy1qSTVfR0xuaURtOWx0MXd4LVlFcENzOG93SDgtdjYtYV91NzhvVGRRWjFsSUlMYkc4dTl2Z1l5N1p5R1BNSVRuTnJNZXJFal9BTG4yaWhldnBORHg1Qy0wbW1Jd3dKX3hwUjZaV2NwZi0zcWhJTUxVcUlTcmdsUEtsTklZQjhuOGctNWRSQ3NndE5INXVaWTZqRHc?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "O GLOBO",
-      "data_publicacao": "13/08/2015",
-      "data_iso": "2015-08-13T07:00:00+00:00"
     }
   ],
   "avisos": [
