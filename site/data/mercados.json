@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-06T03:17:15.203158+00:00",
+  "coletado_em": "2026-12-06T18:45:01.135119+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
@@ -47,7 +47,7 @@
       "categoria": "Commodities",
       "fonte": "BPMoney",
       "data_publicacao": "20/11/2026",
-      "data_iso": "2026-11-20T16:01:00+00:00"
+      "data_iso": "2026-11-20T08:00:00+00:00"
     },
     {
       "titulo": "B3 incluirá empresas brasileiras listadas no exterior no Ibovespa a partir de maio de 2027 - Portal IN - Pompeu Vasconcelos",
@@ -90,6 +90,14 @@
       "data_iso": "2026-10-31T07:00:00+00:00"
     },
     {
+      "titulo": "Ibovespa desaba 13% após eleição, em dia de circuit breaker; dólar dispara 8% - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDA4WW8xM2FMNUpXZTEtX0U0Qlh4bVFFa3kwaEpuMUJSNVhDN3F3TFktVUJzdzZ6RGswaUJxd1hOWllGUVZsS00yeWh1SzhOUlFScjZaUkxTRGtWcS16MldJZlo2aEVyZ1Z6Unh0M1BoUlJuMHliTTlCc0ZCN3d2OWhyQ1dkbDdwQWVROVFBcw?oc=5",
+      "categoria": "Ações",
+      "fonte": "InfoMoney",
+      "data_publicacao": "26/10/2026",
+      "data_iso": "2026-10-26T07:00:00+00:00"
+    },
+    {
       "titulo": "Ibovespa desaba após reeleição de Lula e ações recuam até 58%; veja as maiores quedas - G1",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmhCWi03VnhxbXJkeUlxUGozYW9xZnRmRm83eGt0U3c1X21QUFVtZWtlUy0tYlJRNTVBN2V3WGZ1WG9tWjExWXNOTzV0VjJQVkpnOVpORWlzM3c4UXh2NUdNWGpSdnZ6T1BzT3h1cFVRVWhvTE0yMnk5VG1KUUdPTjRxU0RmMlBBam5qeUJHU0x5bEMxN1EzanluNHhaNlHSAa4BQVVfeXFMUGpqY0V0djNMTTRMX0h6WXVhREZGRmt2Y1g0SjRDYjRoTHd5UkJwN3dsQ0d6MlFJZFh2RHU0ZnRFblhFZ0JyQWw1QUE0OTFKOG1UWDE3UzBVeDNFb0FwUmRPOU9OMHNlX1p2NTZsNUE0cTVPOTh1ZXZubjFBakU4TlQ1WE9iOHpscmdveEVnaTR5NC1fdHBId19sLWg4R2ZnckphS0JhMmlfNGgwOXJR?oc=5",
       "categoria": "Ações",
@@ -102,14 +110,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmlRdHk1dHZpUkhtWE1CUURjS3FBUXpkRGhmeGg4WmZLZUxPc3cwUVJEaTExQVZ5NzNSdW00QXh4Q0hNSmhqeVZQQ0QybHVHN2RBWDVqSk9CTm5zSXZxWWhILTkzMzZDaTBTakI4YXNXd3Y0Ry1jaGhNODhjZ1hhWkt4d1hiMEFBWVVCWWt1NnliSEdIYnVJSU90TUF0TEpUSmR4WkxYYWdublk1SDV4THgwck5QZ1VzWGtTbFF4OTZmQQ?oc=5",
       "categoria": "Ações",
       "fonte": "UOL Economia",
-      "data_publicacao": "26/10/2026",
-      "data_iso": "2026-10-26T07:00:00+00:00"
-    },
-    {
-      "titulo": "Ibovespa desaba 13% após eleição, em dia de circuit breaker; dólar dispara 8% - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDA4WW8xM2FMNUpXZTEtX0U0Qlh4bVFFa3kwaEpuMUJSNVhDN3F3TFktVUJzdzZ6RGswaUJxd1hOWllGUVZsS00yeWh1SzhOUlFScjZaUkxTRGtWcS16MldJZlo2aEVyZ1Z6Unh0M1BoUlJuMHliTTlCc0ZCN3d2OWhyQ1dkbDdwQWVROVFBcw?oc=5",
-      "categoria": "Ações",
-      "fonte": "InfoMoney",
       "data_publicacao": "26/10/2026",
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
@@ -266,6 +266,14 @@
       "data_iso": "2026-07-03T07:00:00+00:00"
     },
     {
+      "titulo": "Como usar ETFs na carteira? Conheça a variedade de fundos de índice disponíveis e veja como montar um portfólio só com eles - Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORFV1Nml0VWNDYk4tQ0hKSkhYYmNLaXg1Z01jQ013S3QtS091SVpaS09rcTFjdlJ5STkxU1FOdWc3MU80UnJqTGFrcFQyNjlfYmNHTXViY0ZfS3FsNWVOak5DZC1rTEowS0ZyX3NpWGxHRjF6WmJaYlB2Mnl0eHRCd3lDdDQ0YXlIQnhVbnhaeXJrbEo5U0d3dVVRUV8tUFdnQmhGV2dKOEl6ampDMFRqbU9tclRJbWk1Qk9SLTNMcW1feUk1azBadmM5VzZkSm4zTGhiLXUwZ1d5SE1Mak9EelpwWk9zcmpOT3VfNnlGWkNreURZQkdGZVYtMzZhUQ?oc=5",
+      "categoria": "Commodities",
+      "fonte": "Seu Dinheiro",
+      "data_publicacao": "25/05/2026",
+      "data_iso": "2026-05-25T07:00:00+00:00"
+    },
+    {
       "titulo": "ETFs de Commodities da B3: guia para investir - Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkX3ZMamNyd2U5Ym91NklkcXRmckxYS01seU5ZbXptS2pTOVRTZW9YQUNYR1B6TkRZSFdiMlJXZ05zQktOWEQtbXNmalB4ZERsWm5kUlppNXlQNGJXOFlFQi1PYVV1dXQ3Vnc?oc=5",
       "categoria": "Commodities",
@@ -280,14 +288,6 @@
       "fonte": "Agência Brasil",
       "data_publicacao": "07/05/2026",
       "data_iso": "2026-05-07T07:00:00+00:00"
-    },
-    {
-      "titulo": "Por que analistas estrangeiros indicam que Brasil vive 'momento de ouro' na economia - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOeTFwT3I2OGFvQXU4U1JsNnAyN1RBTUxtZ0xTLXZ3M0xyOGxaeUxmZWtBYXlVSWNfTVFUVHNsTkp5TUF1Z2dWZWdDNGNEc0FlUlVDY282SVEwdVRVNEgteExn0gFnQVVfeXFMT1JZbkJHaUNQME1NUU9WV0NvVy1FeEhsMWh0SWRPdVVUbFd5dzlIWG1zdkpTSDBiQVB1Yjh1S3FiajlLTzlGQThBQkVUaTVSWW5tQzRUUTZ4aXdvNmFWNXBNb0ZhRERrWQ?oc=5",
-      "categoria": "Commodities",
-      "fonte": "BBC",
-      "data_publicacao": "28/04/2026",
-      "data_iso": "2026-04-28T07:00:00+00:00"
     },
     {
       "titulo": "Como o conflito no Oriente Médio mexe com proteínas, grãos e açúcar, segundo o Rabobank - AgFeed",
