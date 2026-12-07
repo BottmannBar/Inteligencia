@@ -1,22 +1,22 @@
 {
-  "coletado_em": "2026-12-07T03:32:44.620227+00:00",
+  "coletado_em": "2026-12-07T23:51:12.757329+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
-      "venda": 5.6934,
-      "data": "04/12/2026",
-      "data_iso": "2026-12-04",
-      "variacao_pct": 1.55,
+      "venda": 5.6706,
+      "data": "07/12/2026",
+      "data_iso": "2026-12-07",
+      "variacao_pct": -0.4,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
     },
     "EUR": {
       "codigo": "EUR",
-      "venda": 6.1728,
-      "data": "04/12/2026",
-      "data_iso": "2026-12-04",
-      "variacao_pct": 1.7,
+      "venda": 6.1617,
+      "data": "07/12/2026",
+      "data_iso": "2026-12-07",
+      "variacao_pct": -0.18,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
@@ -70,14 +70,6 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZVpMLUdXT0EzdkxZcnRVRnVZQ00zVFZjS0RyVTF1RFEzT3lFeVQxT2pQeU5HdTNmdFZRN0VQdXk2V0VIOXZGZ0NtSjE2djR3Z3lIR3RXbm1UOU84MnBRWUI5d1lIVjBfRzVxSjNzWjJzQmkyUjFubzYyZ3ZGY3VmSUppcVFMcEZ6YzRCem5MNFI5UmRXNnZUS01jU1VYaTFKWnZzeFMyZnI2WGNkNGNNem56Y1pnWlVwa29jRlp5SzRaajByVU1yLXI5eFVKWFdJenhB?oc=5",
       "categoria": "Ações",
       "fonte": "Seu Dinheiro",
-      "data_publicacao": "17/11/2026",
-      "data_iso": "2026-11-17T08:00:00+00:00"
-    },
-    {
-      "titulo": "B3 anuncia nova metodologia com a inclusão de BDRs na Bolsa a partir de maio - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSk1UOG9Mc2pqU3dCc1NkdFA1TkVGaF9kTGJMTUkwOENBSmkxV2xhZlctMDBBRWFJUkhoOWdFbi1zbE5EY0pjLWRWU1JyZURTak9qZ1NXOHllT1hMVWRRVmVreDBZZjNBRmhyT29aUjA5T3VOUEdha2xZakp1MzAtalRKN0ZUeFlwV2ZOYnh6QTZIQkVoRDJTTHJuemVYZ2lyd18zaE1FdVdhX05yXzNObDY0QV9hUdIBuwFBVV95cUxQRXZFel9DalliZjJHOUJMVkZYTnNhQ3dCU0I0WDFnYzhaMVpRLUJqZTRIdXVmYVRZUGwzdHA0UG4zbnppRlVxX3k3STFpN000cmJmYmlWMU1xVVJYWjBxWExieDhMN2dYaEcwVkNmV0dqTFIxSTlEMjBrQVVBQTUwVkY1TXRVZV9SZ09tamNDTVdjclRoM1labVdrcU9jNE5pbm1EQldrdDU4STNjcWdTeFh6MzBENmNPd0c4?oc=5",
-      "categoria": "Ações",
-      "fonte": "InfoMoney",
       "data_publicacao": "17/11/2026",
       "data_iso": "2026-11-17T08:00:00+00:00"
     },
@@ -162,20 +154,20 @@
       "data_iso": "2026-09-25T07:00:00+00:00"
     },
     {
-      "titulo": "FIIs: TRXF11 e GGRC11 lideram liquidez em agosto na B3 - Suno - Investimentos Inteligentes",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb21NdEdBcEY1MU5hRjBBNkVQd2dkY1ZiWEF1MnZ4VGwzcmpZbUM4bC1Kb29ZRENfcXNjNk1HalBqZEtUTDIxLWlvRVZmYTJKN2hhanhzRXlNYUpOREE3Q1JwY1pzVFNFNlR0enFqTllESHhqdFZkSEptQlNsQVhfeWJFa0NIQUpfMWgzQjRzazPSAYMCQVVfeXFMTkhvcGR3Zm02N3JfYXN3UWFwZzJnTG5YOV9OZjhPQ0xaV25YWExzeVZlb0NzZHRxMnd4eHVsZjRGR1JaU3NJM0M3SjMxV0l2cmU5RXpocURNV1g2aWpXMnM3RVpnNTRaS2plVXZKRzhsUmNFZmF0Z0hGQ1FqZGdZc2RreUJ1TVV0Z3FMN2JjZlhFeHh4bGdyUHV2N0RpWTVzcVBNVENrdHJBNHQ1QlR6UXZMRm5ZNDhoZUJpYTFtcU1qQUFBM2o2QkVqMUlkc01HQ1pMNWs2dklfNTYzdnR0SUVuMUUybld3YnhDVktRMXhBX2Jsem1qTEViS1dOUWgtZHhVcw?oc=5",
-      "categoria": "FIIs",
-      "fonte": "Suno - Investimentos Inteligentes",
-      "data_publicacao": "18/09/2026",
-      "data_iso": "2026-09-18T07:00:00+00:00"
-    },
-    {
       "titulo": "Commodities caem em bloco nesta 5ª; petróleo desaba e pressão chega a grãos, café, açúcar e algodão - Notícias Agrícolas",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRHBDUWN2TmRMemVId093VUhnV25kZURHazhqWFBqcER0NmpfNm9DN2RQaDRqQ1pWcjd5MHY5Ym9lVE9XU0JmVlBqTWxfSTVPMkp6N3VOWVBxbHNXRFZFLU50a2c4N3MzbmVaOUFmSmlCbFhpVzh1U0UtWjVYbFN3cnNobDBzTm1UZEN6OEdFOVJGLVZGTDlyYzNIWXRSdkRiMkl4WUZwSjJETE14WFpnOEk2VzFiR0tjbEhob1dwRm9Nb1M5YlBndEpzQXFMVU85TkxsR05lQVVIM2trRnc4Y0lhNFZTS012b2dDZ0pJUmlJYXdqV3N0N9IB_gFBVV95cUxQLWpacVhXZEozcTRZdWI4bHRKdE5JTy0wODg1eU5TUnlPcUJPQWtVSmpobEFFU2cwSWFwSGNsNXZ6eTZtQjFsQXYza2pHNlFkVEZ1cks5aDRSOHN3cHN2V1ZSVF9pcU51VDZsNHF1a0l2RVdodWdjeEwydy05bkJMUnltc005UE1GOVgzS1RkeENIRWlCenh1SGxxbHpRR0laaU1YbUx6dmhkdWZpQVEyLWZNTGc2eWhiOVBLNy0wYVlPb0FQdDBEbTd2dmlWcDZZWk1VbTFsSnF1c2VIUnM4Q21kN2pNc0UzWm1PNEZHSlZkVDhEOS16YVJieExmZw?oc=5",
       "categoria": "Commodities",
       "fonte": "Notícias Agrícolas",
       "data_publicacao": "17/09/2026",
       "data_iso": "2026-09-17T07:00:00+00:00"
+    },
+    {
+      "titulo": "Ações descontadas e juros altos aceleram êxodo de empresas da B3 - Bloomberg Línea Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLUNyQV9YaDhKcXJVdWw5aDIza1F0dG92Y3pXdlpJekdEZGx0QXJ5RS1UOUFQRllOSTRzMXdjWC1lRlpiSkhRM1hOd1hveUlON210cDRWbjU2ZGcyZ1RIdi1pX2JhX0ctYVFUWE95a1ZoTkVTYjE1bkYySFpGV0VzcXoyZ28zZ05HYTJfMkJaVl9FZlpwNFljUTM5YjQzSVUwbzNmbW9jUU1KV1Np0gHAAUFVX3lxTFBnczRELWxnUGRsYzhXeXVKc1I1OC03U3MtbGdxQVA5SVRKTy16QV9YYTZkelBYMFd0cGN6Nk80bmtKVUsteE5XdUFuU0NZVDVhSmZQcE01QlF3UVd3bVd2T29JeGU0YTdzS0g5TUl4WjFuRWV0Uzc5Rzkza2QzOGFOSmNWN1VoZHVTM3BDVzZsR0hUMDNlV01zbVZEbW1lZjRjUjhZbmVfNlRaMjZhVHNJbVNxNlVnY2ctU0ctVXVjRA?oc=5",
+      "categoria": "Ações",
+      "fonte": "Bloomberg Línea Brasil",
+      "data_publicacao": "15/09/2026",
+      "data_iso": "2026-09-15T07:00:00+00:00"
     },
     {
       "titulo": "Quais empresas movem a B3? Conheça as principais ações e setores da bolsa de valores do Brasil - ADVFN",
@@ -226,12 +218,12 @@
       "data_iso": "2026-08-17T07:00:00+00:00"
     },
     {
-      "titulo": "Commodities pressionam Ibovespa, apesar de alívio com petróleo e expectativa sobre a Selic - Canal Rural",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamRxZTFhemVWTzhPdmpCemdnNWV6d1RpbC1vU2l6R0xtT2FpN3VCWXFrZl9YM01IUUJpdVZ5cGcxS1FpQk90bjVBSEVkYnM3QlpJd0VjXzVEX0VEZ0pRWDFSR3FKeVlSRHduWE5LN1VIb2FMTkQ1cUNNZmphTmNYOGpNc25LZHhEbWF1aTVhb2JLNHVFdVJtSzZkZUd5MVplTHViaTNYTGpHSnc1NU1Xck1vWHJ2VVdsUGE1M0ZQNTRTLTB4bEJQVw?oc=5",
-      "categoria": "Commodities",
-      "fonte": "Canal Rural",
-      "data_publicacao": "03/08/2026",
-      "data_iso": "2026-08-03T07:00:00+00:00"
+      "titulo": "Fundos imobiliários em agosto: corretoras priorizam CDI e tijolo para dividendos - ISTOÉ DINHEIRO",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDJaQnFHMG5Zc2xxV2k5TTdsQzU3RHBjaVJlV3p4aUNmV2VMUklEWmwtQnJOYXJBLTAwbGk3UFFzS0ZvU1V5VVVkUUpYLXYwY0tlaGpoRTIxSTVURmcwSzU4WTAyRl9jZGdzbXJka08zQ3JObGVOalNVQlZUaTB5VXo5TEZLZkdKN3E1Nnc1a01FMDB5eEtaSVdMX0VsYjVmcHd5R3Jza0lOWUMx?oc=5",
+      "categoria": "FIIs",
+      "fonte": "ISTOÉ DINHEIRO",
+      "data_publicacao": "10/08/2026",
+      "data_iso": "2026-08-10T07:00:00+00:00"
     },
     {
       "titulo": "As 10 moedas que mais valorizaram em 2026 - Remessa Online",
@@ -296,6 +288,14 @@
       "fonte": "Agência Brasil",
       "data_publicacao": "07/05/2026",
       "data_iso": "2026-05-07T07:00:00+00:00"
+    },
+    {
+      "titulo": "Por que analistas estrangeiros indicam que Brasil vive 'momento de ouro' na economia - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOeTFwT3I2OGFvQXU4U1JsNnAyN1RBTUxtZ0xTLXZ3M0xyOGxaeUxmZWtBYXlVSWNfTVFUVHNsTkp5TUF1Z2dWZWdDNGNEc0FlUlVDY282SVEwdVRVNEgteExn0gFnQVVfeXFMT1JZbkJHaUNQME1NUU9WV0NvVy1FeEhsMWh0SWRPdVVUbFd5dzlIWG1zdkpTSDBiQVB1Yjh1S3FiajlLTzlGQThBQkVUaTVSWW5tQzRUUTZ4aXdvNmFWNXBNb0ZhRERrWQ?oc=5",
+      "categoria": "Commodities",
+      "fonte": "BBC",
+      "data_publicacao": "28/04/2026",
+      "data_iso": "2026-04-28T07:00:00+00:00"
     },
     {
       "titulo": "FIIs superam 3,07 milhões de investidores na B3 em 2026 - Suno - Investimentos Inteligentes",
@@ -410,12 +410,12 @@
       "data_iso": "2016-08-30T23:42:51+00:00"
     },
     {
-      "titulo": "Por que a China desvaloriza sua moeda? Há duas grandes razões - O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeDZuX05lS01iUUlwYUpPSlQ0SnZsbGh6d1NLVG9MM0pqeU5QVHBtLWpaUjM0MTduUzZlN0FDSjNtSDBuaml0OXVoMDFEby1DQi1jUFExNDhmaGFLZEw3c3lGd3BPSVBlRGNoMFktazlmVHVCNTNkd3dDVUdWcGxXV3RZYmxQSHgtV3RETVF1MHY5aXF6SnRBelZwdWQ4RDZzZ3phRGtHZGVocnZmelNR0gG-AUFVX3lxTE9OX2VRTVdfWGsyZ0dPSkpPT2xRckNOQV8yb0RiWkJEZnZNUy1qSTVfR0xuaURtOWx0MXd4LVlFcENzOG93SDgtdjYtYV91NzhvVGRRWjFsSUlMYkc4dTl2Z1l5N1p5R1BNSVRuTnJNZXJFal9BTG4yaWhldnBORHg1Qy0wbW1Jd3dKX3hwUjZaV2NwZi0zcWhJTUxVcUlTcmdsUEtsTklZQjhuOGctNWRSQ3NndE5INXVaWTZqRHc?oc=5",
+      "titulo": "Dólar Comercial: Cotação de Hoje, Gráficos e tabelas - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Rd0ZoR0dwUFFCTjdUZUk0NjMxNWQtSlhqSTRHeEdGaHFYSzd3YWJLMlNUR04tT180T3hsNnd6TUFOZ21pazZwTHVYeE0ySkh6LTN1RnRaRQ?oc=5",
       "categoria": "Câmbio",
-      "fonte": "O GLOBO",
-      "data_publicacao": "13/08/2015",
-      "data_iso": "2015-08-13T07:00:00+00:00"
+      "fonte": "UOL Economia",
+      "data_publicacao": "24/08/2016",
+      "data_iso": "2016-08-24T11:05:05+00:00"
     }
   ],
   "avisos": [
