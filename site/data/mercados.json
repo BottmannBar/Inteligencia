@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-08T21:57:34.639739+00:00",
+  "coletado_em": "2026-12-09T06:47:56.202241+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
@@ -70,6 +70,14 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZVpMLUdXT0EzdkxZcnRVRnVZQ00zVFZjS0RyVTF1RFEzT3lFeVQxT2pQeU5HdTNmdFZRN0VQdXk2V0VIOXZGZ0NtSjE2djR3Z3lIR3RXbm1UOU84MnBRWUI5d1lIVjBfRzVxSjNzWjJzQmkyUjFubzYyZ3ZGY3VmSUppcVFMcEZ6YzRCem5MNFI5UmRXNnZUS01jU1VYaTFKWnZzeFMyZnI2WGNkNGNNem56Y1pnWlVwa29jRlp5SzRaajByVU1yLXI5eFVKWFdJenhB?oc=5",
       "categoria": "Ações",
       "fonte": "Seu Dinheiro",
+      "data_publicacao": "17/11/2026",
+      "data_iso": "2026-11-17T08:00:00+00:00"
+    },
+    {
+      "titulo": "Ibovespa vai mudar: índice passará por segunda grande alteração em quase 60 anos - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSUhBREZ6UnMxbEtvYXdQcmJuVWxBZkY0UnVlRzZMVjVrYW13WjVvRzhBTHpuSHFZSlBxLVk1MlFLNzU4VWRvcDNNbld0ZkhYOWduWk9QUmJ4WFFtejJoeFR1dHl4ZFhFUTJHaG1DY1ZwVmplcXcySmJJVDdMYzJNT05OVGViODV2bHhkZEpkRFBBRGUxQzBtSFN5SFZsTGV3Yk5ZMkd4dXdjcno3LVVTbjF5bnoyUQ?oc=5",
+      "categoria": "Ações",
+      "fonte": "Money Times",
       "data_publicacao": "17/11/2026",
       "data_iso": "2026-11-17T08:00:00+00:00"
     },
@@ -178,6 +186,14 @@
       "data_iso": "2026-09-17T07:00:00+00:00"
     },
     {
+      "titulo": "Ações descontadas e juros altos aceleram êxodo de empresas da B3 - Bloomberg Línea Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLUNyQV9YaDhKcXJVdWw5aDIza1F0dG92Y3pXdlpJekdEZGx0QXJ5RS1UOUFQRllOSTRzMXdjWC1lRlpiSkhRM1hOd1hveUlON210cDRWbjU2ZGcyZ1RIdi1pX2JhX0ctYVFUWE95a1ZoTkVTYjE1bkYySFpGV0VzcXoyZ28zZ05HYTJfMkJaVl9FZlpwNFljUTM5YjQzSVUwbzNmbW9jUU1KV1Np0gHAAUFVX3lxTFBnczRELWxnUGRsYzhXeXVKc1I1OC03U3MtbGdxQVA5SVRKTy16QV9YYTZkelBYMFd0cGN6Nk80bmtKVUsteE5XdUFuU0NZVDVhSmZQcE01QlF3UVd3bVd2T29JeGU0YTdzS0g5TUl4WjFuRWV0Uzc5Rzkza2QzOGFOSmNWN1VoZHVTM3BDVzZsR0hUMDNlV01zbVZEbW1lZjRjUjhZbmVfNlRaMjZhVHNJbVNxNlVnY2ctU0ctVXVjRA?oc=5",
+      "categoria": "Ações",
+      "fonte": "Bloomberg Línea Brasil",
+      "data_publicacao": "15/09/2026",
+      "data_iso": "2026-09-15T07:00:00+00:00"
+    },
+    {
       "titulo": "Tempo real: Ibovespa cai aos 185 mil pontos com exterior e cenário político; dólar sobe - Money Times",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBscDg0c0dTb0FkdmY3R0tWMGR5Sl9WNG1HQTJvSlY1aUdsaVVrWjdwcUFlWE8yV3gtellHV2JWT1RPWEVSTDl6YnVhNzh4OUN0bF9ZZnhxWVpvTE8yVjhhZG41enlSclRTOGlB?oc=5",
       "categoria": "Commodities",
@@ -234,6 +250,14 @@
       "data_iso": "2026-08-17T07:00:00+00:00"
     },
     {
+      "titulo": "Mercados globais operam entre cautela e oportunidades; Ibovespa acompanha exterior, Selic a 14% e commodities sustentam o agronegócio - Portal do Agronegócio",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOQk1YRkExaE9rdUh2XzdNdnl2ODQzU21RVEhSOGpoSEJ4UGlXTFNDWHVNWnE2YW1HaXhTaWRESXFzSEU5SVhGa3phVVNMRG1LMlNPSXhER0RCVmxNSFdhVUt2MURBNlMweE11ZW9reXZvcEtyWERSRDhBMlVPNURQSGJFdzZwQUhtdUpWSFAzVEhCeVpZUlQwYlNzSHRObDY2QUNJQzh4RXZ5SGZDcFczRE8waGJKM0tHVF96SG5oOU1pZW9WTjgxZDdNSDZHWEg3R09CM1ZKWWJZaGNnN3huWjNwZ1N0X1VhMzVYeUpldmxUNXR1SE9FZFR5NHoxTnBKNmYtRWNicUxaLXUtYk5nOEotTmRkb2xkUmNoTkxWTXgxN0xkaHNva2JGY1kzekU?oc=5",
+      "categoria": "Commodities",
+      "fonte": "Portal do Agronegócio",
+      "data_publicacao": "06/08/2026",
+      "data_iso": "2026-08-06T07:00:00+00:00"
+    },
+    {
       "titulo": "As 10 moedas que mais valorizaram em 2026 - Remessa Online",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTMnB3OWxLQkZ3YVl2cU9JZlVvNU42aG53UWt6MUpRWFJBdVBLeFNUS3A2OFEweFVuRlFOdGtqWkZBekxUOGtVbW01RUdKYnNrN1drTHl5V3RUdnJWQ01aNko3eVNsdXlHTy02WnFIakFSaV9ZcTRLeHNfRQ?oc=5",
       "categoria": "Câmbio",
@@ -266,36 +290,12 @@
       "data_iso": "2026-07-06T07:00:00+00:00"
     },
     {
-      "titulo": "As 10 ações do Ibovespa B3 que mais subiram na primeira metade de 2026; confira o ranking - Bora Investir B3",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZGNuMUpKZ0VxYXpuSGFPaEoxN0RKX2JSUDJwSS1mdklpOHBrZnktQXA0SDBiU1pSVU8ydHZuSEh5Qk1NbkdyOUJOTUJmUXRaOGtVYlZrQWpaaTBIMEtnUHBGejdOYlNLbGZtRHNHRWFlNTNYbWpONW1HSDhzZVA1VTE5Z0QzdjRORmIwU0Y4TWNyYzQzWUxEMWtrWXhlRUZIVkNOeW5DV1BSVWwxTWc0MnRzMGxpR3o4Wll6SE01Vk9ndkVwWkZicjVZcXhFTUdnZUt4ci1WWWtveHpCc3ZHQk9sVUJwYlRzUTBnQWtzWWhqRmNpWUxN?oc=5",
-      "categoria": "Ações",
-      "fonte": "Bora Investir B3",
-      "data_publicacao": "03/07/2026",
-      "data_iso": "2026-07-03T07:00:00+00:00"
-    },
-    {
-      "titulo": "Como usar ETFs na carteira? Conheça a variedade de fundos de índice disponíveis e veja como montar um portfólio só com eles - Seu Dinheiro",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORFV1Nml0VWNDYk4tQ0hKSkhYYmNLaXg1Z01jQ013S3QtS091SVpaS09rcTFjdlJ5STkxU1FOdWc3MU80UnJqTGFrcFQyNjlfYmNHTXViY0ZfS3FsNWVOak5DZC1rTEowS0ZyX3NpWGxHRjF6WmJaYlB2Mnl0eHRCd3lDdDQ0YXlIQnhVbnhaeXJrbEo5U0d3dVVRUV8tUFdnQmhGV2dKOEl6ampDMFRqbU9tclRJbWk1Qk9SLTNMcW1feUk1azBadmM5VzZkSm4zTGhiLXUwZ1d5SE1Mak9EelpwWk9zcmpOT3VfNnlGWkNreURZQkdGZVYtMzZhUQ?oc=5",
-      "categoria": "Commodities",
-      "fonte": "Seu Dinheiro",
-      "data_publicacao": "25/05/2026",
-      "data_iso": "2026-05-25T07:00:00+00:00"
-    },
-    {
       "titulo": "ETFs de Commodities da B3: guia para investir - Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkX3ZMamNyd2U5Ym91NklkcXRmckxYS01seU5ZbXptS2pTOVRTZW9YQUNYR1B6TkRZSFdiMlJXZ05zQktOWEQtbXNmalB4ZERsWm5kUlppNXlQNGJXOFlFQi1PYVV1dXQ3Vnc?oc=5",
       "categoria": "Commodities",
       "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "data_publicacao": "12/05/2026",
       "data_iso": "2026-05-12T07:00:00+00:00"
-    },
-    {
-      "titulo": "Bolsa cai mais de 2% e atinge menor nível desde o fim de março - Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUjE0enQ1cUZrYzN4UWFja3pDdEpwczdLVXhDb0QxUV9wTlF5UlppLW84SlVsUXREa3d5WkFnbHpqR0lRZS1LTEhpeFZRc0kzWXN2S3daNlhSUzZvTWFOMy1tbXBfZV9GQlB3WXFjZlpoQXFoX0xPemttYURSWng3aGUzajdNa2JKRlAwUWNfUGZweTlLSWVBUC1sZlEzTUVEQ2ltVE0taEtFTW52TEtjWW8xbDNKSGFWeWVR?oc=5",
-      "categoria": "Ações",
-      "fonte": "Agência Brasil",
-      "data_publicacao": "07/05/2026",
-      "data_iso": "2026-05-07T07:00:00+00:00"
     },
     {
       "titulo": "FIIs poderão ser usados como garantia na B3; medida começa em 11 de maio - InfoMoney",
