@@ -1,22 +1,22 @@
 {
-  "coletado_em": "2026-12-10T00:56:44.835459+00:00",
+  "coletado_em": "2026-12-11T03:33:56.903557+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
-      "venda": 5.6853,
-      "data": "09/12/2026",
-      "data_iso": "2026-12-09",
-      "variacao_pct": -1.512,
+      "venda": 5.7344,
+      "data": "10/12/2026",
+      "data_iso": "2026-12-10",
+      "variacao_pct": 0.864,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
     },
     "EUR": {
       "codigo": "EUR",
-      "venda": 6.1867,
-      "data": "09/12/2026",
-      "data_iso": "2026-12-09",
-      "variacao_pct": -1.459,
+      "venda": 6.1834,
+      "data": "10/12/2026",
+      "data_iso": "2026-12-10",
+      "variacao_pct": -0.053,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
@@ -33,6 +33,14 @@
     }
   },
   "noticias": [
+    {
+      "titulo": "Dividendo não é tudo: FIIs pagam todo mês, mas perdem para o CDI, diz estudo; entenda o que pesa contra os fundos na B3 - Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY0NhbXRQd05DeDE2WkVTZXF5eDQ2X1VjN2tQeVRWWmVHelRSUnQtaG9YNDFKTU1YRnhJNG14MXFvZE9la043SUJmdDhIQXhVRXJwV1pvMjZCTFV2d1JQc01oeG1EM2FNeVdSWnhzeTQ4T0I2WHUycGJfLTFMbnlPLTdXLTlGel8wS1RWRk9wbHVjSG1DT05OeDV6YXFSdDJPZ1R4THZyNWF0QXR3Q2NVWnBxaWRoT0ZEX1FuYXlWV2FEeXVpcDJ3ankzcHQ1NG1BUkk0amNPU0YzWTFQc1Azdnl6Z0VBRC16RGRr?oc=5",
+      "categoria": "FIIs",
+      "fonte": "Seu Dinheiro",
+      "data_publicacao": "27/11/2026",
+      "data_iso": "2026-11-27T08:00:00+00:00"
+    },
     {
       "titulo": "“Efeito Trabuco”: Bolsa brasileira ganha R$ 232 bilhões em valor de mercado em um dia - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXBCMmlfb3htQXMtMkE2Y1NjdU9RYVFZZ2lLa29WQVlLVzdrUW1kU0NXZzloMmpYUlhieWJHVl9uR3lRRjFBbjkxT3JvaGtycE9iTjVKNVBOOFdFaHVBcVhQQ0w0bUV1aDA5VHBHZHd6X1E2OF9iSW5ROTJkYUJJNnNNcjB3d1lfOWVQdW5ZNzYwLVh3X2pIc1NOMXlFYUN6aXB6ZG01UUhadkVHZzVuTU1EOHdqXzI5WWY3eNIBwgFBVV95cUxQN29qZGdwZWxKSGZJQUpNS3pzaWdtYVVzbnpqTnZxWkRpQW9MRFZES1NaUlVRNjMwaEllUWgzNE1xMENvVkVGdnNwcFFtRVdwUVA5d0FSc0hhakZIbi1pd0QxSmxrb3ZmdUNGR0V0MHp0MWpzQmdLS3JmQzdzUFZ1akxZN25RXzdtU0k4WHJMX3FsdGlLUnRTYnV2RTNlYk1nR0xfdHk4S3NCWkxZamdPNjhzMmtyWVI0YVFsbkdoTE43UQ?oc=5",
@@ -90,6 +98,14 @@
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
     {
+      "titulo": "Empresas na Bolsa perdem mais de R$ 835 bilhões em valor de mercado - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmlRdHk1dHZpUkhtWE1CUURjS3FBUXpkRGhmeGg4WmZLZUxPc3cwUVJEaTExQVZ5NzNSdW00QXh4Q0hNSmhqeVZQQ0QybHVHN2RBWDVqSk9CTm5zSXZxWWhILTkzMzZDaTBTakI4YXNXd3Y0Ry1jaGhNODhjZ1hhWkt4d1hiMEFBWVVCWWt1NnliSEdIYnVJSU90TUF0TEpUSmR4WkxYYWdublk1SDV4THgwck5QZ1VzWGtTbFF4OTZmQQ?oc=5",
+      "categoria": "Ações",
+      "fonte": "UOL Economia",
+      "data_publicacao": "26/10/2026",
+      "data_iso": "2026-10-26T07:00:00+00:00"
+    },
+    {
       "titulo": "Ibovespa desaba 13% após eleição, em dia de circuit breaker; dólar dispara 8% - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDA4WW8xM2FMNUpXZTEtX0U0Qlh4bVFFa3kwaEpuMUJSNVhDN3F3TFktVUJzdzZ6RGswaUJxd1hOWllGUVZsS00yeWh1SzhOUlFScjZaUkxTRGtWcS16MldJZlo2aEVyZ1Z6Unh0M1BoUlJuMHliTTlCc0ZCN3d2OWhyQ1dkbDdwQWVROVFBcw?oc=5",
       "categoria": "Ações",
@@ -136,14 +152,6 @@
       "fonte": "Bora Investir",
       "data_publicacao": "06/10/2026",
       "data_iso": "2026-10-06T07:00:00+00:00"
-    },
-    {
-      "titulo": "Ibovespa supera 200 mil pontos pela primeira vez após 1º turno das eleições - UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdkgxRmZFMThQUmdmSjBOYlkwOW1INEw2RGd5M1Zuc1BSay1sRVVyR1phdkhvN0xKLXpQbkZtYW50YXl3YnhKeVNzNUgwY1RIZjJjb1JlREVkRkJRUTF4YWxOX2FuMzZlaERBQXo5WEFYUFZfVWVMUXB0QXd5ZWdkSTFFTFlBTjBUcXY5d1dZZWtienp0YWp0ajRvQWpsTjFoT3VWOEZrN0dLdDcxQ0IzTVZFSjlLNVBjbkxUT3o4ZktqeHIt?oc=5",
-      "categoria": "Ações",
-      "fonte": "UOL Economia",
-      "data_publicacao": "05/10/2026",
-      "data_iso": "2026-10-05T07:00:00+00:00"
     },
     {
       "titulo": "Comprar hoje e pagar depois: entenda como funciona a operação a termo de FIIs pela B3 - InfoMoney",
@@ -282,14 +290,6 @@
       "data_iso": "2026-07-03T07:00:00+00:00"
     },
     {
-      "titulo": "Novo corte da Selic destaca oportunidades em FIIs - Bora Investir",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUp1UDMwdk1aYVZJS1A0OWhvUkREeTZJeXpXQVZ6a3R5eXc0T0NiR2JsUlcxMTYzb3Y3YXNrX3llLXQyS3FzLXJRVjNrTVlUMl85ZGY5NV8zU2Fxanh1MHVDTzduc093UEloZmxXZEhkYnpNTmpMUDBjRHpsNzZmZHkzVFpWdkJjdnhtQWxoOEJhTVdWWllZV1phNllaSGRJeXBCLTZudmE1bjhxbnR2aHh1LTAzZlprcFg1QXdvTmxoOGhqbnQtcGRpeWtmb3hkVVBGSkZR?oc=5",
-      "categoria": "FIIs",
-      "fonte": "Bora Investir",
-      "data_publicacao": "23/06/2026",
-      "data_iso": "2026-06-23T07:00:00+00:00"
-    },
-    {
       "titulo": "ETFs de Commodities da B3: guia para investir - Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkX3ZMamNyd2U5Ym91NklkcXRmckxYS01seU5ZbXptS2pTOVRTZW9YQUNYR1B6TkRZSFdiMlJXZ05zQktOWEQtbXNmalB4ZERsWm5kUlppNXlQNGJXOFlFQi1PYVV1dXQ3Vnc?oc=5",
       "categoria": "Commodities",
@@ -322,18 +322,18 @@
       "data_iso": "2026-03-14T07:00:00+00:00"
     },
     {
-      "titulo": "Guerra no Oriente Médio aumenta busca de investidores por ativos seguros - UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMFNzbGxWbjV3UnQweFg5OHdVZ0kxb19DMWwwcHVYRWdLWFFWSkZoTl93Y18ybGYwR0g4ZVJiNkRtMHdHOVYtYmd3OExWaVBMdVlOckhfaVI4QmlBOGkycHIwM1I3cmROUjBYeHJvSGhaWWJQQzh3YkpJOW83SmhZN25TZlpDOUVIOXJKa25ZQ1BiNTZhOVZaU2psVURWdHVEVEU4X0prcmozLTVCa2t4dUhvdXZ6XzNjWEV0bnE2VkRBbVAzbzRCVQ?oc=5",
+      "titulo": "Como a guerra do Irã pode impactar os preços e a economia do Brasil - Bora Investir",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDNLZGU5Y1dhTkxiVUFMRGs2OWplREkta1hHdkFHYlFXM0Z6bnRMTVV1MUVMcjMyOXlsS0tiSHB6MUJsbjdhNXRkN1hZWXZXM1phZkh3cXVXeUw4ZlRVUDk1V0l1SmRyTWNkODZnUjc2ZVRGVDRPbWxnR3dFRDRwcDJGcVhSS3NNR1d1bUl4NXluOGc4ZWlnUFB2amhGU1lrRV9KdDQtcnI3RUJD?oc=5",
       "categoria": "Commodities",
-      "fonte": "UOL Economia",
+      "fonte": "Bora Investir",
       "data_publicacao": "03/03/2026",
       "data_iso": "2026-03-03T08:00:00+00:00"
     },
     {
-      "titulo": "Como a guerra do Irã pode impactar os preços e a economia do Brasil - ISTOÉ DINHEIRO",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZdWl3SE01YVpQVld1eTg4eE9yQ2Q4VnFKOEtMNzM5Z1pqM2ozbkxsemRqZGdacVlnQlVISUp1dU9IWEpLRUFFOTBuaDZCYzRZdVNRTjJIOGswbWs0cnpNUnphdjFOWUkwZlVSVVVQbEY3QQ?oc=5",
+      "titulo": "Guerra no Oriente Médio aumenta busca de investidores por ativos seguros - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMFNzbGxWbjV3UnQweFg5OHdVZ0kxb19DMWwwcHVYRWdLWFFWSkZoTl93Y18ybGYwR0g4ZVJiNkRtMHdHOVYtYmd3OExWaVBMdVlOckhfaVI4QmlBOGkycHIwM1I3cmROUjBYeHJvSGhaWWJQQzh3YkpJOW83SmhZN25TZlpDOUVIOXJKa25ZQ1BiNTZhOVZaU2psVURWdHVEVEU4X0prcmozLTVCa2t4dUhvdXZ6XzNjWEV0bnE2VkRBbVAzbzRCVQ?oc=5",
       "categoria": "Commodities",
-      "fonte": "ISTOÉ DINHEIRO",
+      "fonte": "UOL Economia",
       "data_publicacao": "03/03/2026",
       "data_iso": "2026-03-03T08:00:00+00:00"
     },
@@ -346,28 +346,12 @@
       "data_iso": "2026-03-02T08:00:00+00:00"
     },
     {
-      "titulo": "Moeda da China já é a 4ª mais usada no mundo: veja o que isso tem a ver com ideias de Lula para o Brics - O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc0ZrMFFUTXJHM3ItdzV4QjUxLVFQZnF2S2tJVzgxa3oyeThlRTMyQjhVV19rZ05sSFQ4WXl6dFdSam5MLUpsQzk3c0ZvNmg5aTVfeHhMajQxUk1Ea0FINkhnNVFBcEhjTWlBUWM4aDVtOV9RWnBCV2RJZFpQZHFpMDhqcjFZZEltNk1MNE5qaU1BN19uZk4xOGItT2lLVWtab2xISndRZWNneGtJVndwMXczTjE1a01fSXdCN3NCQVkzeFdocEZHREVoT01VMzhjeUVKRkdrZWFyaXc1Z05rQU5ib2VMSlF3SWJ4MHd4b1ZCaG_SAYICQVVfeXFMT1JNUXBQYUxtazZZMlBJYXlHRHdaeGozc1BzdmNsRkJ6VTF4eVBlNFFzUjJRX2tEUkJvVmRIc1J4UXItOS1NTVFxa0ZDdTRmVDNTSnBqWWlzMlE1Wkg4endUUFhURHAzcFhYR053RUFPeFl2d3R1QXRqTXJLRk5UQWxDTW90cFdMS3B5NEVBV3lwTDhaVUJPMklzcWROeE0wMHBqYmhvZzc3Smxzdk03TXJaTnlwcTVROU5rWGZHMUtmSHdDWWI3amJzYTUyczlSWWZ4ZzdSRHVFSEVINDBrWTEwY3VJY1REOVh2ZDh0MjZKTExCOXJvVDJ0SXpNR0ZHNm53?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "O GLOBO",
-      "data_publicacao": "13/05/2025",
-      "data_iso": "2025-05-13T07:00:00+00:00"
-    },
-    {
       "titulo": "Dólar enfraquece frente às principais moedas em 2025 - Poder360",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYk9XemdJSGpNNHpwbzAxYmNETFNYWG9rMnpJRjFrdmk3eEtzZVlEVFV4V2tfN2NVdWNlaFdKSmxRVU9CVFpvOFVsVE9HQXFkTjBLT0JPU2QwcUtodmtIQVU3dGd4ZG9TNnhtYjRSZkxWeXlzUF9aV3Nza3BvVkdtUDRQdG9fMEtZMmx5X2hDU0pfUlE1elVFVVZWMDU0R2pR?oc=5",
       "categoria": "Câmbio",
       "fonte": "Poder360",
       "data_publicacao": "01/05/2025",
       "data_iso": "2025-05-01T07:00:00+00:00"
-    },
-    {
-      "titulo": "Dólar e tarifas de Trump: por que moeda americana caiu e bolsas subiram forte após EUA paralisarem tarifas por 90 dias - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTcEl4Q2Y1R1pRTERrbEF2blZRRkpZOF9heEdJc0lMVlZqY2o0SHZsczRRc0pDajdYUTRqczg5b0ljazJqMjduR0Q4VlZ1TE9HZkt5V2RGREY3YUlpWU9WOVNB0gFnQVVfeXFMTml5b2RHWHYtRFN3TGNtWEp5UEhOS0lRT09CRnpEWnFldHBRRGtXbXFCRkpPQjhoWHZvSkRzN09LNUl6STlLcklEM3BsQlZuSjlTc1doRWI5aEdoME1GN3Y1ZU9EWWtJYw?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "BBC",
-      "data_publicacao": "09/04/2025",
-      "data_iso": "2025-04-09T07:00:00+00:00"
     },
     {
       "titulo": "Dólar: por que alguns países acusam moeda de ser uma arma dos EUA - BBC",
@@ -394,6 +378,14 @@
       "data_iso": "2023-06-07T07:00:00+00:00"
     },
     {
+      "titulo": "Como China está expandindo influência do yuan na América Latina em meio a disputa global com EUA - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WV0lWUzkxSnNZenhqVGl6WmdmZDMtNW04bVlkZ09nNWp2elZ6dG43YzBPdnRUTDlTN2FYWHBpQWtQb2ttV19vLWhPQ3NxMkxtMzdCQmFydWJQUmw5eDh5YkJR0gFnQVVfeXFMUEdOZl9sQmdJZTVZc1VLaDRCVFJrV3VtbTdVdlNwT1ZGb1pKY2FYdF9tb2tzYWQtejZhV1dwSlZteV9hdWVFUnVrVl90dnQ4ZmtIbUszVTVVRkdFSVJqRGNtS3pNNWwySQ?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "BBC",
+      "data_publicacao": "28/05/2023",
+      "data_iso": "2023-05-28T07:00:00+00:00"
+    },
+    {
       "titulo": "China desafia Trump, afunda o yuan e desencadeia o medo de guerra cambial - El País Brasil",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQjRnem5MX2ZRNk03eVNPcjBCWE8zTnRqdHZkU3NXcHlEdFliemlzb3BWb3pUZEkyZkR1aUFONC1mQVFpRXdjTlBSSnRhSmNVcVVXUVhSMDdrOWRvemNKVHZ3b2oxVjFhbkZWalM4YzZycW9hTEpWX2dMUk9LbVlHatIBlAFBVV95cUxQRXVodUY3NVQyclhOQmNsQVNOaHplMjlUaG9tcFlPOW9PeW1JVTdmMThaUTVDMmYyR3hhM3FqazRRV0pTTWJ2cXZ1T2hfSEs3Q3Nlem5EQXpQMUFVWmc1VlZkOW93YWczdV9YYTVialhvTFZpTl92UURPeF91WXM1OWlfZnpjMWxCWGdtYzQwYnJmN2pp?oc=5",
       "categoria": "Câmbio",
@@ -408,6 +400,14 @@
       "fonte": "UOL Economia",
       "data_publicacao": "30/08/2016",
       "data_iso": "2016-08-30T23:42:51+00:00"
+    },
+    {
+      "titulo": "Dólar Comercial: Cotação de Hoje, Gráficos e tabelas - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Rd0ZoR0dwUFFCTjdUZUk0NjMxNWQtSlhqSTRHeEdGaHFYSzd3YWJLMlNUR04tT180T3hsNnd6TUFOZ21pazZwTHVYeE0ySkh6LTN1RnRaRQ?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "UOL Economia",
+      "data_publicacao": "24/08/2016",
+      "data_iso": "2016-08-24T11:05:05+00:00"
     },
     {
       "titulo": "Por que a China desvaloriza sua moeda? Há duas grandes razões - O GLOBO",
