@@ -1,22 +1,22 @@
 {
-  "coletado_em": "2026-12-11T03:33:56.903557+00:00",
+  "coletado_em": "2026-12-12T03:26:08.586294+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
-      "venda": 5.7344,
-      "data": "10/12/2026",
-      "data_iso": "2026-12-10",
-      "variacao_pct": 0.864,
+      "venda": 5.7407,
+      "data": "11/12/2026",
+      "data_iso": "2026-12-11",
+      "variacao_pct": 0.11,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
     },
     "EUR": {
       "codigo": "EUR",
-      "venda": 6.1834,
-      "data": "10/12/2026",
-      "data_iso": "2026-12-10",
-      "variacao_pct": -0.053,
+      "venda": 6.1919,
+      "data": "11/12/2026",
+      "data_iso": "2026-12-11",
+      "variacao_pct": 0.137,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
@@ -64,14 +64,6 @@
       "fonte": "BPMoney",
       "data_publicacao": "20/11/2026",
       "data_iso": "2026-11-20T08:00:00+00:00"
-    },
-    {
-      "titulo": "B3 revela regras para inclusão de BDRs no Ibovespa a partir de 2027 - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUWJNZXhkTWw3UlNERXNlVUxTbDNMOFNULVNSQXhqd1dhTk9RRXFlSElJM1NkQ1dNVEFfWUJTVjFleVRVd3V6LXlhaDh3azhrT0Q4YXAyVEFTM2xhckNRMmU5VGRpQjNSMmdMRVo2cTBQWkFRZ3ZTMW50S2VJNVY4YVQ2UGtSQmcxLV9KU2E3Vk9hVkZjUHc3T1ZRMUV6UC1MQWdFeWVmU0Yyb1FLRV9HZlZjeGtZUHJEeFo5ZlB5VEJkNkl40gHKAUFVX3lxTE9yd3RmSk9fdGE1T2k5SS1BRXNaNVNXUjl0OUMtcWJ2WWVoRVhKbldNdllYRDNLWU1WQmlRd3hsMDhyMEVUTV9pQ2xUWDRudi1lVXpyQzBxc3dXZmNubkNHVUFNTXRKNFM5ZHFaYllpYXlRVkVkQ1hYYnFYaEltMkpoNDNCeVYweS1leWVhbTRXMHd3NS1ack1qT002cUxJTjl1NjBXSkVGbjJmenZ2T3drSlgxVFpndktsX1pETGlLQ3VzdHpnNzFjRWc?oc=5",
-      "categoria": "Ações",
-      "fonte": "Estadão",
-      "data_publicacao": "18/11/2026",
-      "data_iso": "2026-11-18T08:00:00+00:00"
     },
     {
       "titulo": "Ibovespa abre as portas para empresas 'made in Brazil' listadas nos EUA; veja quais podem entrar no índice - Seu Dinheiro",
@@ -130,10 +122,10 @@
       "data_iso": "2026-10-23T07:00:00+00:00"
     },
     {
-      "titulo": "Agenda de dividendos dos FIIs: confira os fundos que pagam nesta terceira semana de outubro - Bora Investir B3",
+      "titulo": "Agenda de dividendos dos FIIs: confira os fundos que pagam nesta terceira semana de outubro - Bora Investir",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQV3E1Ry0xbm1ldzFkZGFWMzdCMm5WbkJ6ODJpWWR0NWVsTmJBOFZqSi1PV3ZRaWJUZ0xRLWNRSWFtZEpvNVBjTGJpdTZJNnNjNnJ2TERiMXF0RU05QUpZTzJueFd4U1FCb2hrVUJLTnlaLTIwaF9aT2VqODRGbG5uYVhBcXpwUXVSM3czMmxFNFduM1ZwS3ZwVVNPSHluYWgxZFdWZmxGOElkTFBRQXBkZEJQUS1KNW1uZ2RKbFk4Ym9rVjQ4d1VPT0stOTlVV0FQQXNQNVo4aG5fMTVhNDg1dzF6cjZZREVuRUw4Mi1XaWt4MTJDdUdSX0dNeXdpNTFUSWtmQWZzTUZrakJp?oc=5",
       "categoria": "FIIs",
-      "fonte": "Bora Investir B3",
+      "fonte": "Bora Investir",
       "data_publicacao": "19/10/2026",
       "data_iso": "2026-10-19T07:00:00+00:00"
     },
@@ -202,12 +194,12 @@
       "data_iso": "2026-09-14T07:00:00+00:00"
     },
     {
-      "titulo": "Quais empresas movem a B3? Conheça as principais ações e setores da bolsa de valores do Brasil - ADVFN",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWl3dGIybTR6Z242T1otbzJ1REl5ZWpTY2F1UjFkRUQzQkJZSU5ZX3VzdkpqNG1TdGtfcExpeXV6YXdfclRLZ1FiMmdweFZIenBWVU5nWkVYcF9sZGhsdG5YQURxdEJzRE1IT20xdlpUWmlvek5HNV9LY3pIVVdhZkthR1p6V1N0SlV5dzZhR2VkMWkxdkE?oc=5",
+      "titulo": "B3 vai incluir BDRs de empresas brasileiras no índice Ibovespa - Valor Investe",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPam9GNnl1LU5CSXlBbFREbk01ZkRucUFMRFJDUGFtczBQVGdMUzJHTjJORDF5SFp6SUFkUEdDeFBKNGpUTFZVYkxjSmdDN2tnUzFuMUhLMnN1QzRVYjlYb1JSSlBnRHVUNmJ2SmRDWEpmUkpCaUNoTTQxcGZDa3ptODVoNFNwcUxHNm1hcnFZNklEbjlmNkJUOEdqSk11REUtTEtMbEpxVUI1SHlvclRrckhNZDVtZjdhMnkya01EWk41dUlLS2VjOXl5ZWh2X3lFMFpIRHNwUVlHTTc4Y0xtR2FzRzNCbng2M3lkbTE3ZWzSAf8BQVVfeXFMTURvRXBCenp2b2FTaFJWX2gxV1gxQWIwTWN6aDREd29ROGpNNEJqVXZpaFBSRFpVRG9DSjZ6RlRRYnhGNW5GQVFMVDlRR2w1dExIRFliUVR5Q0RZMXdtNE9HN0VMTkhpcFM3TFJNZl9fSXBNRHZQXzVIS0NubGFzWWlRR0hXRFQxUU5uLVBaRzk1YVZYb2x5bHUzTVpfbjF2OUJ4STVOR3MwZXQ4YXdyMWJ0bHoyS1VfSl91X3R6MXBDZWJXLW1OMFBmcE5WbWdtRl9HM2hXUm92eExlTWt0MkxyMVBzTVh4b19sZFlEdDBfV09iNWh5QjVIbTFoSnQ4?oc=5",
       "categoria": "Ações",
-      "fonte": "ADVFN",
-      "data_publicacao": "11/09/2026",
-      "data_iso": "2026-09-11T07:00:00+00:00"
+      "fonte": "Valor Investe",
+      "data_publicacao": "09/09/2026",
+      "data_iso": "2026-09-09T07:00:00+00:00"
     },
     {
       "titulo": "B3 inclui 99 Fundos Imobiliários no Mercado a Termo - Clube FII News",
@@ -240,14 +232,6 @@
       "fonte": "Acontecendo Aqui",
       "data_publicacao": "17/08/2026",
       "data_iso": "2026-08-17T07:00:00+00:00"
-    },
-    {
-      "titulo": "Fundos imobiliários em agosto: corretoras priorizam CDI e tijolo para dividendos - ISTOÉ DINHEIRO",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDJaQnFHMG5Zc2xxV2k5TTdsQzU3RHBjaVJlV3p4aUNmV2VMUklEWmwtQnJOYXJBLTAwbGk3UFFzS0ZvU1V5VVVkUUpYLXYwY0tlaGpoRTIxSTVURmcwSzU4WTAyRl9jZGdzbXJka08zQ3JObGVOalNVQlZUaTB5VXo5TEZLZkdKN3E1Nnc1a01FMDB5eEtaSVdMX0VsYjVmcHd5R3Jza0lOWUMx?oc=5",
-      "categoria": "FIIs",
-      "fonte": "ISTOÉ DINHEIRO",
-      "data_publicacao": "10/08/2026",
-      "data_iso": "2026-08-10T07:00:00+00:00"
     },
     {
       "titulo": "As 10 moedas que mais valorizaram em 2026 - Remessa Online",
@@ -290,12 +274,28 @@
       "data_iso": "2026-07-03T07:00:00+00:00"
     },
     {
+      "titulo": "Novo corte da Selic destaca oportunidades em FIIs - Bora Investir",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUp1UDMwdk1aYVZJS1A0OWhvUkREeTZJeXpXQVZ6a3R5eXc0T0NiR2JsUlcxMTYzb3Y3YXNrX3llLXQyS3FzLXJRVjNrTVlUMl85ZGY5NV8zU2Fxanh1MHVDTzduc093UEloZmxXZEhkYnpNTmpMUDBjRHpsNzZmZHkzVFpWdkJjdnhtQWxoOEJhTVdWWllZV1phNllaSGRJeXBCLTZudmE1bjhxbnR2aHh1LTAzZlprcFg1QXdvTmxoOGhqbnQtcGRpeWtmb3hkVVBGSkZR?oc=5",
+      "categoria": "FIIs",
+      "fonte": "Bora Investir",
+      "data_publicacao": "23/06/2026",
+      "data_iso": "2026-06-23T07:00:00+00:00"
+    },
+    {
       "titulo": "ETFs de Commodities da B3: guia para investir - Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkX3ZMamNyd2U5Ym91NklkcXRmckxYS01seU5ZbXptS2pTOVRTZW9YQUNYR1B6TkRZSFdiMlJXZ05zQktOWEQtbXNmalB4ZERsWm5kUlppNXlQNGJXOFlFQi1PYVV1dXQ3Vnc?oc=5",
       "categoria": "Commodities",
       "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "data_publicacao": "12/05/2026",
       "data_iso": "2026-05-12T07:00:00+00:00"
+    },
+    {
+      "titulo": "Bolsa cai mais de 2% e atinge menor nível desde o fim de março - Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUjE0enQ1cUZrYzN4UWFja3pDdEpwczdLVXhDb0QxUV9wTlF5UlppLW84SlVsUXREa3d5WkFnbHpqR0lRZS1LTEhpeFZRc0kzWXN2S3daNlhSUzZvTWFOMy1tbXBfZV9GQlB3WXFjZlpoQXFoX0xPemttYURSWng3aGUzajdNa2JKRlAwUWNfUGZweTlLSWVBUC1sZlEzTUVEQ2ltVE0taEtFTW52TEtjWW8xbDNKSGFWeWVR?oc=5",
+      "categoria": "Ações",
+      "fonte": "Agência Brasil",
+      "data_publicacao": "07/05/2026",
+      "data_iso": "2026-05-07T07:00:00+00:00"
     },
     {
       "titulo": "FIIs superam 3,07 milhões de investidores na B3 em 2026 - Suno - Investimentos Inteligentes",
@@ -344,6 +344,14 @@
       "fonte": "InfoMoney",
       "data_publicacao": "02/03/2026",
       "data_iso": "2026-03-02T08:00:00+00:00"
+    },
+    {
+      "titulo": "Moeda da China já é a 4ª mais usada no mundo: veja o que isso tem a ver com ideias de Lula para o Brics - O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc0ZrMFFUTXJHM3ItdzV4QjUxLVFQZnF2S2tJVzgxa3oyeThlRTMyQjhVV19rZ05sSFQ4WXl6dFdSam5MLUpsQzk3c0ZvNmg5aTVfeHhMajQxUk1Ea0FINkhnNVFBcEhjTWlBUWM4aDVtOV9RWnBCV2RJZFpQZHFpMDhqcjFZZEltNk1MNE5qaU1BN19uZk4xOGItT2lLVWtab2xISndRZWNneGtJVndwMXczTjE1a01fSXdCN3NCQVkzeFdocEZHREVoT01VMzhjeUVKRkdrZWFyaXc1Z05rQU5ib2VMSlF3SWJ4MHd4b1ZCaG_SAYICQVVfeXFMT1JNUXBQYUxtazZZMlBJYXlHRHdaeGozc1BzdmNsRkJ6VTF4eVBlNFFzUjJRX2tEUkJvVmRIc1J4UXItOS1NTVFxa0ZDdTRmVDNTSnBqWWlzMlE1Wkg4endUUFhURHAzcFhYR053RUFPeFl2d3R1QXRqTXJLRk5UQWxDTW90cFdMS3B5NEVBV3lwTDhaVUJPMklzcWROeE0wMHBqYmhvZzc3Smxzdk03TXJaTnlwcTVROU5rWGZHMUtmSHdDWWI3amJzYTUyczlSWWZ4ZzdSRHVFSEVINDBrWTEwY3VJY1REOVh2ZDh0MjZKTExCOXJvVDJ0SXpNR0ZHNm53?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "O GLOBO",
+      "data_publicacao": "13/05/2025",
+      "data_iso": "2025-05-13T07:00:00+00:00"
     },
     {
       "titulo": "Dólar enfraquece frente às principais moedas em 2025 - Poder360",
@@ -400,14 +408,6 @@
       "fonte": "UOL Economia",
       "data_publicacao": "30/08/2016",
       "data_iso": "2016-08-30T23:42:51+00:00"
-    },
-    {
-      "titulo": "Dólar Comercial: Cotação de Hoje, Gráficos e tabelas - UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Rd0ZoR0dwUFFCTjdUZUk0NjMxNWQtSlhqSTRHeEdGaHFYSzd3YWJLMlNUR04tT180T3hsNnd6TUFOZ21pazZwTHVYeE0ySkh6LTN1RnRaRQ?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "UOL Economia",
-      "data_publicacao": "24/08/2016",
-      "data_iso": "2016-08-24T11:05:05+00:00"
     },
     {
       "titulo": "Por que a China desvaloriza sua moeda? Há duas grandes razões - O GLOBO",
