@@ -1,22 +1,22 @@
 {
-  "coletado_em": "2026-12-15T07:43:01.316980+00:00",
+  "coletado_em": "2026-12-16T04:46:11.947483+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
-      "venda": 5.7686,
-      "data": "14/12/2026",
-      "data_iso": "2026-12-14",
-      "variacao_pct": 0.486,
+      "venda": 5.7868,
+      "data": "15/12/2026",
+      "data_iso": "2026-12-15",
+      "variacao_pct": 0.316,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
     },
     "EUR": {
       "codigo": "EUR",
-      "venda": 6.1961,
-      "data": "14/12/2026",
-      "data_iso": "2026-12-14",
-      "variacao_pct": 0.068,
+      "venda": 6.2208,
+      "data": "15/12/2026",
+      "data_iso": "2026-12-15",
+      "variacao_pct": 0.399,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
@@ -34,6 +34,14 @@
   },
   "noticias": [
     {
+      "titulo": "Dólar hoje: cotação do dólar em tempo real - Remessa Online",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jOTJvOVl5emRVbGhYY3NqQ1ZOeGliV0dBb1pCUGFjX2d5S2xNbWUtT2lFUlpVaE1SS1RGNHlXX3NHazJBTklPdkRGSmkyOU4xUFFqZGh5N2tqQ2ljcjJiUnYtVlI?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "Remessa Online",
+      "data_publicacao": "10/12/2026",
+      "data_iso": "2026-12-10T16:39:31+00:00"
+    },
+    {
       "titulo": "Fundos imobiliários (FIIs) atingem recorde triplo em janeiro: investidores, custódia e ADTV - Bora Investir",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOelZ1TWVGQmRZbkxSbGk3eEU2NVc0RFVuRG5xaVVMalRUNXNCeGRGX1o5ZGJHa3V5dHNGU2FVUkZsM19DQkpRSmxpUEg5RUZEYTA4dXRyZHZFd0hESlM3Z25xRThBaGJKQi1NSjU2M3BlYlJZc2VrWmZmZHItaGFYZ0N0OU84a0dsak9wVml1NUJFdlg1QUwtaGlxNXRXQUt3M1pIellNcHJZUnB2b3A4ZTNsd3lOLVY1a00tNGJVZVJWbWowYmgyRE5CV2dYT3k4aklDLWlWcGhaMU83dy1SX0tzQWtkR01Fa092eUxXbnpqVjI4cTJkVnBxT2VkUGg0aWxzN21NQjk?oc=5",
       "categoria": "FIIs",
@@ -42,18 +50,18 @@
       "data_iso": "2026-12-02T08:00:00+00:00"
     },
     {
+      "titulo": "Queda da Bolsa acelera para 2%; bancos pressionam - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTRIWmZrTTNLYnZ6enp6T3RUZTcxQWNSS3BaUVVBMWdtLXZBbDFMSHdKZFg4TG8wRUFONjE2NTR1QU1fenc5bFlhVUVOWEx6U3dnU0hMMDNTU3hydkJTVGpySURmSGF4VUJGOW9Ubko2WTRnbFNibUcyNnh1U0I4T3V1X1RrblVfZnhFYm5meUQ2bWJqaFFJbU5seDVJaXhQVzJKRk1n?oc=5",
+      "categoria": "Ações",
+      "fonte": "UOL Economia",
+      "data_publicacao": "01/12/2026",
+      "data_iso": "2026-12-01T08:00:00+00:00"
+    },
+    {
       "titulo": "Dividendo não é tudo: FIIs pagam todo mês, mas perdem para o CDI, diz estudo; entenda o que pesa contra os fundos na B3 - Seu Dinheiro",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY0NhbXRQd05DeDE2WkVTZXF5eDQ2X1VjN2tQeVRWWmVHelRSUnQtaG9YNDFKTU1YRnhJNG14MXFvZE9la043SUJmdDhIQXhVRXJwV1pvMjZCTFV2d1JQc01oeG1EM2FNeVdSWnhzeTQ4T0I2WHUycGJfLTFMbnlPLTdXLTlGel8wS1RWRk9wbHVjSG1DT05OeDV6YXFSdDJPZ1R4THZyNWF0QXR3Q2NVWnBxaWRoT0ZEX1FuYXlWV2FEeXVpcDJ3ankzcHQ1NG1BUkk0amNPU0YzWTFQc1Azdnl6Z0VBRC16RGRr?oc=5",
       "categoria": "FIIs",
       "fonte": "Seu Dinheiro",
-      "data_publicacao": "27/11/2026",
-      "data_iso": "2026-11-27T08:00:00+00:00"
-    },
-    {
-      "titulo": "11 ações do Ibovespa subiram mais de 6% nesta sexta após anúncio de Trabuco - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRXNDMFh3V1VORFVoWmxwNUxSU2RrdmxmSnJFc19YWFNTazZkV21kWURQZjVoX290Yk5yd0Vsa0puZWNZWTN5OGpYYWhUZlBSYS1LbF9aY21hX0dVd1BSbFE4ZVR3YXNxTmE2M3JBRzBfcEN6akxzRTlkX3N2UmVXMWpHLTBnREI1S0s3V3FPRDlvVkN3bW5SZFF3Rll4ZkJhMF9kUFd3X0prS2Y4RWlBZmdTUTd5cF85aGVha2NVeGE3bXh2TUNR0gHMAUFVX3lxTE43U19ZT19qWmR6XzlQOW1GdjF4MHY5WmRQclpVWXNUek1pTVV3dUxybTh1Z0t6UE05azVzV2cyTmFfM1VpcmkxenRmSUI0M0JLMjgxQUlfSGF5bUI4U3BCX2JJV3E1RDd5cFBWZXNtQWVzVEJMTThUdUQ4UXEzdk84cW1lRnZZQmt6bXJJRXQyT0RuRllJLVEtNzAyNHNVWi1zRXhkaFkxZ1dlcTNNUmNIbnNCYnNmT2k3d1dlNzZyMFZoOTJjNWZDWGVlcg?oc=5",
-      "categoria": "Ações",
-      "fonte": "InfoMoney",
       "data_publicacao": "27/11/2026",
       "data_iso": "2026-11-27T08:00:00+00:00"
     },
@@ -106,12 +114,12 @@
       "data_iso": "2026-11-17T08:00:00+00:00"
     },
     {
-      "titulo": "Empresas perdem R$ 948,8 bilhões em valor de mercado em uma semana - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWNBMHhyVlJMTXVJM1JRNWtuN2QzMDEzYWdIekRfblRtcWphOW1HSFRWdXk3M18tWGgtQ2RCSnlGZVp4UmJIWFJYZGhuMnFBZHpFc1RWRm43dVd0Z3pGME1Mc0hlTnVPdjJYTnR3dU5VM3BiUU5PeDVfaU9tZU5ZZFBFbVhnMjZrQ3VoZnZ6SUxadVpUclRjMU9BMllzV25MVUZV?oc=5",
+      "titulo": "Pela primeira vez em quase 60 anos, Ibovespa terá ações de empresas brasileiras listadas no exterior - O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNlJManBqc1d6cWpJWnNSU2FTczFuTkxTcWlPeU9IUlZPQ1MwQmRVNDFoTm90blVwUGtiWWdTS0x5ZHFQZnNvQnJXeUxEdTNjeE5ZdC04bnlPZEZfQkZkS0I1X0k1WVluSi1fbXVHUDVoRU44X1lQZkVyYnRKVHFSYV83Um5jNkZYeUdJN3VMZUFJWG1OZzMtODAzN2Q1elZMWXRsTNIBswFBVV95cUxNdjB0SE5XbXlHdTZxMWhtTC1kbGdPVEJsMV9wN3VNYUpSYzRBODJaOUpWdEpwY1hHd2JYNDR6a2hJU1JNNUs2SDFsbFkwc29SVFZabkstME13aUJHa3dCWjYxeXY5ZHJHMjRfVDBmTnY3anNoN2I2TTZJR3VUbG1TeGo5M0RTNE93QjdkZkxFNmpheUdkR1VQNFNBSFdGSGM2aDV6TjVFWXZmOEpqQUV2UFhjVQ?oc=5",
       "categoria": "Ações",
-      "fonte": "Poder360",
-      "data_publicacao": "31/10/2026",
-      "data_iso": "2026-10-31T07:00:00+00:00"
+      "fonte": "O GLOBO",
+      "data_publicacao": "17/11/2026",
+      "data_iso": "2026-11-17T08:00:00+00:00"
     },
     {
       "titulo": "Ibovespa desaba após reeleição de Lula e ações recuam até 58%; veja as maiores quedas - G1",
@@ -122,10 +130,26 @@
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
     {
+      "titulo": "Ibovespa desaba 13% após eleição, em dia de circuit breaker; dólar dispara 8% - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDA4WW8xM2FMNUpXZTEtX0U0Qlh4bVFFa3kwaEpuMUJSNVhDN3F3TFktVUJzdzZ6RGswaUJxd1hOWllGUVZsS00yeWh1SzhOUlFScjZaUkxTRGtWcS16MldJZlo2aEVyZ1Z6Unh0M1BoUlJuMHliTTlCc0ZCN3d2OWhyQ1dkbDdwQWVROVFBcw?oc=5",
+      "categoria": "Ações",
+      "fonte": "InfoMoney",
+      "data_publicacao": "26/10/2026",
+      "data_iso": "2026-10-26T07:00:00+00:00"
+    },
+    {
       "titulo": "Reeleição de Lula: Ibovespa derrete quase 14% e dólar tem maior oscilação desde janeiro de 1999 - Estadão",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNm1GTjRzX3dVNVNnSUozbjV3ZHJKRWkwNXQydEp6dEE4eHAwV21NbW5xS201NWRLSnY0ZTAzdmFDdTI5YXVzWHVoRzNBTXZUdkRfdlNSSnFEUUlyeWxQUnl1Q0ZhU2FYRFY1ZXpiNXNGajhZYjFfdG9PZVdxSlVhbEJiSlpQbzZ4YXFZN3ZBUWdFSDNKd2k5U0V2d0FDeHhEZldHQnJOM291Mnl1YnY4ZmhpMEY3TGFEZXhFZnhOZmo4YUxMY0dPLU9JektmTzNyaDl30gHYAUFVX3lxTE90NWZqTG42dVhCWE5MVkg3d1lNeHdjckdRQ3llTnFLa3FfU3Z0Y2ZiS2VhNmJRbUNHWXBMdmN2ZmhhcndnUWllekxnb1FjcVVuVHBIYXNueWxiVWdJeVF4cjV6ZEtOX29PSlNyQXFFYUhkY0YzeGdvSmduY0hMWG1iZFJnei1jWlh5T0ZSVUUyWTdXWFlSb1U2bngxUjd6STFTV0pCeVlqR3lqNG9kWEJLSGhpN0ZmQS1HOUVPcEx1UllBUUNIUzBFTFd2VnNzZ1V2UU8xaUFidA?oc=5",
       "categoria": "Ações",
       "fonte": "Estadão",
+      "data_publicacao": "26/10/2026",
+      "data_iso": "2026-10-26T07:00:00+00:00"
+    },
+    {
+      "titulo": "Circuit breaker: o que é, como funciona e quando é acionado na B3 - Safra",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOXlEYkNNMTZZRG9TQjEwb1huMmRNUk1va3dMSE8zdl9GbnlPaUk3eVBXWDlVa05NV0x0UVhIaUR3N3RKRDBfdGd0MGtDeEJhTDJWRW9GUXFpUWozSVdKTDhCYzFuMHFPdnFqYVlwNlE4a3BjbzY4ZGhpN0dvYmFhOGRR?oc=5",
+      "categoria": "Ações",
+      "fonte": "Safra",
       "data_publicacao": "26/10/2026",
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
@@ -144,14 +168,6 @@
       "fonte": "CNN Brasil",
       "data_publicacao": "08/10/2026",
       "data_iso": "2026-10-08T07:00:00+00:00"
-    },
-    {
-      "titulo": "Ibovespa supera 200 mil pontos pela primeira vez após 1º turno das eleições - UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdkgxRmZFMThQUmdmSjBOYlkwOW1INEw2RGd5M1Zuc1BSay1sRVVyR1phdkhvN0xKLXpQbkZtYW50YXl3YnhKeVNzNUgwY1RIZjJjb1JlREVkRkJRUTF4YWxOX2FuMzZlaERBQXo5WEFYUFZfVWVMUXB0QXd5ZWdkSTFFTFlBTjBUcXY5d1dZZWtienp0YWp0ajRvQWpsTjFoT3VWOEZrN0dLdDcxQ0IzTVZFSjlLNVBjbkxUT3o4ZktqeHIt?oc=5",
-      "categoria": "Ações",
-      "fonte": "UOL Economia",
-      "data_publicacao": "05/10/2026",
-      "data_iso": "2026-10-05T07:00:00+00:00"
     },
     {
       "titulo": "Comprar hoje e pagar depois: entenda como funciona a operação a termo de FIIs pela B3 - InfoMoney",
@@ -186,14 +202,6 @@
       "data_iso": "2026-09-17T07:00:00+00:00"
     },
     {
-      "titulo": "Quais empresas movem a B3? Conheça as principais ações e setores da bolsa de valores do Brasil - ADVFN",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWl3dGIybTR6Z242T1otbzJ1REl5ZWpTY2F1UjFkRUQzQkJZSU5ZX3VzdkpqNG1TdGtfcExpeXV6YXdfclRLZ1FiMmdweFZIenBWVU5nWkVYcF9sZGhsdG5YQURxdEJzRE1IT20xdlpUWmlvek5HNV9LY3pIVVdhZkthR1p6V1N0SlV5dzZhR2VkMWkxdkE?oc=5",
-      "categoria": "Ações",
-      "fonte": "ADVFN",
-      "data_publicacao": "11/09/2026",
-      "data_iso": "2026-09-11T07:00:00+00:00"
-    },
-    {
       "titulo": "B3 inclui 99 Fundos Imobiliários no Mercado a Termo - Clube FII News",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQUtPNVFDODQzVU1VVFZOWFlFYXRtM3lmUzg2cE4yMzJfQXNTRDhQZ0pMb0loeXE1N3RabWhkN09tY2NfY0Y4d05KdDItWk5xWEI2X0kyeXRNNUdlZG43MDhSV0Y0VGZXdmRtQjAyRVkxYkdnYmxsRXR3d01nM2FKdGs2dHV0d2w2MW9OTEk5SjlEREdRcVE?oc=5",
       "categoria": "FIIs",
@@ -218,12 +226,28 @@
       "data_iso": "2026-08-17T07:00:00+00:00"
     },
     {
+      "titulo": "Fundos imobiliários em agosto: corretoras priorizam CDI e tijolo para dividendos - ISTOÉ DINHEIRO",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDJaQnFHMG5Zc2xxV2k5TTdsQzU3RHBjaVJlV3p4aUNmV2VMUklEWmwtQnJOYXJBLTAwbGk3UFFzS0ZvU1V5VVVkUUpYLXYwY0tlaGpoRTIxSTVURmcwSzU4WTAyRl9jZGdzbXJka08zQ3JObGVOalNVQlZUaTB5VXo5TEZLZkdKN3E1Nnc1a01FMDB5eEtaSVdMX0VsYjVmcHd5R3Jza0lOWUMx?oc=5",
+      "categoria": "FIIs",
+      "fonte": "ISTOÉ DINHEIRO",
+      "data_publicacao": "10/08/2026",
+      "data_iso": "2026-08-10T07:00:00+00:00"
+    },
+    {
       "titulo": "Mercados globais operam entre cautela e oportunidades; Ibovespa acompanha exterior, Selic a 14% e commodities sustentam o agronegócio - Portal do Agronegócio",
       "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOQk1YRkExaE9rdUh2XzdNdnl2ODQzU21RVEhSOGpoSEJ4UGlXTFNDWHVNWnE2YW1HaXhTaWRESXFzSEU5SVhGa3phVVNMRG1LMlNPSXhER0RCVmxNSFdhVUt2MURBNlMweE11ZW9reXZvcEtyWERSRDhBMlVPNURQSGJFdzZwQUhtdUpWSFAzVEhCeVpZUlQwYlNzSHRObDY2QUNJQzh4RXZ5SGZDcFczRE8waGJKM0tHVF96SG5oOU1pZW9WTjgxZDdNSDZHWEg3R09CM1ZKWWJZaGNnN3huWjNwZ1N0X1VhMzVYeUpldmxUNXR1SE9FZFR5NHoxTnBKNmYtRWNicUxaLXUtYk5nOEotTmRkb2xkUmNoTkxWTXgxN0xkaHNva2JGY1kzekU?oc=5",
       "categoria": "Commodities",
       "fonte": "Portal do Agronegócio",
       "data_publicacao": "06/08/2026",
       "data_iso": "2026-08-06T07:00:00+00:00"
+    },
+    {
+      "titulo": "Calendário dos FIIs em agosto: confira as datas e os dividendos do mês - ISTOÉ DINHEIRO",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU05LTWxkWlVlWE8zcGpvNGVYeGUxcktYN0NEZEVEQWtLQWQwNFRuWjVucm81dkdCVm91TUdjM2I3ZzdQVl9Rc1p0NEg5d1IyMnFCdmo2TDQ4Sm9YMGdYNTR6cjlyZi1QU0t3UjZlMldFdGlWcW5DejhIcXVBcWNldXJqVFlJNExiWmN5cUQxdTBVV01Cc3VpRmdjLVI3LUU?oc=5",
+      "categoria": "FIIs",
+      "fonte": "ISTOÉ DINHEIRO",
+      "data_publicacao": "04/08/2026",
+      "data_iso": "2026-08-04T07:00:00+00:00"
     },
     {
       "titulo": "Investimentos em bolsa no 2º semestre: quais as perspectivas e setores para ficar de olho - Bora Investir",
@@ -234,28 +258,12 @@
       "data_iso": "2026-07-29T07:00:00+00:00"
     },
     {
-      "titulo": "As 10 moedas que mais valorizaram em 2026 - Remessa Online",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTMnB3OWxLQkZ3YVl2cU9JZlVvNU42aG53UWt6MUpRWFJBdVBLeFNUS3A2OFEweFVuRlFOdGtqWkZBekxUOGtVbW01RUdKYnNrN1drTHl5V3RUdnJWQ01aNko3eVNsdXlHTy02WnFIakFSaV9ZcTRLeHNfRQ?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "Remessa Online",
-      "data_publicacao": "27/07/2026",
-      "data_iso": "2026-07-27T07:00:00+00:00"
-    },
-    {
       "titulo": "O que é uma commodity? - StoneX",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1bUQ0Y0JlWXkwcVg5Nlh3eU5RNkptQUp3S3FENUpDUmV5STRaUEhGMlE0dDBzb2lYaWFrbUdTbmExOEh0TVB1M2NDUVR1NlNyajR2WklCcmNMZmh5eFczb3o3VzhOdTl5azlLMHdmQmZibWZSektVbg?oc=5",
       "categoria": "Commodities",
       "fonte": "StoneX",
       "data_publicacao": "22/07/2026",
       "data_iso": "2026-07-22T19:14:39+00:00"
-    },
-    {
-      "titulo": "FIIs ganham 41 mil novos investidores em junho e chegam a 3,25 milhões na B3 - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNanJXMnRjcmJxTV80QjNjTVFydFJiNWRoeDhLd2wwcUYzbVdtaHZGcW5QYXZwaHc2a3I3S1UzY3RzOTFMcVkyUjZ3MFVfQ0FvUnJkWk16WmN5aHdxTWVZc3o0RWlzUzR5MHVod3ZmVGh5d3BNb181djFRNlBsNVBzbThTc2hySjlQaFNoeG05T1pMTVdCN3IwMWpTMWJ2TW5YY3NBY3d6cDVKWHRqaFNwYlhJajZ0aXFnYzBV0gHAAUFVX3lxTFBEMHBzV0lZN1F4X09HXzFPMlFTc3lVZlA0N0NFQUQwM3RMSXh6dHdmSm5hc2MtNm9jaVN2cHpQV1NrVGhHSFFVWWN0NHVtNlFyakJmX25kUUZ6Q0o5WUF6SnBCTGZFTjRFTWxNaGRDeVc2c1c0RmR2b3BoWWtacjBJQlFFbDlITy1WbnNlOUtELWxWWVZxdXpQY1pwaXI2TEhHODBhUjZlZkdZcW1XUDJNbmYtZjkzOXA2WFlpNkhNNQ?oc=5",
-      "categoria": "FIIs",
-      "fonte": "InfoMoney",
-      "data_publicacao": "20/07/2026",
-      "data_iso": "2026-07-20T07:00:00+00:00"
     },
     {
       "titulo": "ETFs de Commodities: uma porta estratégica para diversificar em dólar - connection.avenue.us",
@@ -272,6 +280,14 @@
       "fonte": "Bora Investir",
       "data_publicacao": "23/06/2026",
       "data_iso": "2026-06-23T07:00:00+00:00"
+    },
+    {
+      "titulo": "Como usar ETFs na carteira? Conheça a variedade de fundos de índice disponíveis e veja como montar um portfólio só com eles - Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORFV1Nml0VWNDYk4tQ0hKSkhYYmNLaXg1Z01jQ013S3QtS091SVpaS09rcTFjdlJ5STkxU1FOdWc3MU80UnJqTGFrcFQyNjlfYmNHTXViY0ZfS3FsNWVOak5DZC1rTEowS0ZyX3NpWGxHRjF6WmJaYlB2Mnl0eHRCd3lDdDQ0YXlIQnhVbnhaeXJrbEo5U0d3dVVRUV8tUFdnQmhGV2dKOEl6ampDMFRqbU9tclRJbWk1Qk9SLTNMcW1feUk1azBadmM5VzZkSm4zTGhiLXUwZ1d5SE1Mak9EelpwWk9zcmpOT3VfNnlGWkNreURZQkdGZVYtMzZhUQ?oc=5",
+      "categoria": "Commodities",
+      "fonte": "Seu Dinheiro",
+      "data_publicacao": "25/05/2026",
+      "data_iso": "2026-05-25T07:00:00+00:00"
     },
     {
       "titulo": "ETFs de Commodities da B3: guia para investir - Investing.com Brasil - Finanças, Câmbio e Investimentos",
@@ -306,28 +322,12 @@
       "data_iso": "2026-04-06T07:00:00+00:00"
     },
     {
-      "titulo": "FIIs superam 3,07 milhões de investidores na B3 em 2026 - Suno - Investimentos Inteligentes",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ1VBTk9lRm1MOFdLd2tTR2tBMzBrSlVlMlBQLTVOaHNPTngyaFVzTHVtZTVsLXM1dlNVeUZyRlFCeVdTSUc1VkI1U0JOV3ZLeGE5U2xMOGlpRTBHVDVZY3JkRXNQel9TLWlpblJobE1lNlBTc1I5bmVmQlRVMHlFbmRBa9IBiAFBVV95cUxNdHcwaE1jVzJuVk1uVnhkYUhLeVN4ZGpaZXpaNWRqYUZkRXhvOC1DdDRZTVNvUWdVUzZiRVR2RXowb0NrTThMNTFQMURaWktfQ3VxOFRQOS12bHpDZndSZ1MtSllUWmNUTUZiWnBieHdialA1cXlKR1ZhaGp4S2RBV0UxR1V4NmI4?oc=5",
-      "categoria": "FIIs",
-      "fonte": "Suno - Investimentos Inteligentes",
-      "data_publicacao": "16/03/2026",
-      "data_iso": "2026-03-16T07:00:00+00:00"
-    },
-    {
       "titulo": "O cenário acionário do GPA (Companhia Brasileira de Distribuição) registrou uma mudança significativa nesta quinta-feira (12 de março de 2026). O investidor Silvio Tini de Araújo, por meio de sua holding Bonsucex, elevou sua parti",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Oek9yUGEyTmZpNWVyUjlDdEhQUndvMG1vYVNpekd3ZEhtdC1zVWpZVTRzZ3V1R1RuQzZlQUM5c2Yzek14R2xIQVBDQ2ktV3B5X1E?oc=5",
       "categoria": "Commodities",
       "fonte": "Instagram",
       "data_publicacao": "14/03/2026",
       "data_iso": "2026-03-14T07:00:00+00:00"
-    },
-    {
-      "titulo": "Como a guerra do Irã pode impactar os preços e a economia do Brasil - ISTOÉ DINHEIRO",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZdWl3SE01YVpQVld1eTg4eE9yQ2Q4VnFKOEtMNzM5Z1pqM2ozbkxsemRqZGdacVlnQlVISUp1dU9IWEpLRUFFOTBuaDZCYzRZdVNRTjJIOGswbWs0cnpNUnphdjFOWUkwZlVSVVVQbEY3QQ?oc=5",
-      "categoria": "Commodities",
-      "fonte": "ISTOÉ DINHEIRO",
-      "data_publicacao": "03/03/2026",
-      "data_iso": "2026-03-03T08:00:00+00:00"
     },
     {
       "titulo": "Como commodities agrícolas são afetadas pela escalada do conflito no Oriente Médio? - InfoMoney",
@@ -338,20 +338,12 @@
       "data_iso": "2026-03-02T08:00:00+00:00"
     },
     {
-      "titulo": "Por que o yuan cresce, mas ainda está longe de desbancar o dólar - G1",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY183YnZEX2cxYW13Uy1VVFgwSlpBTXBXVE85VEtYMzBaRW9Ucmt2MXdpSEFlMUthX0lBZ21mTUJmVHFaQlhGRDFFVUNZUUdHU29iVFpTeGNfUXdtN3ZVNXllTVZyTkxpbHI5UmpXZk91c1Z2TjZSWExDRDgtM3JFMzYtc1IxakxDblowXzZKanRmMlRRZWRyNUZpa3RLMmdBc1ZBc1FpR09wcWc0UHBxaUVxMFBmRWl1aGfSAcgBQVVfeXFMUDBsMXlkVThZTHFIV2ZmUmdmVURMcWRJQ01kVzgzU1VqSkpQX0ZMSmFzdDkxd2hGOC1ROG04WUhxNmdsczk1VVJrLW1lSW5CbnhINUlobTZPeFNLTTFNUk1Rd004OC1oYldiWGN0VmJrY3dvTC1Sanh3V2sxTHFPTlVwaHQzTWhzNGp2T1BIQi1kMlZ5U1Qwc0tUQTY5UG4xRm42WGRTdmkzU0ZCSHl6SDJLRlJqb1ZDTVhLT1NMVU9lNmRsLVAyUlo?oc=5",
+      "titulo": "Moeda da China já é a 4ª mais usada no mundo: veja o que isso tem a ver com ideias de Lula para o Brics - O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc0ZrMFFUTXJHM3ItdzV4QjUxLVFQZnF2S2tJVzgxa3oyeThlRTMyQjhVV19rZ05sSFQ4WXl6dFdSam5MLUpsQzk3c0ZvNmg5aTVfeHhMajQxUk1Ea0FINkhnNVFBcEhjTWlBUWM4aDVtOV9RWnBCV2RJZFpQZHFpMDhqcjFZZEltNk1MNE5qaU1BN19uZk4xOGItT2lLVWtab2xISndRZWNneGtJVndwMXczTjE1a01fSXdCN3NCQVkzeFdocEZHREVoT01VMzhjeUVKRkdrZWFyaXc1Z05rQU5ib2VMSlF3SWJ4MHd4b1ZCaG_SAYICQVVfeXFMT1JNUXBQYUxtazZZMlBJYXlHRHdaeGozc1BzdmNsRkJ6VTF4eVBlNFFzUjJRX2tEUkJvVmRIc1J4UXItOS1NTVFxa0ZDdTRmVDNTSnBqWWlzMlE1Wkg4endUUFhURHAzcFhYR053RUFPeFl2d3R1QXRqTXJLRk5UQWxDTW90cFdMS3B5NEVBV3lwTDhaVUJPMklzcWROeE0wMHBqYmhvZzc3Smxzdk03TXJaTnlwcTVROU5rWGZHMUtmSHdDWWI3amJzYTUyczlSWWZ4ZzdSRHVFSEVINDBrWTEwY3VJY1REOVh2ZDh0MjZKTExCOXJvVDJ0SXpNR0ZHNm53?oc=5",
       "categoria": "Câmbio",
-      "fonte": "G1",
-      "data_publicacao": "10/11/2025",
-      "data_iso": "2025-11-10T08:00:00+00:00"
-    },
-    {
-      "titulo": "Dólar enfraquece frente às principais moedas em 2025 - Poder360",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYk9XemdJSGpNNHpwbzAxYmNETFNYWG9rMnpJRjFrdmk3eEtzZVlEVFV4V2tfN2NVdWNlaFdKSmxRVU9CVFpvOFVsVE9HQXFkTjBLT0JPU2QwcUtodmtIQVU3dGd4ZG9TNnhtYjRSZkxWeXlzUF9aV3Nza3BvVkdtUDRQdG9fMEtZMmx5X2hDU0pfUlE1elVFVVZWMDU0R2pR?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "Poder360",
-      "data_publicacao": "01/05/2025",
-      "data_iso": "2025-05-01T07:00:00+00:00"
+      "fonte": "O GLOBO",
+      "data_publicacao": "13/05/2025",
+      "data_iso": "2025-05-13T07:00:00+00:00"
     },
     {
       "titulo": "Dólar: por que alguns países acusam moeda de ser uma arma dos EUA - BBC",
@@ -416,6 +408,14 @@
       "fonte": "UOL Economia",
       "data_publicacao": "30/08/2016",
       "data_iso": "2016-08-30T23:42:51+00:00"
+    },
+    {
+      "titulo": "Por que a China desvaloriza sua moeda? Há duas grandes razões - O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeDZuX05lS01iUUlwYUpPSlQ0SnZsbGh6d1NLVG9MM0pqeU5QVHBtLWpaUjM0MTduUzZlN0FDSjNtSDBuaml0OXVoMDFEby1DQi1jUFExNDhmaGFLZEw3c3lGd3BPSVBlRGNoMFktazlmVHVCNTNkd3dDVUdWcGxXV3RZYmxQSHgtV3RETVF1MHY5aXF6SnRBelZwdWQ4RDZzZ3phRGtHZGVocnZmelNR0gG-AUFVX3lxTE9OX2VRTVdfWGsyZ0dPSkpPT2xRckNOQV8yb0RiWkJEZnZNUy1qSTVfR0xuaURtOWx0MXd4LVlFcENzOG93SDgtdjYtYV91NzhvVGRRWjFsSUlMYkc4dTl2Z1l5N1p5R1BNSVRuTnJNZXJFal9BTG4yaWhldnBORHg1Qy0wbW1Jd3dKX3hwUjZaV2NwZi0zcWhJTUxVcUlTcmdsUEtsTklZQjhuOGctNWRSQ3NndE5INXVaWTZqRHc?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "O GLOBO",
+      "data_publicacao": "13/08/2015",
+      "data_iso": "2015-08-13T07:00:00+00:00"
     }
   ],
   "avisos": [
