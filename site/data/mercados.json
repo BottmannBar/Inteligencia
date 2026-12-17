@@ -1,22 +1,22 @@
 {
-  "coletado_em": "2026-12-17T02:29:29.500357+00:00",
+  "coletado_em": "2026-12-17T16:39:10.470693+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
-      "venda": 5.7691,
-      "data": "16/12/2026",
-      "data_iso": "2026-12-16",
-      "variacao_pct": -0.306,
+      "venda": 5.7256,
+      "data": "17/12/2026",
+      "data_iso": "2026-12-17",
+      "variacao_pct": -0.754,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
     },
     "EUR": {
       "codigo": "EUR",
-      "venda": 6.1643,
-      "data": "16/12/2026",
-      "data_iso": "2026-12-16",
-      "variacao_pct": -0.908,
+      "venda": 6.127,
+      "data": "17/12/2026",
+      "data_iso": "2026-12-17",
+      "variacao_pct": -0.605,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
@@ -74,14 +74,6 @@
       "data_iso": "2026-11-27T08:00:00+00:00"
     },
     {
-      "titulo": "“Efeito Trabuco”: Bolsa brasileira ganha R$ 232 bilhões em valor de mercado em um dia - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXBCMmlfb3htQXMtMkE2Y1NjdU9RYVFZZ2lLa29WQVlLVzdrUW1kU0NXZzloMmpYUlhieWJHVl9uR3lRRjFBbjkxT3JvaGtycE9iTjVKNVBOOFdFaHVBcVhQQ0w0bUV1aDA5VHBHZHd6X1E2OF9iSW5ROTJkYUJJNnNNcjB3d1lfOWVQdW5ZNzYwLVh3X2pIc1NOMXlFYUN6aXB6ZG01UUhadkVHZzVuTU1EOHdqXzI5WWY3eNIBwgFBVV95cUxQN29qZGdwZWxKSGZJQUpNS3pzaWdtYVVzbnpqTnZxWkRpQW9MRFZES1NaUlVRNjMwaEllUWgzNE1xMENvVkVGdnNwcFFtRVdwUVA5d0FSc0hhakZIbi1pd0QxSmxrb3ZmdUNGR0V0MHp0MWpzQmdLS3JmQzdzUFZ1akxZN25RXzdtU0k4WHJMX3FsdGlLUnRTYnV2RTNlYk1nR0xfdHk4S3NCWkxZamdPNjhzMmtyWVI0YVFsbkdoTE43UQ?oc=5",
-      "categoria": "Ações",
-      "fonte": "InfoMoney",
-      "data_publicacao": "26/11/2026",
-      "data_iso": "2026-11-26T08:00:00+00:00"
-    },
-    {
       "titulo": "Um mês após eleição de Lula, Bolsa perde R$ 1 trilhão: veja ações que mais subiram e caíram - Exame",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQXBCM09LQWtrY1otUkkzTG1lUXJVMDBlbGtQSWR4RVZTZ2VTaklMeVUzV3lBWHBwcEZUSGNscnNyRXNqeWZha2lmMTBnOVZvZ2RxSXdEMzB0OHFIVU9oMmNTeHhsVGlOaWFYVFdoU0VscDZHTmdhUlo1aWpaQjdTTGE3RzkzLTYyNTJnUGppVXpiSTNfbWx0bFdCTmlKZncyLTNyTlFzdW5ZbU13NHpvcThUbE42dUF6cngwVEFJQ3I?oc=5",
       "categoria": "Ações",
@@ -114,6 +106,14 @@
       "data_iso": "2026-11-17T08:00:00+00:00"
     },
     {
+      "titulo": "Ibovespa abre as portas para empresas 'made in Brazil' listadas nos EUA; veja quais podem entrar no índice - Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZVpMLUdXT0EzdkxZcnRVRnVZQ00zVFZjS0RyVTF1RFEzT3lFeVQxT2pQeU5HdTNmdFZRN0VQdXk2V0VIOXZGZ0NtSjE2djR3Z3lIR3RXbm1UOU84MnBRWUI5d1lIVjBfRzVxSjNzWjJzQmkyUjFubzYyZ3ZGY3VmSUppcVFMcEZ6YzRCem5MNFI5UmRXNnZUS01jU1VYaTFKWnZzeFMyZnI2WGNkNGNNem56Y1pnWlVwa29jRlp5SzRaajByVU1yLXI5eFVKWFdJenhB?oc=5",
+      "categoria": "Ações",
+      "fonte": "Seu Dinheiro",
+      "data_publicacao": "17/11/2026",
+      "data_iso": "2026-11-17T08:00:00+00:00"
+    },
+    {
       "titulo": "Empresas perdem R$ 948,8 bilhões em valor de mercado em uma semana - Poder360",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWNBMHhyVlJMTXVJM1JRNWtuN2QzMDEzYWdIekRfblRtcWphOW1HSFRWdXk3M18tWGgtQ2RCSnlGZVp4UmJIWFJYZGhuMnFBZHpFc1RWRm43dVd0Z3pGME1Mc0hlTnVPdjJYTnR3dU5VM3BiUU5PeDVfaU9tZU5ZZFBFbVhnMjZrQ3VoZnZ6SUxadVpUclRjMU9BMllzV25MVUZV?oc=5",
       "categoria": "Ações",
@@ -122,26 +122,18 @@
       "data_iso": "2026-10-31T07:00:00+00:00"
     },
     {
-      "titulo": "Ibovespa desaba após reeleição de Lula e ações recuam até 58%; veja as maiores quedas - G1",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmhCWi03VnhxbXJkeUlxUGozYW9xZnRmRm83eGt0U3c1X21QUFVtZWtlUy0tYlJRNTVBN2V3WGZ1WG9tWjExWXNOTzV0VjJQVkpnOVpORWlzM3c4UXh2NUdNWGpSdnZ6T1BzT3h1cFVRVWhvTE0yMnk5VG1KUUdPTjRxU0RmMlBBam5qeUJHU0x5bEMxN1EzanluNHhaNlHSAa4BQVVfeXFMUGpqY0V0djNMTTRMX0h6WXVhREZGRmt2Y1g0SjRDYjRoTHd5UkJwN3dsQ0d6MlFJZFh2RHU0ZnRFblhFZ0JyQWw1QUE0OTFKOG1UWDE3UzBVeDNFb0FwUmRPOU9OMHNlX1p2NTZsNUE0cTVPOTh1ZXZubjFBakU4TlQ1WE9iOHpscmdveEVnaTR5NC1fdHBId19sLWg4R2ZnckphS0JhMmlfNGgwOXJR?oc=5",
+      "titulo": "Bolsa cai 17,5% após eleições; ações de empresas de energia recuam até 33% - Canal Solar",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Jb0Z5RGxZTC1ZYWRBd3g2OWpaNXJpNS1TWEo0MkttSDNTNmlTTWxqdDZCTEtGOUR5Y18wOU5oZ2FvejZfZXFYSVJia24tV1l2VVBOZkUtWTI4d3MtVldTbnBUVmlHcEVRU3lZOVFZVnJ3b3pUQmt0Uk5R?oc=5",
       "categoria": "Ações",
-      "fonte": "G1",
-      "data_publicacao": "26/10/2026",
-      "data_iso": "2026-10-26T07:00:00+00:00"
+      "fonte": "Canal Solar",
+      "data_publicacao": "30/10/2026",
+      "data_iso": "2026-10-30T07:00:00+00:00"
     },
     {
       "titulo": "Ibovespa desaba 13% após eleição, em dia de circuit breaker; dólar dispara 8% - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDA4WW8xM2FMNUpXZTEtX0U0Qlh4bVFFa3kwaEpuMUJSNVhDN3F3TFktVUJzdzZ6RGswaUJxd1hOWllGUVZsS00yeWh1SzhOUlFScjZaUkxTRGtWcS16MldJZlo2aEVyZ1Z6Unh0M1BoUlJuMHliTTlCc0ZCN3d2OWhyQ1dkbDdwQWVROVFBcw?oc=5",
       "categoria": "Ações",
       "fonte": "InfoMoney",
-      "data_publicacao": "26/10/2026",
-      "data_iso": "2026-10-26T07:00:00+00:00"
-    },
-    {
-      "titulo": "Ibovespa em choque: várias ações derretem mais de 40% após virada de Lula no segundo turno, apenas 6 sobem - Seu Dinheiro",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNU3BIZ1V1M0RTZnN4R3hvMzdCTDhxLUhDUGZDYkpyamxpOWNVTjNha2JFcnVuNVZXM1RkQzNVcGRGTkhzaTBHd3NCT1pCRHFLVW5XRVVZQ2l3alRCYXpPd1htZjVUbklEc0dhSDh2STJKX1NITkQxSVZxQVRVSWJCT1B5ZWFveDQ3VXN4UzN5OVZ5OTZwTE5RRHF0Mnlacm5uRzhyM2p3VkZTc3BLMUxlaU1iU205ZkNTUG5yM1k1NHljZTBobFFDbFdVcVlMWWNyeE9tRXp0ZVNlb0lIWGhKcklMVUJTMXZoOHY4NU9KaDZoQQ?oc=5",
-      "categoria": "Ações",
-      "fonte": "Seu Dinheiro",
       "data_publicacao": "26/10/2026",
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
@@ -154,12 +146,28 @@
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
     {
+      "titulo": "Circuit breaker: o que é, como funciona e quando é acionado na B3 - Safra",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOXlEYkNNMTZZRG9TQjEwb1huMmRNUk1va3dMSE8zdl9GbnlPaUk3eVBXWDlVa05NV0x0UVhIaUR3N3RKRDBfdGd0MGtDeEJhTDJWRW9GUXFpUWozSVdKTDhCYzFuMHFPdnFqYVlwNlE4a3BjbzY4ZGhpN0dvYmFhOGRR?oc=5",
+      "categoria": "Ações",
+      "fonte": "Safra",
+      "data_publicacao": "26/10/2026",
+      "data_iso": "2026-10-26T07:00:00+00:00"
+    },
+    {
       "titulo": "Agenda de dividendos dos FIIs: confira os fundos que pagam nesta terceira semana de outubro - Bora Investir",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQV3E1Ry0xbm1ldzFkZGFWMzdCMm5WbkJ6ODJpWWR0NWVsTmJBOFZqSi1PV3ZRaWJUZ0xRLWNRSWFtZEpvNVBjTGJpdTZJNnNjNnJ2TERiMXF0RU05QUpZTzJueFd4U1FCb2hrVUJLTnlaLTIwaF9aT2VqODRGbG5uYVhBcXpwUXVSM3czMmxFNFduM1ZwS3ZwVVNPSHluYWgxZFdWZmxGOElkTFBRQXBkZEJQUS1KNW1uZ2RKbFk4Ym9rVjQ4d1VPT0stOTlVV0FQQXNQNVo4aG5fMTVhNDg1dzF6cjZZREVuRUw4Mi1XaWt4MTJDdUdSX0dNeXdpNTFUSWtmQWZzTUZrakJp?oc=5",
       "categoria": "FIIs",
       "fonte": "Bora Investir",
       "data_publicacao": "19/10/2026",
       "data_iso": "2026-10-19T07:00:00+00:00"
+    },
+    {
+      "titulo": "Ibovespa B3 sobe com ações ligadas ao petróleo e IBC-Br, mas cede na semana; dólar cai a R$ 5,07 - Bora Investir B3",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPX0h1bzlVTWxiYlBDZW1mb3JUUEFQZEFmaE9fcEZqanI1VHJsVm1TMG1TZHdWRmViX0VSbnY0X1ZBUTd1QzlGbk50V24zYUNfZDRWcmswR205N3ZzUl90RXFUelRmU1dPYW9tTks5UWF6Mk10ODVqeFJjUUs0LV9HRUZ0OWoxYnZ1cmNJWThKTG1HRzN6c0V1c29lS0tINlF4OWwzTGtDYUNLOHNzNDI4UFQzdGpsbmFHTmkxWXlzamQ3Ti13SlBTLTRvWXl5OTFMbTUzM0VSUS0?oc=5",
+      "categoria": "Ações",
+      "fonte": "Bora Investir B3",
+      "data_publicacao": "16/10/2026",
+      "data_iso": "2026-10-16T07:00:00+00:00"
     },
     {
       "titulo": "China rebate críticas internacionais e nega depreciação competitiva do yuan - CNN Brasil",
@@ -200,6 +208,14 @@
       "fonte": "Notícias Agrícolas",
       "data_publicacao": "17/09/2026",
       "data_iso": "2026-09-17T07:00:00+00:00"
+    },
+    {
+      "titulo": "Tempo real: Ibovespa cai aos 185 mil pontos com exterior e cenário político; dólar sobe - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBscDg0c0dTb0FkdmY3R0tWMGR5Sl9WNG1HQTJvSlY1aUdsaVVrWjdwcUFlWE8yV3gtellHV2JWT1RPWEVSTDl6YnVhNzh4OUN0bF9ZZnhxWVpvTE8yVjhhZG41enlSclRTOGlB?oc=5",
+      "categoria": "Commodities",
+      "fonte": "Money Times",
+      "data_publicacao": "14/09/2026",
+      "data_iso": "2026-09-14T07:00:00+00:00"
     },
     {
       "titulo": "B3 inclui 99 Fundos Imobiliários no Mercado a Termo - Clube FII News",
@@ -250,14 +266,6 @@
       "data_iso": "2026-08-04T07:00:00+00:00"
     },
     {
-      "titulo": "Investimentos em bolsa no 2º semestre: quais as perspectivas e setores para ficar de olho - Bora Investir",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNN1FKUkFNNXJHT0xHbFpfell6X0VMRUp2eWprTWR6YjVZYldPbVhwMmIwbktOVmhUcDhjU2hfWnBIcUN2WktfSkNDeGx3RWY2ek9hMDBJMFdDeU9CbjRrMnJBWnh5eUcyQ3BOTXpNemtOdEFYS0JSZFFOc2s4dnVOM1F1QVhLc2xfRVlHWk80QWhiNEQzVFhlaTNpdkF1VENpTHZROW94R0JDeXBONGRoR2kwQk93SGpSVzIyMXBSb1BfcU5hQVZpMDA2akhzN0JlS3FuVWMwT1NCQ3g0QmtsZGZBN0FzYnpPR0w0VFFQQQ?oc=5",
-      "categoria": "Ações",
-      "fonte": "Bora Investir",
-      "data_publicacao": "29/07/2026",
-      "data_iso": "2026-07-29T07:00:00+00:00"
-    },
-    {
       "titulo": "O que é uma commodity? - StoneX",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1bUQ0Y0JlWXkwcVg5Nlh3eU5RNkptQUp3S3FENUpDUmV5STRaUEhGMlE0dDBzb2lYaWFrbUdTbmExOEh0TVB1M2NDUVR1NlNyajR2WklCcmNMZmh5eFczb3o3VzhOdTl5azlLMHdmQmZibWZSektVbg?oc=5",
       "categoria": "Commodities",
@@ -306,12 +314,12 @@
       "data_iso": "2026-04-28T07:00:00+00:00"
     },
     {
-      "titulo": "Fundo desconhecido entra no top de FIIs mais negociados na B3 - Suno - Investimentos Inteligentes",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ETDViSTBvUU1TVVRzdVFKck1uQVlpSzVLRk9hc25COThPaTJCel9vc2pTeVVhMXpSbHhWd3JxVEdCdXplZlhnU2JveXNIbWJYZG9VWEc4b3lNckx6NEpvVXpiTTBLY3ZQRUhfVldmaF9YeVV3dFRkRmJ30gF_QVVfeXFMT3FZRG5wN0dSVk9TTzRIOFNoU0FRY2EtVmkxQmQxTHRnR3lHdmJqVlBnUGctcG9mcEg1TmcwTkhUeVpxR1ZpVm8tMmdtM1VKbHkxN0o1MjRsbUJxMVFVcl9VbXFTMFhNWHVfY0UwXzAtVEE2TjB6Uzl5dmtWUWo3UQ?oc=5",
+      "titulo": "FIIs superam 3,07 milhões de investidores na B3 em 2026 - Suno - Investimentos Inteligentes",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ1VBTk9lRm1MOFdLd2tTR2tBMzBrSlVlMlBQLTVOaHNPTngyaFVzTHVtZTVsLXM1dlNVeUZyRlFCeVdTSUc1VkI1U0JOV3ZLeGE5U2xMOGlpRTBHVDVZY3JkRXNQel9TLWlpblJobE1lNlBTc1I5bmVmQlRVMHlFbmRBa9IBiAFBVV95cUxNdHcwaE1jVzJuVk1uVnhkYUhLeVN4ZGpaZXpaNWRqYUZkRXhvOC1DdDRZTVNvUWdVUzZiRVR2RXowb0NrTThMNTFQMURaWktfQ3VxOFRQOS12bHpDZndSZ1MtSllUWmNUTUZiWnBieHdialA1cXlKR1ZhaGp4S2RBV0UxR1V4NmI4?oc=5",
       "categoria": "FIIs",
       "fonte": "Suno - Investimentos Inteligentes",
-      "data_publicacao": "25/03/2026",
-      "data_iso": "2026-03-25T07:00:00+00:00"
+      "data_publicacao": "16/03/2026",
+      "data_iso": "2026-03-16T07:00:00+00:00"
     },
     {
       "titulo": "O cenário acionário do GPA (Companhia Brasileira de Distribuição) registrou uma mudança significativa nesta quinta-feira (12 de março de 2026). O investidor Silvio Tini de Araújo, por meio de sua holding Bonsucex, elevou sua parti",
@@ -320,14 +328,6 @@
       "fonte": "Instagram",
       "data_publicacao": "14/03/2026",
       "data_iso": "2026-03-14T07:00:00+00:00"
-    },
-    {
-      "titulo": "Como a guerra do Irã pode impactar os preços e a economia do Brasil - ISTOÉ DINHEIRO",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZdWl3SE01YVpQVld1eTg4eE9yQ2Q4VnFKOEtMNzM5Z1pqM2ozbkxsemRqZGdacVlnQlVISUp1dU9IWEpLRUFFOTBuaDZCYzRZdVNRTjJIOGswbWs0cnpNUnphdjFOWUkwZlVSVVVQbEY3QQ?oc=5",
-      "categoria": "Commodities",
-      "fonte": "ISTOÉ DINHEIRO",
-      "data_publicacao": "03/03/2026",
-      "data_iso": "2026-03-03T08:00:00+00:00"
     },
     {
       "titulo": "Como commodities agrícolas são afetadas pela escalada do conflito no Oriente Médio? - InfoMoney",
@@ -346,12 +346,12 @@
       "data_iso": "2025-11-08T08:00:00+00:00"
     },
     {
-      "titulo": "Dólar: por que alguns países acusam moeda de ser uma arma dos EUA - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51Y1E5WE9oSnliTzJTYkQ2aHZzWHZKZHdxMVRIMjUwS1FDTmg0RlZfUFZjc0NoN2VBMjk0Y0phazAxcW9xcGl4b1ZoYXdfY1MwVXFfMUtwcUJ4elRlYi1sS0t30gFnQVVfeXFMT01tSTRCaDByT0hBdVB6d2Uxd3hURU5VTmF6Rl9aOFBTMDc2TFFiSDNIWkNMSnU0b0RPSHphZjFnLWJmUS1sX1lZNk9ZbjJZV0I3MlJXVEVqOUliQVJkR0pKNUxtWDRXWQ?oc=5",
+      "titulo": "Dólar enfraquece frente às principais moedas em 2025 - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYk9XemdJSGpNNHpwbzAxYmNETFNYWG9rMnpJRjFrdmk3eEtzZVlEVFV4V2tfN2NVdWNlaFdKSmxRVU9CVFpvOFVsVE9HQXFkTjBLT0JPU2QwcUtodmtIQVU3dGd4ZG9TNnhtYjRSZkxWeXlzUF9aV3Nza3BvVkdtUDRQdG9fMEtZMmx5X2hDU0pfUlE1elVFVVZWMDU0R2pR?oc=5",
       "categoria": "Câmbio",
-      "fonte": "BBC",
-      "data_publicacao": "13/10/2023",
-      "data_iso": "2023-10-13T07:00:00+00:00"
+      "fonte": "Poder360",
+      "data_publicacao": "01/05/2025",
+      "data_iso": "2025-05-01T07:00:00+00:00"
     },
     {
       "titulo": "Comércio Brasil-China faz primeira transação em moedas nacionais, sem o dólar - Gazeta do Povo",
@@ -378,12 +378,12 @@
       "data_iso": "2023-05-28T07:00:00+00:00"
     },
     {
-      "titulo": "Lula politiza uso da moeda chiinesa em transações com real - Gazeta do Povo",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa2ZFakJ3RXVJOVFVZDNQNkVpbDNtQnZwT205cklxSHNxcFMxZkpSa01RajhPOUcwTnhoVERJWGdnVm5oUzRVVXpJZlRMazNWanBfZHcwVkdTVU41aGlGUTVNZ0VpUzRCSUVkUzZwZUNKTm9ZdTlhallrQTVtZkRvbWN5OUZycHZDR0wyVDBEbzNIZHpldlB1N0ZGUXdTM1JTMVFHMl9EeUM5cXAteXhBcldienJDU2s5Q2lnMDhQa0dDT0Et?oc=5",
+      "titulo": "Brasil e China avançam em acordo para comércio sem o uso do dólar - Exame",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV25FT2Roa0VFTlBRWWVacklldEVNT2N1UHItT1JoVVd0UkhrV0UyS1JWeGpfTDBqVWZTbHlRRkxuYVAzVWdiZ0xVOW1BLVRORzNEUDViSWVDdHlaYl9mZ01BX0NjcnI1Zm5iRm9mTXZObGdsVzhaaXhCRXpjV3QtaHlDOXp6NGV2MTZudGU5RjdVU0cteWNpWg?oc=5",
       "categoria": "Câmbio",
-      "fonte": "Gazeta do Povo",
-      "data_publicacao": "14/04/2023",
-      "data_iso": "2023-04-14T07:00:00+00:00"
+      "fonte": "Exame",
+      "data_publicacao": "30/03/2023",
+      "data_iso": "2023-03-30T07:00:00+00:00"
     },
     {
       "titulo": "China desafia Trump, afunda o yuan e desencadeia o medo de guerra cambial - El País Brasil",
@@ -402,16 +402,16 @@
       "data_iso": "2016-08-30T23:42:51+00:00"
     },
     {
-      "titulo": "Por que a China desvaloriza sua moeda? Há duas grandes razões - O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeDZuX05lS01iUUlwYUpPSlQ0SnZsbGh6d1NLVG9MM0pqeU5QVHBtLWpaUjM0MTduUzZlN0FDSjNtSDBuaml0OXVoMDFEby1DQi1jUFExNDhmaGFLZEw3c3lGd3BPSVBlRGNoMFktazlmVHVCNTNkd3dDVUdWcGxXV3RZYmxQSHgtV3RETVF1MHY5aXF6SnRBelZwdWQ4RDZzZ3phRGtHZGVocnZmelNR0gG-AUFVX3lxTE9OX2VRTVdfWGsyZ0dPSkpPT2xRckNOQV8yb0RiWkJEZnZNUy1qSTVfR0xuaURtOWx0MXd4LVlFcENzOG93SDgtdjYtYV91NzhvVGRRWjFsSUlMYkc4dTl2Z1l5N1p5R1BNSVRuTnJNZXJFal9BTG4yaWhldnBORHg1Qy0wbW1Jd3dKX3hwUjZaV2NwZi0zcWhJTUxVcUlTcmdsUEtsTklZQjhuOGctNWRSQ3NndE5INXVaWTZqRHc?oc=5",
+      "titulo": "Dólar Comercial: Cotação de Hoje, Gráficos e tabelas - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Rd0ZoR0dwUFFCTjdUZUk0NjMxNWQtSlhqSTRHeEdGaHFYSzd3YWJLMlNUR04tT180T3hsNnd6TUFOZ21pazZwTHVYeE0ySkh6LTN1RnRaRQ?oc=5",
       "categoria": "Câmbio",
-      "fonte": "O GLOBO",
-      "data_publicacao": "13/08/2015",
-      "data_iso": "2015-08-13T07:00:00+00:00"
+      "fonte": "UOL Economia",
+      "data_publicacao": "24/08/2016",
+      "data_iso": "2016-08-24T11:05:05+00:00"
     },
     {
-      "titulo": "Desvalorização do yuan pode levar real e outras moedas emergentes a perder até 50% - O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLS1pVE4wanZGZlJ0cEFRS0QwdklQRm42MEg0ZUF3d2xsdlhHTlpkd0FsckN4MExvS1ZrR0pNd09pZlAyR0I0Uk51TEE0MlZ6emlETEZTLUlRLTdPZHlwT0VmY1lHYUZpWVJTbGZ4RjJCMlUwS2FnbjFLSnJac3QyR1p5SFlMTU5VMXRHaXZWNWM5b2k4V3BISmhUWEdGWXJhT3dVWTZEcE9WSUFSYXZYMG9oVlMzYnFHZm8zLUNmNVhOXzI3S1p0cdIB1wFBVV95cUxONTlDN2w3amNlTG52bzVUeFBpSHV4VGV5ZERUOHhCMm1MZGV5MzdxclNKVnRjcEc0Zm9aTnBIck9nZ1VmZHluXzVWOE40LWpXLTdpUGEyWF9IVDFwQm54b0VKWVRDS3R1NVEwQnVfMGVqdVBfby1jaGlXUnVsVmwyTHV2Vk1XQ1FOcXZ4am84eHZKaHhrSWJBZ2NPXzNUa3FJZ25lc0VTcV92MWkwcGlrbVBIaFdQYktZZEZlSVprQVdtNG5iZWhqQ3R4TThNLU52ODdjRFBMMA?oc=5",
+      "titulo": "Por que a China desvaloriza sua moeda? Há duas grandes razões - O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeDZuX05lS01iUUlwYUpPSlQ0SnZsbGh6d1NLVG9MM0pqeU5QVHBtLWpaUjM0MTduUzZlN0FDSjNtSDBuaml0OXVoMDFEby1DQi1jUFExNDhmaGFLZEw3c3lGd3BPSVBlRGNoMFktazlmVHVCNTNkd3dDVUdWcGxXV3RZYmxQSHgtV3RETVF1MHY5aXF6SnRBelZwdWQ4RDZzZ3phRGtHZGVocnZmelNR0gG-AUFVX3lxTE9OX2VRTVdfWGsyZ0dPSkpPT2xRckNOQV8yb0RiWkJEZnZNUy1qSTVfR0xuaURtOWx0MXd4LVlFcENzOG93SDgtdjYtYV91NzhvVGRRWjFsSUlMYkc4dTl2Z1l5N1p5R1BNSVRuTnJNZXJFal9BTG4yaWhldnBORHg1Qy0wbW1Jd3dKX3hwUjZaV2NwZi0zcWhJTUxVcUlTcmdsUEtsTklZQjhuOGctNWRSQ3NndE5INXVaWTZqRHc?oc=5",
       "categoria": "Câmbio",
       "fonte": "O GLOBO",
       "data_publicacao": "13/08/2015",
