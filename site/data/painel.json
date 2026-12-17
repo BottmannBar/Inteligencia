@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-16T21:03:12.106944+00:00",
+  "coletado_em": "2026-12-17T05:51:02.262306+00:00",
   "populacao": {
     "fonte": "IBGE / SIDRA · tabela 6579 · variável 9324",
     "url": "https://sidra.ibge.gov.br/tabela/6579",
@@ -18,14 +18,6 @@
   },
   "noticias": [
     {
-      "titulo": "Mais de 50 milhões de celulares novos podem chegar ao mercado com memória usada em 2027 - Mundo Conectado",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRERLbUgybjkwV2kxaHRSaTNfSEcyYWJzT0VGUlEyUzNLakVxTF9fbGlWdEJCYmp1eTJJQUVOc2xNa1dQbU9oR0ctYldGVE1tdmVGeUhmUU5NTFlTX0ZrdzNkTjVyZXBrTDVLUkpYWU9DLWsxbkdzT1p3eGI0V25yMldrajNlRzltU3JQNVdPOWlCZUJ0N2FJNnhPTFJmbE5ONjhZWno3S0tzSVdVeWRudXZweUtYc0ZjaGlLWWpIREpfM1M1bG9scGppY2RYc2c?oc=5",
-      "fonte": "Mundo Conectado",
-      "data_publicacao": "15/12/2026",
-      "data_iso": "2026-12-15T19:28:00+00:00",
-      "categoria": "Celulares"
-    },
-    {
       "titulo": "Papelarias de BH reduzem apostas para a volta às aulas de 2027 - Rádio Itatiaia",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDN1Z3FjemZYd3JkZ2F3aGxvZGpHbWlndTN5SDFjY3FpazVjNF9MaFNHWngwR0NHTlZvejREVFNDVXJNQklyZlBLQm9NM2VkQllzc2ItcWJGaTRWYm01SlFrSjVucVlaTTBoSkd5RHFkNk14NVhVN09GaHVWLXZqLXZMMGpQSnBOQWZpRlM1QU5FeWY4b2N5QkxPRVZycmY4clRwaEdaUGxHQXp6eUNKWjI1MDZpazZWSFpicG45ZVQ5LS1TaWkxRVhjWk4?oc=5",
       "fonte": "Rádio Itatiaia",
@@ -34,12 +26,12 @@
       "categoria": "Papelaria"
     },
     {
-      "titulo": "Relembre: 8 lançamentos de celulares que marcaram 2026 - TechTudo",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUhBSVRuQ2RrT2VHckF0OUtwb25UX0dkaXdiTnFnT293dHBvY1J0cmpOZk9rck12d1JyQnhnTnVHRFlKNHoxQmxQbFhqRWp2NE9GU3A4WWdaQ3lCUDB4d2xoU1hYSnJmam51ZEs2bHRVcHR3Zy1ydzNaaWM3MzBMb1hGOGZEM1dnZi0tTkpkRHFGWGN4MjBicndxdE9VRFZGZTFhRGkwd3dwVWowZXhsOdIBvwFBVV95cUxNaG1HYjZITVVsc3JxX2hQRU9Ib0VURVd2TzdfbVdwWjRyMXFfVHB3eGl0cjBEY3RZUlFqTVJlTnVNeTkxUGg2TnNBOXJhWFdVSEZ2ZGwyZkJ4VVFFaEFwSkRYcS1KQlhEQ3JPT25zd18xdjgxWnpQM2Nqa1dIMnRiQjhncWVpeW9lblJiR0Zxck9wSVNUS2MweXVITHhoRGR0ZUpjZVlFTkpGeG5adFlsOXNpZGduWXVrOGRmMW1fOA?oc=5",
-      "fonte": "TechTudo",
-      "data_publicacao": "09/12/2026",
-      "data_iso": "2026-12-09T18:40:26+00:00",
-      "categoria": "Celulares"
+      "titulo": "Rede de lojas de eletrodomésticos que cresceu nos anos 1980 e virou referência em crediário, fechou lojas e reduziu a operação depois de uma crise que marcou o varejo - O Antagonista",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPbFlRdWItMDJnNGFBaE1acVhlMmhvbVdpVnoyUUo4ZXBxM0NfMnFrWXZadDNNR2dKN09PaTVlSDZJcEJJVWpfaEY0NEoyUGdmWjhBTjIxanhvaTlibml5Q21vdVMwNlRKekNjV21mcVdrOVJFVFVrX3RMZTFjUlJQT0dLa0l5UlBJQVNvRlhmZkxveDRTNjJyRUNaZk9hYnVqUEN4ODNTaGNvUU9WMVA2al9FbW9vZHF6UUU1TktkS1hTLW1Xck9jQmFWaFJzbkQzVnBjMVM3Zlh5ekZMQkR6UERqNS1yakhmaUdUanNvS0hHSUFzbjgwMUVVRG5CWXU3ZlFyVkYxZzFkYWJwel9QeG9hRE5CenEzZWE2TGFFelpTT3E3MGZF?oc=5",
+      "fonte": "O Antagonista",
+      "data_publicacao": "15/12/2026",
+      "data_iso": "2026-12-15T09:13:00+00:00",
+      "categoria": "Eletrodomésticos"
     },
     {
       "titulo": "Varejo brasileiro cresce 0,1% em outubro com supermercados - Tribuna do Paraná",
@@ -66,11 +58,35 @@
       "categoria": "Tecnologia"
     },
     {
+      "titulo": "Mercado Livre se apoia em tecnologia para contornar aumento de custos logísticos - Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZWNJSVlMOTVEMkxmZm5SelZxWEJOMjF4ejJKRnJ0eUZTSjB3RkdMbExBczZKejE0NUZzeHZiTDN3RGRyaTRRYW5vSjBsZHJkNGRBblo3c2xtLXRkeTZ5NE1jS2txM0hrV2FqNVJtR3pNWWVjSjNEUDN6QmlNeUtqV2tvNTJzeDFCb0NScDN0aXZDZTJzX0drcXRnZXdjY0ZfRzExbHdOZ0VNejZfcDJzMlVXZDNNM0dxc2M0OTdWd0lNclNsQ1pFZlMyYUtyZTV2em9Z0gHiAUFVX3lxTE9MVmhyYk5fTG0yWHdHb1JaaVpqbmxEUlBpcWVLT0pST3RyRnp5TWc0VW04ekJvSElKQ2Z6WlpYdWRwVi10b1UwcVZta1VFLUxhT2hyMmh5MmFocS1CRUVvZUV4OUdtWDZCZ0llTEhtYTNCRVFaVWFiM2VFeElPR3NnbUN0LUYzMm5vc2dfXzA4NnZWM1ZRVlVvT2xVaXd6VEpyeUVWZTlwM20xbE5ySWU2ZHQtVnl1b0ZxT21QRmxLN1lJWlJGWnJRYXJSQi01RXVGVlM2cjA0bksxeGNuQ1BERnc?oc=5",
+      "fonte": "Valor Econômico",
+      "data_publicacao": "27/11/2026",
+      "data_iso": "2026-11-27T08:00:00+00:00",
+      "categoria": "Tecnologia"
+    },
+    {
       "titulo": "Crédito para financiar veículos pode triplicar no Brasil e chegar a R$ 1,5 trilhão; estudo aponta expansão bilionária no mercado automotivo - Gazeta de São Paulo",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT0w4bDBmek1acld1NjM3Sjl0TlJ6UnVZYndrOXNWM2dPRmpKQ0dVektELTV5bkFZUWlGSnZWQ1pKZ3NYbWZfQnlsLUdZbVNYLThHdXA5anVfcFdGNzJRQ3o4aUxfbGVvS21vV1hOaG1LeTl0ZC12NUJqdDV5UXBrYmp2Q3JsZEpDMjl5MUNIbExIQXpUMjJaQ01jd2JiSk1XeTJCYjBUVnpjeXJQb2JBVXBYSWsxaTRTblJxblN1YnBqRXhpTUg1NQ?oc=5",
       "fonte": "Gazeta de São Paulo",
       "data_publicacao": "26/11/2026",
       "data_iso": "2026-11-26T08:00:00+00:00",
+      "categoria": "Automotivo"
+    },
+    {
+      "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias - Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORlg1NEsyOUhJOVdIUWhkUWh5RFhjdGVfcndyTl9Wa1hhNkYwbm9GdHliSUhLc3Nac0Q4T1JUalRSbmZXcDZYcTlUY3hEM1JCYzl5VWhaeEl3cjg5eTJmZktLcUF6U1hBUXVCWEFxMEhyNVFndkVDUXNfaTY2dlVwMzhKUmh2ZG9xSGJGRWJoMnlpUE1sU081NEF5WUxad0k0a3JxdHpUSzhZOWY1eWphR3BWQnM5TXpyVHhv?oc=5",
+      "fonte": "Agência Brasil",
+      "data_publicacao": "26/11/2026",
+      "data_iso": "2026-11-26T08:00:00+00:00",
+      "categoria": "Combustíveis"
+    },
+    {
+      "titulo": "Montadoras chinesas dominam 23% do mercado automotivo no Brasil - Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV1N6ZHhVVXg1clNtUXVCa1V1QTNLdEhBMjBzWlRyYlBDTm5CbEdCZHhITWtLMmZlSm16ZkQxUzd4M29wMzJ0OUhCWkpsaXBja21icHVjOFBuTFpQWm5DY2I5eVJHWXVKelhSYWRqOTBRRVUtZlZEbVVQcHF5TktOa0xXRTVxdnlmZVQwZWFBZEZzaDNYTUdfQk0zekx5RnUwc3k5NjNSUENoT0tFaXpHUmIxMllUTDJ5cHJpUEkxTWw?oc=5",
+      "fonte": "Gazeta do Povo",
+      "data_publicacao": "21/11/2026",
+      "data_iso": "2026-11-21T08:00:00+00:00",
       "categoria": "Automotivo"
     },
     {
@@ -82,19 +98,11 @@
       "categoria": "Automotivo"
     },
     {
-      "titulo": "Melhor celular top de linha para comprar | Novembro 2026 - TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbEpKcFVLbXhMQ1FwV3RMWkVnMWhZSkJQUXpnOVF3Vmc4cGZfam5LQUUxLTFxcHhReVU3cktuUlY0bWszdGdaa3JwcVFTRGc2R211Q0FCZmExZWU2UkJOZzFQbURkVjJBMHJRRGNfaldoZ1I5a0NxeE1OV0RiOFd5N2RVUC01VzljR3c?oc=5",
-      "fonte": "TudoCelular.com",
+      "titulo": "Mercado de tecnologia: estamos numa bolha? - Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNmh5Y3djTU5BT1pqQ193elVDVjhBX1dYNnFNSWZ4NFBLZDNZVmU1XzQ0TllEMTdxN3hYbE1zTkdUNXQtSUtYelJDV0hSNFFQY2twMlJRRGlqSmNCbTNLVWdRX0ZYR2wwa0JtUlFja0hKNExnWUdnWjlsZ0VNNWVncW1reDNKV1FsYWUyeEhrWdIBngFBVV95cUxOVmRnZHF4NzE3cWM2NFBWcV9CYXVMVHZmZDF1Vi1JLXRwWkhHdTVzWHd1MUtwdXRRcTE0b216N2k0N245eEdrRFVCdEIwUUJLOW80aDNRd3luRzQ5OXdEUWh3Mm9ZbXpCWWlYdGdVTmVWYkhWVHFEa0ZVREN2RXpTb29lRkVEMFVydWN1Vm5LUE9KZ3A4Y2F4ZDhYVnhKZw?oc=5",
+      "fonte": "Valor Econômico",
       "data_publicacao": "19/11/2026",
       "data_iso": "2026-11-19T08:00:00+00:00",
-      "categoria": "Celulares"
-    },
-    {
-      "titulo": "O que mudou no mercado de tecnologia em 2026 e o que esperar para 2027 - Inforchannel",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGNfZFFSdFg3N1Q5UkZyUG1xdjRQUkhSRDBLREZTVGozVVp0bVVHZVVmODdiaHZjcXhZbk5iZGs0aGpVUGhDZUp1X3MwZzBDSEVKRHFhc0toSHhxZ3h6YlN6UGN5a2p6aWlUWDFNV2xvcnFoVlI0MGk4TmY2Z0ctbGtvVnY3SHBaRlluLWZxbnc3UUF1dUpjSWJqTFJ6UEg2VHZOYXdZZlRVbEVZRmtj?oc=5",
-      "fonte": "Inforchannel",
-      "data_publicacao": "17/11/2026",
-      "data_iso": "2026-11-17T08:00:00+00:00",
       "categoria": "Tecnologia"
     },
     {
@@ -112,6 +120,14 @@
       "data_publicacao": "17/11/2026",
       "data_iso": "2026-11-17T08:00:00+00:00",
       "categoria": "Eletrodomésticos"
+    },
+    {
+      "titulo": "Expansão do setor automotivo abre espaço para mercado de seguros - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNekJxZkRzZVpQTjdqa05raU9fYXJpM1pVcEFheFN2YzVXNXlFVFl1dFE5ekJULURFR05XeWFpVUhWLVpyRzRGV1F0aTk1aF9TVFRkdlpxb1ZsUUVZbmJvemJmUXVOQ1ZOS1JBWVJmNUx4TWV3NWc5SHo2eUVqVS1LQzZXa01DQkZ5QnU4Qm5xM0trdFhjY2tBTnlVM2JEN2xnX0lRZFNxOXdXNlNrRFNYb0c4NTV2VHZYTnVIdEE5ai0?oc=5",
+      "fonte": "CNN Brasil",
+      "data_publicacao": "16/11/2026",
+      "data_iso": "2026-11-16T08:00:00+00:00",
+      "categoria": "Automotivo"
     },
     {
       "titulo": "Paraná registra segunda maior alta do comércio varejista do Brasil em setembro - Banda B",
@@ -202,6 +218,14 @@
       "categoria": "Supermercados"
     },
     {
+      "titulo": "Supermercados vendem mais alimentos após proibição das bets, afirma entidade - Jornal da Orla",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbU5tLVdSLVI2UnVOZ040elpWU3Z3QUpHZHhhR29RSU5OY1p6cDdvblRTRjByZlBUR2ZmYjlqTkdyN2hSY2hfb1lSQnpHOTZJRjVNd0ItdmVBaGhXQ2trSm9QNTJUU295WThaVjByTk1fMFp3bHU4Sm82bkgxQVhLSlV5c3hpeWhLZmVwRnZHSTBfcXpMeUhwSVEzVlVSenVFclFQYUszeWVuZl83TjZzcHo3RQ?oc=5",
+      "fonte": "Jornal da Orla",
+      "data_publicacao": "30/10/2026",
+      "data_iso": "2026-10-30T07:00:00+00:00",
+      "categoria": "Supermercados"
+    },
+    {
       "titulo": "Consumo de alimentos cresce após proibição das bets no país, diz Abras - Agência Brasil",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNzFqMV9mXzM3Y2Z3TmFCaGQ1b1VIUk0xSWdINTVzMTNCLUtNbGdINUNQYUx5UDRwLVlEcXdobnBESTk0c2VpSGlaQjRfUFJsYjA0eDRoWFdEeWVyaGRnTkZKbC1MbzdkdnItdTktTWdoQjNNRlg2bERLeVRnaUk4b3lRVUxuNEpvWE5sS0ZXLURhRWhtbk5lcGdxTWNPeHlic1N4cXg2Z0xHN0lseDZwa1ZBRnp3WEJCcHcxNHlESUJqTmRQUHc?oc=5",
       "fonte": "Agência Brasil",
@@ -232,22 +256,6 @@
       "data_publicacao": "27/10/2026",
       "data_iso": "2026-10-27T07:00:00+00:00",
       "categoria": "Combustíveis"
-    },
-    {
-      "titulo": "OPPO muda política de lançamentos de celulares mirando novo mercado com smartphones premium - TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOHRoWHNTUkg0SFNZNjVXc1ZIaTVWdmU0bWRIT1ZCTHdPTjBSQTBVWDhPUVIxbkRLdlJTamJaWXF1SjlhYUxFc1BGMG9ocDNqazF3MTBfWFU0Uml4ZXNpNS11R1k5dWFJQ1RncWRhYTUyY0RLOVk1NUdaY3NsVVEyelJYSDlNb0ktcHlBeEkzOHZ6aFdOdzljb3hWWHRkcDRxN1Q0?oc=5",
-      "fonte": "TudoCelular.com",
-      "data_publicacao": "21/10/2026",
-      "data_iso": "2026-10-21T07:00:00+00:00",
-      "categoria": "Celulares"
-    },
-    {
-      "titulo": "De produtos baratos a líderes de tecnologia: como a China passou a superar gigantes ocidentais - G1",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTTFZaGFUdnk5aE45b2x6M2stT1drNmlKQV9tVG8tck9jdmhSSkRXV2l2VjFHZEwyQWFac0RIWEZsRlpwOFUtQmN0d3FEb1N4N2tQMFZ5NnlPbGUwR1J6X0hJdFNKMXZjX0hzYkFWc3lMaDZmN1dIbmRNVng3akp4S3ZYOG4xUGdDV0tfa0pRU2VLTlFnc2dtVXRrMGdtams0MXpWcGdKUWlzMWY3VnpNQ0hDVU0tVXhkb2xpSUdJMC1XNEhnUXFTTDNvYkFBVnlSc0g4RlNMNlo0LWZHTEtqbzRB0gHwAUFVX3lxTE1WWVh3TC1oRjNYS1VnVW9mcVJ0Z1I0QXdpRm5PNk0wRC1oX0NvUFJ5M05MZ1RZT0pOWmE1UXJUdHgtbGZDczA5a3NlcXNIa1NsLWlHdThQMzdpdTg1anV6cUxaTUo5MnVEcWcwdXc1cHpPMHJIVTlxTzBtRVQyZFVucjBUdFNxdUhHSmQ5ZE9qRlFfanZMdXpjamd1Z2FBWVNQaVpibUxVMHBpVGVZNkRUcXVpZlZHaEUyaXBXNkNLb094QTdKRFJoODdRT3hKS1JSenc3eWRBR095ZTB6anAxYkxMUUo0UW9hSmN5TXBFUQ?oc=5",
-      "fonte": "G1",
-      "data_publicacao": "21/10/2026",
-      "data_iso": "2026-10-21T07:00:00+00:00",
-      "categoria": "Tecnologia"
     },
     {
       "titulo": "David Zylbersztajn | Sem transparência, não há confiança no mercado de combustíveis - Poder360",
@@ -338,14 +346,6 @@
       "categoria": "Construção"
     },
     {
-      "titulo": "Inteligência artificial 'agêntica' fará seu celular lembrar de você; entenda - O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYTFWMThKaWJBX3B0UUtEOUtnbTZuUnZUWWR0RFF0ck44azVvZWVHMS1ubmxXTUlRYWE0TmI1bmhtM2xqZUZtWGlGNjVwbkY2cWN6TGVMeGIxRURRallIUnhMaUs5bVRmMzdFRnRZWHZWY0g5M2U5bG82dEJtRDB5SklzYV95WWxjWTA3eFEwZTY5am9mZU42bk9qUXdrWDJMMVBZOS0wWGk2N3V0R0NiNkpadGJBYXd5TlBtMVZHdXdXbGM2YXJXV0FvODFNMl91SFFwT1MwX2MzU05yeEU1RDl30gHwAUFVX3lxTE9hNFZWT29JbHRUMDVqNGYzNzFKd2l6c1hSVzJBd3VsQ1I2c2xkZ2Rta0VOa21MOXEzYklmaElPeV8zdkxmSTJyVkpYMVZkalVDdEVKNjNySVZJcmN0RWVzd1ZCWkdmcEhSUmNBOUNaUUY2ZW85aUxXRG1BRVNkZGxYM3ZJWUlnVTItV3VSNy1ha0ZiYk1va2lWcnhIUWw2RTRIbjM5cXA0cWJTZVFIM0tKbEp1Mi1WeW44ekU1MFNEa24wUDU3dGZ2ZmNPREhuVThhSkdHMDVzaktibTZrcEstOGs0VFpBUy1nV2tXLW5lZA?oc=5",
-      "fonte": "O GLOBO",
-      "data_publicacao": "23/09/2026",
-      "data_iso": "2026-09-23T07:00:00+00:00",
-      "categoria": "Celulares"
-    },
-    {
       "titulo": "Varejo ampliado deve crescer 1,5% em setembro, aponta IBEVAR-FIA - E-Commerce Brasil",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3c0dl9pWG9uY2ZxYlZtSEdjWXhCTWFxTjNfRHc3Tzk4Njl1dlREdkJJTEZHMC03M3ZQQzFNLWZXVWVVR0VjVk00VDBQdUlaQUZqSnlUY1Y4cl9nR3YzaXBVM3MyWUpFSjVacGNzZU1veHV1TFJNaFFtOGJNcWtoX2xodk51c1pmUFV4d0NzZ1hJRE5Iemc?oc=5",
       "fonte": "E-Commerce Brasil",
@@ -362,14 +362,6 @@
       "categoria": "Combustíveis"
     },
     {
-      "titulo": "Selic menor pode ajudar mercado automotivo, mas crédito ainda é obstáculo - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObkFyOThGSHFVWklLOFRiamlOaFVKX2VjTVpVNmYyMmlnZUVXRWhSdy01eUhGazF5ZW5TSl9faTlISDBiTi1iMXZtV3JMVVcySEhUdzNIOG9vTHVycTFNNXpzSmowbEVHa2tlTVVSMjdxRUdwOEZnSW83NndHODRxbGg1WUZnNVlyWlF2MkpETXVvZUctTmR3aGItN2U4VTdCcG40RzZxQjVvaVpCQzFyZUl4blkxT3otb1h6dDJkRlVhT2xv?oc=5",
-      "fonte": "CNN Brasil",
-      "data_publicacao": "18/09/2026",
-      "data_iso": "2026-09-18T07:00:00+00:00",
-      "categoria": "Automotivo"
-    },
-    {
       "titulo": "Juros altos desafiam varejo, mas segmento de construção tem trunfo para resistir - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZXVXT2NHWkFuMzhhQk95a3VvTFJwSkZleUh2UWdFRnMzaUY5VHRZaXkzMHFhSEhhel9vTnc0VVBmM25ka1lOSHVfVHJ0WEpWbHN0ZFptaG1nTFpPMWJ1TzhzS3RsNXl1T2FleldFUjhxZlpONmxjX2Vjb0tmMlB5TXBUWlNXdjl1Z3RhZkVlWFN0aXhxTElDOWdOWmhFZjlsWnhYN0xaX1FPSHJPMFpMRi1YdlRxcXExM0HSAb8BQVVfeXFMUHZSd3AwSDd0SDB3akVZUVR0a01hZzVmX2NUU2l0TmtMYXoxamVETkxuZzVtVXQtcHZNMkJXcEVDSm5ES3ZsNzlyYVh2ZlNtNEtTTXZWSE9oVnBQYWIxSlBWNDEyanFoN2N0RkVYYXUzMjlWNTJ5MmQxc2RvR0Jlcy11bEsxTXl6WER4UTVYU2JEUmNwZmVULWl2SE1PLWVhbWJXYjBxNmZQaFZWZEtYbDNvbGs1UVlxYzd5dE14M28?oc=5",
       "fonte": "InfoMoney",
@@ -384,14 +376,6 @@
       "data_publicacao": "16/09/2026",
       "data_iso": "2026-09-16T07:00:00+00:00",
       "categoria": "Combustíveis"
-    },
-    {
-      "titulo": "Apple estreia no mercado de celulares dobráveis com iPhone Duo a partir de US$ 1.999 - Bloomberg Línea Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTGNteUhOT01YNU42S0piZnlXZzN2R00yYVk1c25MMUZZekE1cFJaVXRNM1pjT2lsSzhDM1pIaXJyMWZOYlBIYWNPOHJaSlpDTTJ3d1h5ZXV4RVBlWDVQREVQZ3FKVmZ1c3NrUjgxVTlXd0NMWHZEV0s5V3RCVEl4OEZKR0ZwXzRRd3RKUk9OYlZVSy1Fbk5DMkh6QTgzbHFkcV9fYV90ZndXdHY4cUplbHdlNmtvY3N0THJ6bHAxWXVvY1hs0gHYAUFVX3lxTE9vUG1aTERzeGRJSWdGeEJOY0tGTlZIQkZCNlAzQzZUTjlfZGt1NElZejJXMlRLN2IzSjFSUjRuOW5BcHRBczNtdldXSFNuajVCWjJhcXlpb0xjNGVzTEZabmswbDRVWDM1US1IN1ZtMHhVNVZfMkZ2TjlYNlhfS3VZMzk5dGZqN0NpUFV1YkswTHFaa1BpWUZIeDRsWU92UnFkclBoWkFyNF9UWVREU3RfT0RUZUtRYUZoQVJILVR3MlZLNTVTWnZ1VUtHRFB4MnhRa1BQSVdNRg?oc=5",
-      "fonte": "Bloomberg Línea Brasil",
-      "data_publicacao": "09/09/2026",
-      "data_iso": "2026-09-09T07:00:00+00:00",
-      "categoria": "Celulares"
     },
     {
       "titulo": "Projeto quer liberar gasolina sem etanol nos postos do Brasil - NovaCana",
@@ -418,20 +402,20 @@
       "categoria": "Automotivo"
     },
     {
+      "titulo": "Brasil perde mercado automotivo na Argentina com avanço de carros chineses, diz Anfavea - Bloomberg Línea Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOalc4ODBDT2RKUVNVSFUteGpOOTNzbG8zTlE0Zk44QnhQWmhaQVI4d3UxMlpQalVVb0kxZFdDaXR4NUprTm56SFJhSG9SQndFUlJzenRGOXh0aFM0YnpjcXNKWjVtSTlCWWg4WmNvalpORFdMR1lQSWFvWFVHYXd6NlZNc3lqUUlCei1sZUpxYkF6V3VRcl9zRlJHVFVGWmwtcndJMm1LTnVRRVhrRG1uN2FqeEhteUEyMmhrbkdyeFRvRmdPcFNyT1F30gHeAUFVX3lxTFB3MUJyamlFZnVpZDFuTmJzQ1ZVdjlVMFhqMW8yTThxUU1zdHZaWFZBM2VYeXBhMWUweWdJTFA1VXBDeTdkMWhLdlFvVU1meUxpWndCY2VQT3dIYWt1UGU5NWhxUl9EZE96MjduRnhJSzRzZ05oVlJwMjc2TmphY0FUeUpNSWYyZjhNM1VVc2Q3TnZndFVVRE0xOWpNREYwUl9HOFpuMTh0RG52a1BzVGFGcTlJbjZKb09HS0tWaV85endwV3hleXdGVkJBbFEycFFBcWpjTEQ0UGdHVVd6QQ?oc=5",
+      "fonte": "Bloomberg Línea Brasil",
+      "data_publicacao": "08/09/2026",
+      "data_iso": "2026-09-08T07:00:00+00:00",
+      "categoria": "Automotivo"
+    },
+    {
       "titulo": "Boletim do IPEAD traz dados da produção mineira - AMM | Associação Mineira de Municípios",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ1RyaGVmUjIzVzBuZ0hNSDB5Z3hvbmRyd3o3dzlGZmdVNmU1VXc4SGpHMFR5UWloWDRPYVA0SnJMdzJMQWRaOUc4UTV2d1FHXzdESDNLMjhHQzBULXc3aTBwcFFlcDF2WlJrZ3hwaThXVmtUREpiRllRQXNEVmpfSnUxZE1FZlg5?oc=5",
       "fonte": "AMM | Associação Mineira de Municípios",
       "data_publicacao": "04/09/2026",
       "data_iso": "2026-09-04T07:00:00+00:00",
       "categoria": "Papelaria"
-    },
-    {
-      "titulo": "Venda de veículos cresce 22,1% e Brasil tem melhor agosto em 13 anos - Portal IN - Portal IN - Pompeu Vasconcelos",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWkxcFQ1bU40TGduZ3d5V1lKTkpzcjNMa1FocjhEYzhwQVExWUMyM0Fmd1hKUzNGN0FrLXlrUkxCUVY5YTZhaXo1WVBhVkNyVFltQW9fSXFadkNnXzVRVGMxd21RVk9vcHRHS090MlpHU3ZXbHlpelctM3VWU1g5bG5hTU9OYVpvOFF4UjNPekYtdTFoU0UyWVM4eHZxd09kX1EzcVdCbw?oc=5",
-      "fonte": "Portal IN - Pompeu Vasconcelos",
-      "data_publicacao": "02/09/2026",
-      "data_iso": "2026-09-02T07:00:00+00:00",
-      "categoria": "Automotivo"
     },
     {
       "titulo": "Ranking das 37 maiores do varejo de moda em 2025 - GBLJeans",
@@ -466,14 +450,6 @@
       "categoria": "Farmácia"
     },
     {
-      "titulo": "Carro elétrico impulsiona adaptação de postos de combustíveis - Automotive Business",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTnNVMkVLeFE2S0Nvb2NxMU92ekhxc2s4a0Y1cUwwRFdUT1RBVWlGWXhYdHphNVhRalVoRFMyZWJVZDlCSGk2Ri1EVVpmdFVUOWZXTk5RZVJlcnNfWXRhZUtsVWpEWkYya3pSTGt4aU50eHJFejhqNnpfd3diSkJ5NkJmb0g3Y2lnenhpSUQ5ejMzSlp1c3V6NGIzcTRBa2lvTS1nYlJsN0xqVENS?oc=5",
-      "fonte": "Automotive Business",
-      "data_publicacao": "24/08/2026",
-      "data_iso": "2026-08-24T07:00:00+00:00",
-      "categoria": "Combustíveis"
-    },
-    {
       "titulo": "O mercado automotivo se prepara para nova guerra de preços - Exame",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmgxc2JCXzROT1FRekFVelRRTkdqaXZ5UjFQRHRRT0JhTkhrLVlyREMyWXhwN0NTdGFMMVQ2Zk9xUHVMbGFKUHhWaF83TnJGcFZuVFA3cDFJNW9TY1Y1T2NWUkQ3bThObnVDd2ZDbjZKSW1HeWZZcGpDeHpRTkVOMEJPek1ZN3hpa1pHRw?oc=5",
       "fonte": "Exame",
@@ -498,6 +474,14 @@
       "categoria": "Moda"
     },
     {
+      "titulo": "GLP-1 e K-Beauty transformam a jornada de autocuidado nas farmácias - Panorama Farmacêutico",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZktwbWdWdU9iT0RCQnpfbmcwZF9FMXA1S3F6eDg1Q2NDX1FZNUZIeWdncDctWmF1MldyR0dyZ0k3aDdkZDR6cFlkM3Z2RVowQWs4aVBPN3dUSXE1Z0V5RW43M1VMS1JsZWVGM1NFdzRSbG14SlgxUDB1enV1aVdJV0lXeVlGRXR4bGJ0eVVWamstc29MQ1YwdDN0T2FzZm1oNl95RkQtMA?oc=5",
+      "fonte": "Panorama Farmacêutico",
+      "data_publicacao": "14/08/2026",
+      "data_iso": "2026-08-14T07:00:00+00:00",
+      "categoria": "Farmácia"
+    },
+    {
       "titulo": "Vendas no Varejo Brasileiro Sobem Mais do Que o Esperado em Junho - Forbes Brasil",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNblE2ejhnMjlIaGZnalNybTdieHlqMExPdDM0NlZESy1mTmd0alVWVVZ5U3dwYlR3WnVIdGY1aDRlRndJZEFOUVFLNGkza2x1VlM1eXM4eEVzdldEWmlQRUtnVEhPRWdsV0hOWlR6QkwyMkpaTC1SWGVEZlQxSXFoRHo4VnRkcGJaZXA0Mm96VTZwYzVON3NLbVlIM0E3VHpjMTlkWVlXYWFTSGZidlE?oc=5",
       "fonte": "Forbes Brasil",
@@ -520,6 +504,14 @@
       "data_publicacao": "13/08/2026",
       "data_iso": "2026-08-13T07:00:00+00:00",
       "categoria": "Papelaria"
+    },
+    {
+      "titulo": "Por que os elétricos ainda não reduziram o consumo de gasolina no Brasil? - InsideEVs Brasil",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSWgyMEtCN1ZraV9xVUJONGY3WHE2Z05JZ1N5WTYwbGtoNTJyUm96Z01GQnVqUERLaFQ1a3hqMEVUZzFVYlZqTklFWEZJS291eF9lQzNYd1FOMFJXRlVGT0RUdjJyemxnNzJtQlZmSWd1cGdGNXlnTTVhVVdqdHVWOEl6dl9kd2QxRmxUV1hEZEdVZE0?oc=5",
+      "fonte": "InsideEVs Brasil",
+      "data_publicacao": "06/08/2026",
+      "data_iso": "2026-08-06T07:00:00+00:00",
+      "categoria": "Combustíveis"
     },
     {
       "titulo": "Efeito Lula: Brasil volta a vender mais livros e mercado editorial registra crescimento em 2026 - Revista Fórum",
@@ -578,28 +570,12 @@
       "categoria": "Farmácia"
     },
     {
-      "titulo": "Farmácia virou loja de beleza: Raia e Drogasil apostam em premium para crescer - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUGliSEtEZWVqTU9DaHVLbGZnWHM4cXdLY1FQZGN0NExKU3NhT0phcXZCX29uVVY1SWx2SjcxX2NkTHRrVTRyWGVjaWtrc1F6eVdLczhEV0NBb2RBQ3V3akQ4b1NyUnhPaDRCQUZNR3g5Y1FudUNhZDY1VGxEVHdTSzB5eVRxVktEQU93NjZob2VfMHJMRVhBYWQzSDR5Vm1qOE9LeGtaWlhxMWpxSjNCSTBFTWpHd9IBuwFBVV95cUxOcGtmdkJhcnpwdEFrUFhxbjhSdjV5VlpXNW5BZ3E1ZmdIU0ZzY3hodVhmUmhYRGNfYlFmazdkdXR1RlA5WHV5bjNhR0F1TUZ2X1lObjBtNFZra2RmSV9YYkxzNnFkRklITUZSZ05VWEVORFc5Mmw5S2cxWHQ4V2NVZzFsc3ZLMmwzNHVwalRER2VadlhsRzcxQlFxbzBxdlF6R00yUDZ5LUNlaUNBa3IxUVB5NW5Oc1pVWXk0?oc=5",
-      "fonte": "InfoMoney",
-      "data_publicacao": "03/08/2026",
-      "data_iso": "2026-08-03T07:00:00+00:00",
+      "titulo": "FDA aprova manipulação de peptídeos enquanto o Brasil mantém o mercado na sombra - ICTQ – Instituto de Ciência, Tecnologia e Qualidade",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQXRsUU91RXQzN09mZ0F1T19la2ZtNW5Cdk12U19jOUpic2FhSjZMYmJLV2FzRDhFOV8yMlFQSHZlSDNLZ21SdURnSl9QV0FKcTRrd1c0VjUycWlEcUlQLTRLLXNYZ0VWS3ktY01sVW0tdjQ2Ry1MN2hEWDhkZ05GRGlUUkYtbE5takN5RGg0LVFJMnBpNVlVVjc2dV8yRndVS1JUaUtuMlFoMmEzeGJBNnV0LUpoOE9BZXJlMW9MQQ?oc=5",
+      "fonte": "ICTQ – Instituto de Ciência, Tecnologia e Qualidade",
+      "data_publicacao": "29/07/2026",
+      "data_iso": "2026-07-29T07:00:00+00:00",
       "categoria": "Farmácia"
-    },
-    {
-      "titulo": "Últimos lançamentos da Motorola: 9 celulares para comprar em 2026 - Tecnoblog",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoUVc2ZGVJaThGeFNwOXpxMXZUUWxuVGkzWlNZVlhtMmJXSVg5VUIwX2JGcHk2Tkt5V21jczFCX3phNk5lME8yNFluU3NuWUxSSXVkVm1TR3ZoSlEyUkJ5SVdkZWFrczA?oc=5",
-      "fonte": "Tecnoblog",
-      "data_publicacao": "24/07/2026",
-      "data_iso": "2026-07-24T07:00:00+00:00",
-      "categoria": "Celulares"
-    },
-    {
-      "titulo": "Carros mais tecnológicos mudam o mercado de autopeças - Monitor Mercantil",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMGZRWEJJTHRGMG1FUmdKUEFaZnVOMUs4dVctYzhtSTQ3Y0Q3bm8zajV3ZlotSy1NLTk5YmdJUDZXbFVmbDY3WWNYcGNpUUlETG04ZWw3NTM3RVRHTXc1dFltWFhkVXkxSENINmItZXl5N3hNNERjT2xHWEhZRUF5ZExzek9mNDE3UHhMc2lBTQ?oc=5",
-      "fonte": "Monitor Mercantil",
-      "data_publicacao": "24/07/2026",
-      "data_iso": "2026-07-24T07:00:00+00:00",
-      "categoria": "Automotivo"
     },
     {
       "titulo": "Mercado de papelaria movimenta R$ 49,3 bilhões e amplia crescimento com inovação e produtos premium - Times Brasil | CNBC",
@@ -610,14 +586,6 @@
       "categoria": "Papelaria"
     },
     {
-      "titulo": "Inflação de alimentos pesa e compromete desempenho de vendas do varejo em maio - Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOGhVZWgyNThkRm9CRzBkclpQYzdqS0xTbmhSZEN3bmdFMFQtNFZzd0lJUXZuY2o2NXZVb1Z2dkhIR1k4VlBpcXYwV1owdUk0MHNGV0NsUVFFU0d6YzJscThfU2JsSmo1ZUNCNzlDYW1nelJvTUpxNEl0OXNzZzRFOUxsQllBelF5bUNjbXRFX0NQX3FSX1J1TGUyUTEwOHh5NklTT3RTM2VIdmNPS3EtTUl3N3BSS0VCeVpNYzJPeVRaZ1BtbDRuVDI2OTZCblnSAd4BQVVfeXFMTl8tMG9PelJRdkd1M3BLQnRZSU90azYtT0N6eEhPN1dLWTRCWE83TW12Q3pmdW1Pd3JkdWJ0WjVCUDZzTXJmd2d4THhPc3BiUnJtcUtZQlN0VzI3OGprcEptR28xWHFzeEZsYXBRWVRuTTNGdUNxeHNnZ2lpYzY3VXcwUXJtWURyc2FTUlRfRFNrWEFqa285M2stVE5lWFVaRlQzdkVCNWFEcHdRZUxhcDdiRGlqbkthQ3FYNW00UXpIVXZ5S2JzWE9QcVNCdTJRdDF5MktOdE8xaGtmanNn?oc=5",
-      "fonte": "Valor Econômico",
-      "data_publicacao": "17/07/2026",
-      "data_iso": "2026-07-17T07:00:00+00:00",
-      "categoria": "Supermercados"
-    },
-    {
       "titulo": "LG foca em eletrodomésticos e encerra venda de notebooks no Brasil - Giro News",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMUhXSVY5cVk1Z0RJQlluZndEcl9BcDByZ0hONExCSXI1ZjJnSzVfTG5zbm5MbDFWeUI5YnZKb1FkVW1Td2t0WnYxbUxYLWstblppV1hSdVdubV9nRm5CMW1Rem9zWDFwTG85MDZ2aUU2bF9iYjhqc2Ntc043R3I3MUtyOTNJRTFHLVZIcmhYb2tCSXQ5S01mNzlKZjFfYkJLMUR6UjJCcUVFaWdwX3FlUGczdEQ?oc=5",
       "fonte": "Giro News",
@@ -626,9 +594,9 @@
       "categoria": "Eletrodomésticos"
     },
     {
-      "titulo": "Confiança do varejo volta a crescer em junho, puxada por moda e calçados - Portal do Comércio",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWNaYnUzUnpBOGtyVlhEMUQ4TjdYQnQ0Rl9pMDZSenM3LXpvMkM3MkZOT2p2RWVaNEsyamYzSEhOUHZoWFZPQm56WWNFZkxtRVliMmpsZ2FwZ3R2TWI4T3dfRWxzWlhNSWlSVklPY21lR3A2VnNPTHRYT1p6OFhkUENWdjFVdU1IT0ozSU9wUnBiSHo5bmsxQ1JzeEp5cFB5SmVEX1p5N2Y2cVJSdFhJcGV0NHkzSUFzN2FfVzZpT2Y1MUE?oc=5",
-      "fonte": "Portal do Comércio",
+      "titulo": "Puxada por moda e calçados, confiança do comércio volta a crescer em junho - DComercio",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUXktdXZIZmotajEwbFlVVWcyaDJqMldYWUtYNkc3SnRLNUxzaFhCY0tPbl9Cd2picm9EYk5wVjRNbXFJbmRjMVlmaHJwcEFKRkluZG4ta194RVFIeVJVcFByUTRYaDhRNmFhXzU2ZXBqTkhJUFNzZDhFcFgwNEd0RDhwdXJKcTBPVmFHdlQtRjlldmd0a1YzeXduY24zLUF4Rm1BVEJKbEhsSmRDNnpNVQ?oc=5",
+      "fonte": "DComercio",
       "data_publicacao": "30/06/2026",
       "data_iso": "2026-06-30T07:00:00+00:00",
       "categoria": "Moda"
@@ -640,14 +608,6 @@
       "data_publicacao": "25/06/2026",
       "data_iso": "2026-06-25T07:00:00+00:00",
       "categoria": "Farmácia"
-    },
-    {
-      "titulo": "Brasileiros trocam celulares novos por seminovos premium, diz relatório - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcmUxSjJWQUt1SHY2NFRzQkdJc0ZWcGZzbTBySFVacGJJMnV1azQ4UlIxUlk4R0xjNjNURjJEQVJqaWNyc1dsaDNSZnBoUDdPYnRPclFUaFk1VmZDckxsakI0SVRqcVFFSTlKcHBvUWRCUzdOcGNXVmY1bmZ1WmFLeGJVZFg0SEc5NmEzTlNkR1I1cXROcDVTZ3hfelI0VTI0c2E5blNqX0dPSmUxajBXQWlCNU5tZ3ZGSVAzZHROekRPUQ?oc=5",
-      "fonte": "Estadão",
-      "data_publicacao": "18/06/2026",
-      "data_iso": "2026-06-18T07:00:00+00:00",
-      "categoria": "Celulares"
     },
     {
       "titulo": "O tamanho do desperdício no varejo brasileiro atingiu uma marca considerável. É muito volume de mercadoria e recursos sumindo das gôndolas e das operações. Para se ter uma ideia da dimensão desse valor, se esse montante fosse o faturamento ",
@@ -674,22 +634,6 @@
       "categoria": "Papelaria"
     },
     {
-      "titulo": "Brasileiros abandonam celulares novos e impulsionam mercado de usados - www.band.com.br",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2p5bTV4WHhwb2kxd2FMcllBTjQteUE3bHBRdVZOTV9FeHF2MXVXVTRtaERZbzhDVFJncWdjVnU2LUhUemZYdGpMVkJ0SzJpdnZ3ejZ5Vmhtb2NSTWRTOTA1Y0ZEX1JfV2pLSGg0X3M0YnBaSXN5T3laQW5vcUVSUFRKbnZsd1l1N29odU40YnlTUWNzTFViOVdkUHBJdmVwSEh1Vg?oc=5",
-      "fonte": "www.band.com.br",
-      "data_publicacao": "08/06/2026",
-      "data_iso": "2026-06-08T07:00:00+00:00",
-      "categoria": "Celulares"
-    },
-    {
-      "titulo": "5 novidades no mercado de celulares que você precisa conhecer - CartaCapital",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNElGbGQxbHU5UE5QdmNfLV9uaDNWZUpEaDhPTVFuQ0xPbE9ZLWhhRUp4Mm9oVjNYaFJEaW5YZXctbE1wcVJpUjJOSmtfQ2FheV96aUstZmlwS2daYUkwNGM4Wk5lSTZTSVA3NDFRdElXaVhKTmFnSjJWNVRqemdrdVJDUDIyT2Ztdk82aUphNHFHckxUcDhYbHRDTzMzT1kxSXQySDFn?oc=5",
-      "fonte": "CartaCapital",
-      "data_publicacao": "25/05/2026",
-      "data_iso": "2026-05-25T07:00:00+00:00",
-      "categoria": "Celulares"
-    },
-    {
       "titulo": "Copa aquece vendas de camisas da Seleção, mas deixa o resto do guarda-roupa esquecido - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTFUyRUFTcGlPOVUtYndqVEVFU25XTm1sZ0ZocVgyOEo2eGRCdmZOVUFfQ1FqWUI4M1VWNE9nTGUtbHRGSGtRNHdIb0NFYjNkWllhQjQ4TXRqRlB1eFdDS3RGZEFHZEYzZEpsMUVHcFhfZTF5V21KY01TNm5iZzItSTVYNnJwRzRZQkpyOUlINGFZNjc2SjZORFppWGl3bEFjWGxaZkdYV1BLRUJVcF96X2Z0bzBDY1QweWpvaHNSVHrSAcYBQVVfeXFMUExsVFBFYjFEb2I5ajVaR3VvbkIzRkpmYlJGaS1HczN2OTB2QTcxRE1wbDFHb2JtSjAwZHdrRXJBUFNReDZramp6ejJpR0xXa09WWWdDOUhqb25HUTRuUVo0NWYwYmhWdVJZcE5pekNtcVRKRmJZa0NkQXpoZFVteTlSZWRmMU5QZHF4dXRPT0ItRXNJVnYzaVNaWEpOd1FlMFdab1ljMmF2ZzlyYVI2eS1ZZEM2WEhxbU9la3UtdTJpQ1FaZS13?oc=5",
       "fonte": "InfoMoney",
@@ -704,14 +648,6 @@
       "data_publicacao": "30/04/2026",
       "data_iso": "2026-04-30T11:33:19+00:00",
       "categoria": "Moda"
-    },
-    {
-      "titulo": "Distribuidoras ganham margem no mercado de combustíveis - Safra",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLUwxdVpOcGl6MG90RnUzQWlwcEVTX1IyX1QyTmFMZmVSSHNLTHFOZTdiczdkRG55cmFNaFV4aEh6WUhrYXlwSE9jVTA5bUl2OEprUmlycnR1Qkh5UWUzel9tOFc3dUtlZUt6UHRzSlRTWW12ZjNZb0ZhR01rSGZJWlc4NDVIWTJycVFkLTFjTQ?oc=5",
-      "fonte": "Safra",
-      "data_publicacao": "30/04/2026",
-      "data_iso": "2026-04-30T07:00:00+00:00",
-      "categoria": "Combustíveis"
     },
     {
       "titulo": "As 11 maiores empresas de moda do Brasil em 2025 - GBLJeans",
@@ -762,14 +698,6 @@
       "categoria": "Moda"
     },
     {
-      "titulo": "Varejo farmacêutico digital movimentou R$ 246,1 bilhões em 2025 - Giro News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbURTUkNPdmFyYVBaWF9iWTI1clNiakNSa3VRMjdmNFNqUE0ycHYwb05wYk9sbUZ5ekh3MkRobVg3WVJ1eW9IZmpsTjQyRHJOX0lCYzBnVkNFZGlIbGJIUVZsSWJaVkd4TUYzc0dlTGQ2ZFZ2Y3hYc2c1UjRDam9TN29qYlJSeG9EVS1hRXdhSTNEU0JRcXFrSFJYTnYwWG43bmpjaHhVQkxQQWU3VGdCUzlnQVQ?oc=5",
-      "fonte": "Giro News",
-      "data_publicacao": "10/02/2026",
-      "data_iso": "2026-02-10T08:00:00+00:00",
-      "categoria": "Farmácia"
-    },
-    {
       "titulo": "Vendas no varejo cresceram 1,5% até novembro de 2025 - Agência Brasil",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcjA2VzlZMkt6OTVCQnNfekZfaENFQ0hBR3lKMm5GZUVVQTQ3S3VGNFFkcGNZQ1RmTEltYWg4dGtVMF9PcVF4UHFNQ0MwQU5RUHlrU0oyVXJZNTJBdEdjSTB4VXJ6VEt3Sm5DWWExM2lNbjd2SHFZbWZOYUQ2MkdGT0lfT1VWZnJDNTdrRFBiRUprVW5walVNT1pXXzZJV19PMnVaRjIyMGQ1WWdT?oc=5",
       "fonte": "Agência Brasil",
@@ -786,13 +714,15 @@
       "categoria": "Moda"
     },
     {
-      "titulo": "Influenciadas por móveis e eletrodomésticos, vendas no varejo variam 0,4% em outubro - Agência de Notícias - IBGE",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPNGgzZHpud3N5eHp2SDdpSkdldjU5S2VMQ3VyaUltVXJaYWUzSElsdFBZX1FUTnlnWHNiZ3RoYnh5d0U1OXpBTVNzd0RGalBFZkNuTUxVQTJxbExaOHh2M3YyanBaUkFrOWdOOGlfbXZIOUs2TUpfZmRLX05HUHFrcVNQT2xCdXpPWmphcUtub184RDl3RmNOOFdMckotTnFrTHZ6b2htb3ZRUEVJVHViTkRhT1JxZWE2MVhZd0p1OHFPUUhKellCME02UllINHVhMDA2LVlrcUNKTzFEY3d5N3BWWW4tMDczSk93WFRqYW5PaklsYmFGdWdKT3g3VHZWdGQ4c0pDbE4?oc=5",
-      "fonte": "Agência de Notícias - IBGE",
-      "data_publicacao": "12/12/2024",
-      "data_iso": "2024-12-12T08:00:00+00:00",
-      "categoria": "Eletrodomésticos"
+      "titulo": "Catarinenses lideram gastos com moda no Brasil, diz pesquisa - Poder360",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaERhSlI0dkVxdGVWS1ZORXNOUllINUJYMXFVdjZ2R0VvWVd2MnM1dVVLRmJLUGp3RWhkWnBBSjRrMlVNTFVhUFFQOHZuek5oNHZjRWtVNlA1N3RjSXhYZFE3YWlBX2VJZFNlbmM1U1hyQTczZlBiUG5OQ1JwdDF4TmU3bVpLWm5qc2I3X1VkXzZfeGtNTEx5OUZteDRFbGM5aU1mcjZR?oc=5",
+      "fonte": "Poder360",
+      "data_publicacao": "15/11/2025",
+      "data_iso": "2025-11-15T08:00:00+00:00",
+      "categoria": "Moda"
     }
   ],
-  "erros": []
+  "erros": [
+    "RSS Celulares indisponível (HTTPError)"
+  ]
 }
