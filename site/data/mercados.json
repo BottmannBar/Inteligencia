@@ -1,22 +1,22 @@
 {
-  "coletado_em": "2026-12-18T01:30:05.040297+00:00",
+  "coletado_em": "2026-12-18T16:18:16.391764+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
-      "venda": 5.7256,
-      "data": "17/12/2026",
-      "data_iso": "2026-12-17",
-      "variacao_pct": -0.754,
+      "venda": 5.6807,
+      "data": "18/12/2026",
+      "data_iso": "2026-12-18",
+      "variacao_pct": -0.784,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
     },
     "EUR": {
       "codigo": "EUR",
-      "venda": 6.127,
-      "data": "17/12/2026",
-      "data_iso": "2026-12-17",
-      "variacao_pct": -0.605,
+      "venda": 6.0664,
+      "data": "18/12/2026",
+      "data_iso": "2026-12-18",
+      "variacao_pct": -0.989,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
@@ -33,6 +33,14 @@
     }
   },
   "noticias": [
+    {
+      "titulo": "Soja sobe em Chicago nesta 5ª feira, com óleo avançando quase 2% e novas altas do petróleo - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsOEViNUFlV1ZkVkFEbm1UY2lLbnF3akR4NEthOVRsdlFLZGVfNEdOZEczRUdSZmpLYVptOTRfV0hldjduemNQblFTeEtWTVY4MEFuOUJZODZZWTg1azAwTUdORjNISHdKbGNSLVUxWWpOM3Y0c1E?oc=5",
+      "categoria": "Commodities",
+      "fonte": "TradingView",
+      "data_publicacao": "17/12/2026",
+      "data_iso": "2026-12-17T10:54:35+00:00"
+    },
     {
       "titulo": "Dez FIIs concentram 45% das negociações do mercado; TRXF11 lidera - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1Z6OFYyM04tcS1fa0JILVRibS0tSmF0aDBEeHh2OTZhNFhpZkdOWVNqaHMyNHJ0TEtUOWxXNE4wNjIxelgtZDdLWEJwaUk3Wk16NnNGWFZYSHRsVnFoUUI1bFhsQ080UDFoMi0yZzBOZ2tqT292RE9QT19PVUJrSW5QY3oyd1HSAYwBQVVfeXFMTTluMDZ2S01zak95dlFULXF4UVp1dFlleFZNdmRHWkFXbHhTMWdKcUthbWhPN2trT2lwOVJVVHpPWVllXzY4OHR4Y05VQVpmWVU0VHUyRnN3VjNxWGRyejNjT0I4czNJZFhnX0FTWE1CVm96TnlxcU1qRnlEX2JIVHhGSnNpdHBHNERoNlg?oc=5",
@@ -258,6 +266,14 @@
       "data_iso": "2026-08-04T07:00:00+00:00"
     },
     {
+      "titulo": "O que é uma commodity? - StoneX",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1bUQ0Y0JlWXkwcVg5Nlh3eU5RNkptQUp3S3FENUpDUmV5STRaUEhGMlE0dDBzb2lYaWFrbUdTbmExOEh0TVB1M2NDUVR1NlNyajR2WklCcmNMZmh5eFczb3o3VzhOdTl5azlLMHdmQmZibWZSektVbg?oc=5",
+      "categoria": "Commodities",
+      "fonte": "StoneX",
+      "data_publicacao": "22/07/2026",
+      "data_iso": "2026-07-22T19:14:39+00:00"
+    },
+    {
       "titulo": "ETFs de Commodities: uma porta estratégica para diversificar em dólar - connection.avenue.us",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oSUdETTVoeHpNR1E0OGZvODlyR0gxenZaRU9VNW5seHY3VmZXTGNlREo0azVhYng4bVJMQzA2YTZkamFISktzR09kZENFY1A0R0s4ZHhGQl9sNnp0NkRySmZJRzFuQUlSTVlvM0Zn?oc=5",
       "categoria": "Commodities",
@@ -272,14 +288,6 @@
       "fonte": "Bora Investir",
       "data_publicacao": "23/06/2026",
       "data_iso": "2026-06-23T07:00:00+00:00"
-    },
-    {
-      "titulo": "Como usar ETFs na carteira? Conheça a variedade de fundos de índice disponíveis e veja como montar um portfólio só com eles - Seu Dinheiro",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORFV1Nml0VWNDYk4tQ0hKSkhYYmNLaXg1Z01jQ013S3QtS091SVpaS09rcTFjdlJ5STkxU1FOdWc3MU80UnJqTGFrcFQyNjlfYmNHTXViY0ZfS3FsNWVOak5DZC1rTEowS0ZyX3NpWGxHRjF6WmJaYlB2Mnl0eHRCd3lDdDQ0YXlIQnhVbnhaeXJrbEo5U0d3dVVRUV8tUFdnQmhGV2dKOEl6ampDMFRqbU9tclRJbWk1Qk9SLTNMcW1feUk1azBadmM5VzZkSm4zTGhiLXUwZ1d5SE1Mak9EelpwWk9zcmpOT3VfNnlGWkNreURZQkdGZVYtMzZhUQ?oc=5",
-      "categoria": "Commodities",
-      "fonte": "Seu Dinheiro",
-      "data_publicacao": "25/05/2026",
-      "data_iso": "2026-05-25T07:00:00+00:00"
     },
     {
       "titulo": "ETFs de Commodities da B3: guia para investir - Investing.com Brasil - Finanças, Câmbio e Investimentos",
@@ -322,14 +330,6 @@
       "data_iso": "2026-03-14T07:00:00+00:00"
     },
     {
-      "titulo": "Como a guerra do Irã pode impactar os preços e a economia do Brasil - ISTOÉ DINHEIRO",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZdWl3SE01YVpQVld1eTg4eE9yQ2Q4VnFKOEtMNzM5Z1pqM2ozbkxsemRqZGdacVlnQlVISUp1dU9IWEpLRUFFOTBuaDZCYzRZdVNRTjJIOGswbWs0cnpNUnphdjFOWUkwZlVSVVVQbEY3QQ?oc=5",
-      "categoria": "Commodities",
-      "fonte": "ISTOÉ DINHEIRO",
-      "data_publicacao": "03/03/2026",
-      "data_iso": "2026-03-03T08:00:00+00:00"
-    },
-    {
       "titulo": "Como commodities agrícolas são afetadas pela escalada do conflito no Oriente Médio? - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOEpibFd2WHBuMTZoMDdFb1ByS3FjV2pGQWxCbXFZRnRucUwxdG1rbmxrdjVLbVhrSFFzeV8wNGJadmRxTjJ6WVpEU2lnUWkyUnB5VGc0WGdOd3lTR0RNV29wSkFIWW5iYThVMFBXWWlHanp0ekM4bk9TOFQ2dndWVnR5WW1rMTVELUM2eWNaM3FEbVRvMkRjUU5IRFdGc3BPLUZ6Qm4zanM3QXpvbTZjREtyQmpyRDhMQW9RYTJR0gHDAUFVX3lxTE53TVVqSnVDV3daYTRINTJ5RlFxcEJZM1Mwc3AyZkwxTlNVQzR6dzQwSU5GX3k2X0JnVFFNLWtiX21Ua21icG1XcTA2SE1oT2IwbEMyV1RheE5famd3V3Fmam1rR3BDSWZSZ1loTVpzZjB6T3dPakY0YzdTaEtHR3dBaFdseTY3SnZHdTJZaGQ2NXY4UzEtdmo3R0tCeFJEejNBSjFMUFZWRmY5V0tKQjZGMFczR0xndzlON2N6VWpuYkRkZw?oc=5",
       "categoria": "Commodities",
@@ -338,12 +338,12 @@
       "data_iso": "2026-03-02T08:00:00+00:00"
     },
     {
-      "titulo": "Por que o yuan cresce, mas está longe de desbancar o dólar - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYU9RcG04X0hkOHowZFpkZkptc25rajFqOWZKdFNNYURLUFljRGJQTGRSWHZWeHhoZFh1YXQxT2hwa0gteUlhSmZDeGZYTS1VZjhCc1k1MG1KR2daUElzYWtENlZ5aWFJc3NjOGI3TTFjMHduQzNwd3BTc1RLbUFDMHpqZGRuekswbDNOOHE5RzZkUExIV1AwNHRCdGFnTGRGZGEydTF3c0JWa0E3MnfSAa4BQVVfeXFMTVdaZi1vS1l4ZDB1NTJKdktIWHZPdGtudEM4MFJnNFFPelFJY043TGRGU3NJUEJpcmhtS2VoUTJPWlkyMWZGUEtpeWstOU1lT2tmVDFHY04teW85c0psdVlma2VpdGxrb3diWFlQSFFxSE9vbGxMWU1ha1ZXbWxwYUtFWlY0b3BvYllIeWpVSmRpRFhRMmI3OWZSeHFCR1h6SThOUlhIX2lOeXMwTUd3?oc=5",
+      "titulo": "Por que o yuan cresce, mas ainda está longe de desbancar o dólar - G1",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY183YnZEX2cxYW13Uy1VVFgwSlpBTXBXVE85VEtYMzBaRW9Ucmt2MXdpSEFlMUthX0lBZ21mTUJmVHFaQlhGRDFFVUNZUUdHU29iVFpTeGNfUXdtN3ZVNXllTVZyTkxpbHI5UmpXZk91c1Z2TjZSWExDRDgtM3JFMzYtc1IxakxDblowXzZKanRmMlRRZWRyNUZpa3RLMmdBc1ZBc1FpR09wcWc0UHBxaUVxMFBmRWl1aGfSAcgBQVVfeXFMUDBsMXlkVThZTHFIV2ZmUmdmVURMcWRJQ01kVzgzU1VqSkpQX0ZMSmFzdDkxd2hGOC1ROG04WUhxNmdsczk1VVJrLW1lSW5CbnhINUlobTZPeFNLTTFNUk1Rd004OC1oYldiWGN0VmJrY3dvTC1Sanh3V2sxTHFPTlVwaHQzTWhzNGp2T1BIQi1kMlZ5U1Qwc0tUQTY5UG4xRm42WGRTdmkzU0ZCSHl6SDJLRlJqb1ZDTVhLT1NMVU9lNmRsLVAyUlo?oc=5",
       "categoria": "Câmbio",
-      "fonte": "DW.com",
-      "data_publicacao": "08/11/2025",
-      "data_iso": "2025-11-08T08:00:00+00:00"
+      "fonte": "G1",
+      "data_publicacao": "10/11/2025",
+      "data_iso": "2025-11-10T08:00:00+00:00"
     },
     {
       "titulo": "Dólar enfraquece frente às principais moedas em 2025 - Poder360",
@@ -352,6 +352,14 @@
       "fonte": "Poder360",
       "data_publicacao": "01/05/2025",
       "data_iso": "2025-05-01T07:00:00+00:00"
+    },
+    {
+      "titulo": "Dólar: por que alguns países acusam moeda de ser uma arma dos EUA - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51Y1E5WE9oSnliTzJTYkQ2aHZzWHZKZHdxMVRIMjUwS1FDTmg0RlZfUFZjc0NoN2VBMjk0Y0phazAxcW9xcGl4b1ZoYXdfY1MwVXFfMUtwcUJ4elRlYi1sS0t30gFnQVVfeXFMT01tSTRCaDByT0hBdVB6d2Uxd3hURU5VTmF6Rl9aOFBTMDc2TFFiSDNIWkNMSnU0b0RPSHphZjFnLWJmUS1sX1lZNk9ZbjJZV0I3MlJXVEVqOUliQVJkR0pKNUxtWDRXWQ?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "BBC",
+      "data_publicacao": "13/10/2023",
+      "data_iso": "2023-10-13T07:00:00+00:00"
     },
     {
       "titulo": "Comércio Brasil-China faz primeira transação em moedas nacionais, sem o dólar - Gazeta do Povo",
@@ -378,6 +386,14 @@
       "data_iso": "2023-05-28T07:00:00+00:00"
     },
     {
+      "titulo": "Lula politiza uso da moeda chiinesa em transações com real - Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa2ZFakJ3RXVJOVFVZDNQNkVpbDNtQnZwT205cklxSHNxcFMxZkpSa01RajhPOUcwTnhoVERJWGdnVm5oUzRVVXpJZlRMazNWanBfZHcwVkdTVU41aGlGUTVNZ0VpUzRCSUVkUzZwZUNKTm9ZdTlhallrQTVtZkRvbWN5OUZycHZDR0wyVDBEbzNIZHpldlB1N0ZGUXdTM1JTMVFHMl9EeUM5cXAteXhBcldienJDU2s5Q2lnMDhQa0dDT0Et?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "Gazeta do Povo",
+      "data_publicacao": "14/04/2023",
+      "data_iso": "2023-04-14T07:00:00+00:00"
+    },
+    {
       "titulo": "Brasil e China avançam em acordo para comércio sem o uso do dólar - Exame",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV25FT2Roa0VFTlBRWWVacklldEVNT2N1UHItT1JoVVd0UkhrV0UyS1JWeGpfTDBqVWZTbHlRRkxuYVAzVWdiZ0xVOW1BLVRORzNEUDViSWVDdHlaYl9mZ01BX0NjcnI1Zm5iRm9mTXZObGdsVzhaaXhCRXpjV3QtaHlDOXp6NGV2MTZudGU5RjdVU0cteWNpWg?oc=5",
       "categoria": "Câmbio",
@@ -400,22 +416,6 @@
       "fonte": "UOL Economia",
       "data_publicacao": "30/08/2016",
       "data_iso": "2016-08-30T23:42:51+00:00"
-    },
-    {
-      "titulo": "Dólar Comercial: Cotação de Hoje, Gráficos e tabelas - UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Rd0ZoR0dwUFFCTjdUZUk0NjMxNWQtSlhqSTRHeEdGaHFYSzd3YWJLMlNUR04tT180T3hsNnd6TUFOZ21pazZwTHVYeE0ySkh6LTN1RnRaRQ?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "UOL Economia",
-      "data_publicacao": "24/08/2016",
-      "data_iso": "2016-08-24T11:05:05+00:00"
-    },
-    {
-      "titulo": "Por que a China desvaloriza sua moeda? Há duas grandes razões - O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeDZuX05lS01iUUlwYUpPSlQ0SnZsbGh6d1NLVG9MM0pqeU5QVHBtLWpaUjM0MTduUzZlN0FDSjNtSDBuaml0OXVoMDFEby1DQi1jUFExNDhmaGFLZEw3c3lGd3BPSVBlRGNoMFktazlmVHVCNTNkd3dDVUdWcGxXV3RZYmxQSHgtV3RETVF1MHY5aXF6SnRBelZwdWQ4RDZzZ3phRGtHZGVocnZmelNR0gG-AUFVX3lxTE9OX2VRTVdfWGsyZ0dPSkpPT2xRckNOQV8yb0RiWkJEZnZNUy1qSTVfR0xuaURtOWx0MXd4LVlFcENzOG93SDgtdjYtYV91NzhvVGRRWjFsSUlMYkc4dTl2Z1l5N1p5R1BNSVRuTnJNZXJFal9BTG4yaWhldnBORHg1Qy0wbW1Jd3dKX3hwUjZaV2NwZi0zcWhJTUxVcUlTcmdsUEtsTklZQjhuOGctNWRSQ3NndE5INXVaWTZqRHc?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "O GLOBO",
-      "data_publicacao": "13/08/2015",
-      "data_iso": "2015-08-13T07:00:00+00:00"
     }
   ],
   "avisos": [
