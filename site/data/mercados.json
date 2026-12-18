@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-17T16:39:10.470693+00:00",
+  "coletado_em": "2026-12-18T01:30:05.040297+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
@@ -34,20 +34,20 @@
   },
   "noticias": [
     {
+      "titulo": "Dez FIIs concentram 45% das negociações do mercado; TRXF11 lidera - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1Z6OFYyM04tcS1fa0JILVRibS0tSmF0aDBEeHh2OTZhNFhpZkdOWVNqaHMyNHJ0TEtUOWxXNE4wNjIxelgtZDdLWEJwaUk3Wk16NnNGWFZYSHRsVnFoUUI1bFhsQ080UDFoMi0yZzBOZ2tqT292RE9QT19PVUJrSW5QY3oyd1HSAYwBQVVfeXFMTTluMDZ2S01zak95dlFULXF4UVp1dFlleFZNdmRHWkFXbHhTMWdKcUthbWhPN2trT2lwOVJVVHpPWVllXzY4OHR4Y05VQVpmWVU0VHUyRnN3VjNxWGRyejNjT0I4czNJZFhnX0FTWE1CVm96TnlxcU1qRnlEX2JIVHhGSnNpdHBHNERoNlg?oc=5",
+      "categoria": "FIIs",
+      "fonte": "InfoMoney",
+      "data_publicacao": "16/12/2026",
+      "data_iso": "2026-12-16T14:00:00+00:00"
+    },
+    {
       "titulo": "Dólar hoje: cotação do dólar em tempo real - Remessa Online",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jOTJvOVl5emRVbGhYY3NqQ1ZOeGliV0dBb1pCUGFjX2d5S2xNbWUtT2lFUlpVaE1SS1RGNHlXX3NHazJBTklPdkRGSmkyOU4xUFFqZGh5N2tqQ2ljcjJiUnYtVlI?oc=5",
       "categoria": "Câmbio",
       "fonte": "Remessa Online",
       "data_publicacao": "10/12/2026",
       "data_iso": "2026-12-10T16:39:31+00:00"
-    },
-    {
-      "titulo": "Fundos imobiliários (FIIs) atingem recorde triplo em janeiro: investidores, custódia e ADTV - Bora Investir",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOelZ1TWVGQmRZbkxSbGk3eEU2NVc0RFVuRG5xaVVMalRUNXNCeGRGX1o5ZGJHa3V5dHNGU2FVUkZsM19DQkpRSmxpUEg5RUZEYTA4dXRyZHZFd0hESlM3Z25xRThBaGJKQi1NSjU2M3BlYlJZc2VrWmZmZHItaGFYZ0N0OU84a0dsak9wVml1NUJFdlg1QUwtaGlxNXRXQUt3M1pIellNcHJZUnB2b3A4ZTNsd3lOLVY1a00tNGJVZVJWbWowYmgyRE5CV2dYT3k4aklDLWlWcGhaMU83dy1SX0tzQWtkR01Fa092eUxXbnpqVjI4cTJkVnBxT2VkUGg0aWxzN21NQjk?oc=5",
-      "categoria": "FIIs",
-      "fonte": "Bora Investir",
-      "data_publicacao": "02/12/2026",
-      "data_iso": "2026-12-02T08:00:00+00:00"
     },
     {
       "titulo": "Queda da Bolsa acelera para 2%; bancos pressionam - UOL Economia",
@@ -122,14 +122,6 @@
       "data_iso": "2026-10-31T07:00:00+00:00"
     },
     {
-      "titulo": "Bolsa cai 17,5% após eleições; ações de empresas de energia recuam até 33% - Canal Solar",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Jb0Z5RGxZTC1ZYWRBd3g2OWpaNXJpNS1TWEo0MkttSDNTNmlTTWxqdDZCTEtGOUR5Y18wOU5oZ2FvejZfZXFYSVJia24tV1l2VVBOZkUtWTI4d3MtVldTbnBUVmlHcEVRU3lZOVFZVnJ3b3pUQmt0Uk5R?oc=5",
-      "categoria": "Ações",
-      "fonte": "Canal Solar",
-      "data_publicacao": "30/10/2026",
-      "data_iso": "2026-10-30T07:00:00+00:00"
-    },
-    {
       "titulo": "Ibovespa desaba 13% após eleição, em dia de circuit breaker; dólar dispara 8% - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDA4WW8xM2FMNUpXZTEtX0U0Qlh4bVFFa3kwaEpuMUJSNVhDN3F3TFktVUJzdzZ6RGswaUJxd1hOWllGUVZsS00yeWh1SzhOUlFScjZaUkxTRGtWcS16MldJZlo2aEVyZ1Z6Unh0M1BoUlJuMHliTTlCc0ZCN3d2OWhyQ1dkbDdwQWVROVFBcw?oc=5",
       "categoria": "Ações",
@@ -150,6 +142,14 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOXlEYkNNMTZZRG9TQjEwb1huMmRNUk1va3dMSE8zdl9GbnlPaUk3eVBXWDlVa05NV0x0UVhIaUR3N3RKRDBfdGd0MGtDeEJhTDJWRW9GUXFpUWozSVdKTDhCYzFuMHFPdnFqYVlwNlE4a3BjbzY4ZGhpN0dvYmFhOGRR?oc=5",
       "categoria": "Ações",
       "fonte": "Safra",
+      "data_publicacao": "26/10/2026",
+      "data_iso": "2026-10-26T07:00:00+00:00"
+    },
+    {
+      "titulo": "Ibovespa desaba após reeleição de Lula e ações recuam até 58%; veja as maiores quedas - G1",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmhCWi03VnhxbXJkeUlxUGozYW9xZnRmRm83eGt0U3c1X21QUFVtZWtlUy0tYlJRNTVBN2V3WGZ1WG9tWjExWXNOTzV0VjJQVkpnOVpORWlzM3c4UXh2NUdNWGpSdnZ6T1BzT3h1cFVRVWhvTE0yMnk5VG1KUUdPTjRxU0RmMlBBam5qeUJHU0x5bEMxN1EzanluNHhaNlHSAa4BQVVfeXFMUGpqY0V0djNMTTRMX0h6WXVhREZGRmt2Y1g0SjRDYjRoTHd5UkJwN3dsQ0d6MlFJZFh2RHU0ZnRFblhFZ0JyQWw1QUE0OTFKOG1UWDE3UzBVeDNFb0FwUmRPOU9OMHNlX1p2NTZsNUE0cTVPOTh1ZXZubjFBakU4TlQ1WE9iOHpscmdveEVnaTR5NC1fdHBId19sLWg4R2ZnckphS0JhMmlfNGgwOXJR?oc=5",
+      "categoria": "Ações",
+      "fonte": "G1",
       "data_publicacao": "26/10/2026",
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
@@ -176,14 +176,6 @@
       "fonte": "CNN Brasil",
       "data_publicacao": "08/10/2026",
       "data_iso": "2026-10-08T07:00:00+00:00"
-    },
-    {
-      "titulo": "Comprar hoje e pagar depois: entenda como funciona a operação a termo de FIIs pela B3 - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOWx4Z3RDaUNhV3J0Nk13bjlGRFdPZGdCMU1lVjNYR1lDZDIzSlFBcGFjQ1JIV1hqWWdHSlFYRmtVUWRRTFMwdDBYUmpyR284TzdsWHY2US1FdHNVbl9OZHBHNFVuRXdyYlJDeHd2THJTMkZ6dFowNmlrcVZvU1lQRlpERFE2SHlUY1BWR3lnOEpKNWc5TFZpTDhfWWRtZXRYeFp6WE11X3N2ZzV2TjhzTExhTi1sZWJsT1haQjZ2aHJCQmR1ZVow0gHMAUFVX3lxTE0zQWg1Wl95UVBXYkhKTnUyUHloUzBmaEdyZFFtaUY2OWdtczRQaWxYRENiWVFfbU5rWVpPaGFKNVFWZ3hlSk9nRUxGNXh6UGNGdjdPeVg5YVU0ZlJtUjVLWGcxNklEZlZTN2NwWHVtZ0JEREpUM0hDMlRlbVB4YUl0eGUzcFdCTXQyS0x6WmkzaGNYZVc5ekEyNnNqYlpMUXJOdWstbEktSzJtcExCZDBRaGR0Ynd5aWwtMkRUV3doc1F4d2l5ZEdKTmV6ZQ?oc=5",
-      "categoria": "FIIs",
-      "fonte": "InfoMoney",
-      "data_publicacao": "30/09/2026",
-      "data_iso": "2026-09-30T07:00:00+00:00"
     },
     {
       "titulo": "“Novo Mercado” dos FIIs? B3 revela o que vem sendo feito para melhorar governança - InfoMoney",
@@ -266,20 +258,20 @@
       "data_iso": "2026-08-04T07:00:00+00:00"
     },
     {
-      "titulo": "O que é uma commodity? - StoneX",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1bUQ0Y0JlWXkwcVg5Nlh3eU5RNkptQUp3S3FENUpDUmV5STRaUEhGMlE0dDBzb2lYaWFrbUdTbmExOEh0TVB1M2NDUVR1NlNyajR2WklCcmNMZmh5eFczb3o3VzhOdTl5azlLMHdmQmZibWZSektVbg?oc=5",
-      "categoria": "Commodities",
-      "fonte": "StoneX",
-      "data_publicacao": "22/07/2026",
-      "data_iso": "2026-07-22T19:14:39+00:00"
-    },
-    {
       "titulo": "ETFs de Commodities: uma porta estratégica para diversificar em dólar - connection.avenue.us",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oSUdETTVoeHpNR1E0OGZvODlyR0gxenZaRU9VNW5seHY3VmZXTGNlREo0azVhYng4bVJMQzA2YTZkamFISktzR09kZENFY1A0R0s4ZHhGQl9sNnp0NkRySmZJRzFuQUlSTVlvM0Zn?oc=5",
       "categoria": "Commodities",
       "fonte": "connection.avenue.us",
       "data_publicacao": "06/07/2026",
       "data_iso": "2026-07-06T07:00:00+00:00"
+    },
+    {
+      "titulo": "Novo corte da Selic destaca oportunidades em FIIs - Bora Investir",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUp1UDMwdk1aYVZJS1A0OWhvUkREeTZJeXpXQVZ6a3R5eXc0T0NiR2JsUlcxMTYzb3Y3YXNrX3llLXQyS3FzLXJRVjNrTVlUMl85ZGY5NV8zU2Fxanh1MHVDTzduc093UEloZmxXZEhkYnpNTmpMUDBjRHpsNzZmZHkzVFpWdkJjdnhtQWxoOEJhTVdWWllZV1phNllaSGRJeXBCLTZudmE1bjhxbnR2aHh1LTAzZlprcFg1QXdvTmxoOGhqbnQtcGRpeWtmb3hkVVBGSkZR?oc=5",
+      "categoria": "FIIs",
+      "fonte": "Bora Investir",
+      "data_publicacao": "23/06/2026",
+      "data_iso": "2026-06-23T07:00:00+00:00"
     },
     {
       "titulo": "Como usar ETFs na carteira? Conheça a variedade de fundos de índice disponíveis e veja como montar um portfólio só com eles - Seu Dinheiro",
@@ -328,6 +320,14 @@
       "fonte": "Instagram",
       "data_publicacao": "14/03/2026",
       "data_iso": "2026-03-14T07:00:00+00:00"
+    },
+    {
+      "titulo": "Como a guerra do Irã pode impactar os preços e a economia do Brasil - ISTOÉ DINHEIRO",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZdWl3SE01YVpQVld1eTg4eE9yQ2Q4VnFKOEtMNzM5Z1pqM2ozbkxsemRqZGdacVlnQlVISUp1dU9IWEpLRUFFOTBuaDZCYzRZdVNRTjJIOGswbWs0cnpNUnphdjFOWUkwZlVSVVVQbEY3QQ?oc=5",
+      "categoria": "Commodities",
+      "fonte": "ISTOÉ DINHEIRO",
+      "data_publicacao": "03/03/2026",
+      "data_iso": "2026-03-03T08:00:00+00:00"
     },
     {
       "titulo": "Como commodities agrícolas são afetadas pela escalada do conflito no Oriente Médio? - InfoMoney",
