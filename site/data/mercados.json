@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-18T16:18:16.391764+00:00",
+  "coletado_em": "2026-12-19T01:22:29.717071+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
@@ -35,7 +35,7 @@
   "noticias": [
     {
       "titulo": "Soja sobe em Chicago nesta 5ª feira, com óleo avançando quase 2% e novas altas do petróleo - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsOEViNUFlV1ZkVkFEbm1UY2lLbnF3akR4NEthOVRsdlFLZGVfNEdOZEczRUdSZmpLYVptOTRfV0hldjduemNQblFTeEtWTVY4MEFuOUJZODZZWTg1azAwTUdORjNISHdKbGNSLVUxWWpOM3Y0c1E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55UjdCc2h6TzB6LXZ2eVM5akwxV0pUOUhIVjVQYmh2OVRSZWpMQ3B0THJUbmI2aGVmamJsclRvR3dPMTZOOGVBd0t6dEhzZEFXSGRuXzI0TGt3WXFIS1NxSmMzdFdkcThuRjBkZEhnUVlPODYt?oc=5",
       "categoria": "Commodities",
       "fonte": "TradingView",
       "data_publicacao": "17/12/2026",
@@ -56,6 +56,22 @@
       "fonte": "Remessa Online",
       "data_publicacao": "10/12/2026",
       "data_iso": "2026-12-10T16:39:31+00:00"
+    },
+    {
+      "titulo": "Dólar de Hong Kong hoje: cotação em tempo real - Remessa Online",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82RE0zaDFZOXNNMHVSOE9jNVlhMmEzYXVrSlFaTEdPMlNRblBPVjhZSU1FczR2OE9xREtIektyY2daOHRfRlBBOVhzbDFyV2I3S25vdDZQUjZJU04yZjBzV1JSeWNHTFRhQU1tcG8zUmdOM21ERHc?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "Remessa Online",
+      "data_publicacao": "10/12/2026",
+      "data_iso": "2026-12-10T16:08:08+00:00"
+    },
+    {
+      "titulo": "Yuan chinês hoje: cotação do yuan chinês em tempo real - Remessa Online",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFdFN0bnZXVFlKUF9CZkh6b25vXzdLSGpzaUhHNEEyVGVvd25GUUMwVVlzdVZybkdsX1FoLWZzN09jNktLQWtuX2xmczlfS3RSTjQyT2RxOUNlR1MyLW53ZkhHM0RCcmpyMjJRaQ?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "Remessa Online",
+      "data_publicacao": "10/12/2026",
+      "data_iso": "2026-12-10T13:20:07+00:00"
     },
     {
       "titulo": "Queda da Bolsa acelera para 2%; bancos pressionam - UOL Economia",
@@ -338,12 +354,12 @@
       "data_iso": "2026-03-02T08:00:00+00:00"
     },
     {
-      "titulo": "Por que o yuan cresce, mas ainda está longe de desbancar o dólar - G1",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY183YnZEX2cxYW13Uy1VVFgwSlpBTXBXVE85VEtYMzBaRW9Ucmt2MXdpSEFlMUthX0lBZ21mTUJmVHFaQlhGRDFFVUNZUUdHU29iVFpTeGNfUXdtN3ZVNXllTVZyTkxpbHI5UmpXZk91c1Z2TjZSWExDRDgtM3JFMzYtc1IxakxDblowXzZKanRmMlRRZWRyNUZpa3RLMmdBc1ZBc1FpR09wcWc0UHBxaUVxMFBmRWl1aGfSAcgBQVVfeXFMUDBsMXlkVThZTHFIV2ZmUmdmVURMcWRJQ01kVzgzU1VqSkpQX0ZMSmFzdDkxd2hGOC1ROG04WUhxNmdsczk1VVJrLW1lSW5CbnhINUlobTZPeFNLTTFNUk1Rd004OC1oYldiWGN0VmJrY3dvTC1Sanh3V2sxTHFPTlVwaHQzTWhzNGp2T1BIQi1kMlZ5U1Qwc0tUQTY5UG4xRm42WGRTdmkzU0ZCSHl6SDJLRlJqb1ZDTVhLT1NMVU9lNmRsLVAyUlo?oc=5",
+      "titulo": "Moeda da China já é a 4ª mais usada no mundo: veja o que isso tem a ver com ideias de Lula para o Brics - O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc0ZrMFFUTXJHM3ItdzV4QjUxLVFQZnF2S2tJVzgxa3oyeThlRTMyQjhVV19rZ05sSFQ4WXl6dFdSam5MLUpsQzk3c0ZvNmg5aTVfeHhMajQxUk1Ea0FINkhnNVFBcEhjTWlBUWM4aDVtOV9RWnBCV2RJZFpQZHFpMDhqcjFZZEltNk1MNE5qaU1BN19uZk4xOGItT2lLVWtab2xISndRZWNneGtJVndwMXczTjE1a01fSXdCN3NCQVkzeFdocEZHREVoT01VMzhjeUVKRkdrZWFyaXc1Z05rQU5ib2VMSlF3SWJ4MHd4b1ZCaG_SAYICQVVfeXFMT1JNUXBQYUxtazZZMlBJYXlHRHdaeGozc1BzdmNsRkJ6VTF4eVBlNFFzUjJRX2tEUkJvVmRIc1J4UXItOS1NTVFxa0ZDdTRmVDNTSnBqWWlzMlE1Wkg4endUUFhURHAzcFhYR053RUFPeFl2d3R1QXRqTXJLRk5UQWxDTW90cFdMS3B5NEVBV3lwTDhaVUJPMklzcWROeE0wMHBqYmhvZzc3Smxzdk03TXJaTnlwcTVROU5rWGZHMUtmSHdDWWI3amJzYTUyczlSWWZ4ZzdSRHVFSEVINDBrWTEwY3VJY1REOVh2ZDh0MjZKTExCOXJvVDJ0SXpNR0ZHNm53?oc=5",
       "categoria": "Câmbio",
-      "fonte": "G1",
-      "data_publicacao": "10/11/2025",
-      "data_iso": "2025-11-10T08:00:00+00:00"
+      "fonte": "O GLOBO",
+      "data_publicacao": "13/05/2025",
+      "data_iso": "2025-05-13T07:00:00+00:00"
     },
     {
       "titulo": "Dólar enfraquece frente às principais moedas em 2025 - Poder360",
@@ -352,14 +368,6 @@
       "fonte": "Poder360",
       "data_publicacao": "01/05/2025",
       "data_iso": "2025-05-01T07:00:00+00:00"
-    },
-    {
-      "titulo": "Dólar: por que alguns países acusam moeda de ser uma arma dos EUA - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51Y1E5WE9oSnliTzJTYkQ2aHZzWHZKZHdxMVRIMjUwS1FDTmg0RlZfUFZjc0NoN2VBMjk0Y0phazAxcW9xcGl4b1ZoYXdfY1MwVXFfMUtwcUJ4elRlYi1sS0t30gFnQVVfeXFMT01tSTRCaDByT0hBdVB6d2Uxd3hURU5VTmF6Rl9aOFBTMDc2TFFiSDNIWkNMSnU0b0RPSHphZjFnLWJmUS1sX1lZNk9ZbjJZV0I3MlJXVEVqOUliQVJkR0pKNUxtWDRXWQ?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "BBC",
-      "data_publicacao": "13/10/2023",
-      "data_iso": "2023-10-13T07:00:00+00:00"
     },
     {
       "titulo": "Comércio Brasil-China faz primeira transação em moedas nacionais, sem o dólar - Gazeta do Povo",
@@ -384,14 +392,6 @@
       "fonte": "BBC",
       "data_publicacao": "28/05/2023",
       "data_iso": "2023-05-28T07:00:00+00:00"
-    },
-    {
-      "titulo": "Lula politiza uso da moeda chiinesa em transações com real - Gazeta do Povo",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa2ZFakJ3RXVJOVFVZDNQNkVpbDNtQnZwT205cklxSHNxcFMxZkpSa01RajhPOUcwTnhoVERJWGdnVm5oUzRVVXpJZlRMazNWanBfZHcwVkdTVU41aGlGUTVNZ0VpUzRCSUVkUzZwZUNKTm9ZdTlhallrQTVtZkRvbWN5OUZycHZDR0wyVDBEbzNIZHpldlB1N0ZGUXdTM1JTMVFHMl9EeUM5cXAteXhBcldienJDU2s5Q2lnMDhQa0dDT0Et?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "Gazeta do Povo",
-      "data_publicacao": "14/04/2023",
-      "data_iso": "2023-04-14T07:00:00+00:00"
     },
     {
       "titulo": "Brasil e China avançam em acordo para comércio sem o uso do dólar - Exame",
