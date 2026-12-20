@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-20T15:42:22.215143+00:00",
+  "coletado_em": "2026-12-20T20:07:45.658698+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
@@ -114,14 +114,6 @@
       "data_iso": "2026-11-17T08:00:00+00:00"
     },
     {
-      "titulo": "B3 anuncia nova metodologia com a inclusão de BDRs na Bolsa a partir de maio - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSk1UOG9Mc2pqU3dCc1NkdFA1TkVGaF9kTGJMTUkwOENBSmkxV2xhZlctMDBBRWFJUkhoOWdFbi1zbE5EY0pjLWRWU1JyZURTak9qZ1NXOHllT1hMVWRRVmVreDBZZjNBRmhyT29aUjA5T3VOUEdha2xZakp1MzAtalRKN0ZUeFlwV2ZOYnh6QTZIQkVoRDJTTHJuemVYZ2lyd18zaE1FdVdhX05yXzNObDY0QV9hUdIBuwFBVV95cUxQRXZFel9DalliZjJHOUJMVkZYTnNhQ3dCU0I0WDFnYzhaMVpRLUJqZTRIdXVmYVRZUGwzdHA0UG4zbnppRlVxX3k3STFpN000cmJmYmlWMU1xVVJYWjBxWExieDhMN2dYaEcwVkNmV0dqTFIxSTlEMjBrQVVBQTUwVkY1TXRVZV9SZ09tamNDTVdjclRoM1labVdrcU9jNE5pbm1EQldrdDU4STNjcWdTeFh6MzBENmNPd0c4?oc=5",
-      "categoria": "Ações",
-      "fonte": "InfoMoney",
-      "data_publicacao": "17/11/2026",
-      "data_iso": "2026-11-17T08:00:00+00:00"
-    },
-    {
       "titulo": "Empresas perdem R$ 948,8 bilhões em valor de mercado em uma semana - Poder360",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWNBMHhyVlJMTXVJM1JRNWtuN2QzMDEzYWdIekRfblRtcWphOW1HSFRWdXk3M18tWGgtQ2RCSnlGZVp4UmJIWFJYZGhuMnFBZHpFc1RWRm43dVd0Z3pGME1Mc0hlTnVPdjJYTnR3dU5VM3BiUU5PeDVfaU9tZU5ZZFBFbVhnMjZrQ3VoZnZ6SUxadVpUclRjMU9BMllzV25MVUZV?oc=5",
       "categoria": "Ações",
@@ -146,6 +138,14 @@
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
     {
+      "titulo": "Reeleição de Lula: Ibovespa derrete quase 14% e dólar tem maior oscilação desde janeiro de 1999 - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNm1GTjRzX3dVNVNnSUozbjV3ZHJKRWkwNXQydEp6dEE4eHAwV21NbW5xS201NWRLSnY0ZTAzdmFDdTI5YXVzWHVoRzNBTXZUdkRfdlNSSnFEUUlyeWxQUnl1Q0ZhU2FYRFY1ZXpiNXNGajhZYjFfdG9PZVdxSlVhbEJiSlpQbzZ4YXFZN3ZBUWdFSDNKd2k5U0V2d0FDeHhEZldHQnJOM291Mnl1YnY4ZmhpMEY3TGFEZXhFZnhOZmo4YUxMY0dPLU9JektmTzNyaDl30gHYAUFVX3lxTE90NWZqTG42dVhCWE5MVkg3d1lNeHdjckdRQ3llTnFLa3FfU3Z0Y2ZiS2VhNmJRbUNHWXBMdmN2ZmhhcndnUWllekxnb1FjcVVuVHBIYXNueWxiVWdJeVF4cjV6ZEtOX29PSlNyQXFFYUhkY0YzeGdvSmduY0hMWG1iZFJnei1jWlh5T0ZSVUUyWTdXWFlSb1U2bngxUjd6STFTV0pCeVlqR3lqNG9kWEJLSGhpN0ZmQS1HOUVPcEx1UllBUUNIUzBFTFd2VnNzZ1V2UU8xaUFidA?oc=5",
+      "categoria": "Ações",
+      "fonte": "Estadão",
+      "data_publicacao": "26/10/2026",
+      "data_iso": "2026-10-26T07:00:00+00:00"
+    },
+    {
       "titulo": "Ibovespa em choque: várias ações derretem mais de 40% após virada de Lula no segundo turno, apenas 6 sobem - Seu Dinheiro",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNU3BIZ1V1M0RTZnN4R3hvMzdCTDhxLUhDUGZDYkpyamxpOWNVTjNha2JFcnVuNVZXM1RkQzNVcGRGTkhzaTBHd3NCT1pCRHFLVW5XRVVZQ2l3alRCYXpPd1htZjVUbklEc0dhSDh2STJKX1NITkQxSVZxQVRVSWJCT1B5ZWFveDQ3VXN4UzN5OVZ5OTZwTE5RRHF0Mnlacm5uRzhyM2p3VkZTc3BLMUxlaU1iU205ZkNTUG5yM1k1NHljZTBobFFDbFdVcVlMWWNyeE9tRXp0ZVNlb0lIWGhKcklMVUJTMXZoOHY4NU9KaDZoQQ?oc=5",
       "categoria": "Ações",
@@ -154,10 +154,10 @@
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
     {
-      "titulo": "Reeleição de Lula: Ibovespa derrete quase 14% e dólar tem maior oscilação desde janeiro de 1999 - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNm1GTjRzX3dVNVNnSUozbjV3ZHJKRWkwNXQydEp6dEE4eHAwV21NbW5xS201NWRLSnY0ZTAzdmFDdTI5YXVzWHVoRzNBTXZUdkRfdlNSSnFEUUlyeWxQUnl1Q0ZhU2FYRFY1ZXpiNXNGajhZYjFfdG9PZVdxSlVhbEJiSlpQbzZ4YXFZN3ZBUWdFSDNKd2k5U0V2d0FDeHhEZldHQnJOM291Mnl1YnY4ZmhpMEY3TGFEZXhFZnhOZmo4YUxMY0dPLU9JektmTzNyaDl30gHYAUFVX3lxTE90NWZqTG42dVhCWE5MVkg3d1lNeHdjckdRQ3llTnFLa3FfU3Z0Y2ZiS2VhNmJRbUNHWXBMdmN2ZmhhcndnUWllekxnb1FjcVVuVHBIYXNueWxiVWdJeVF4cjV6ZEtOX29PSlNyQXFFYUhkY0YzeGdvSmduY0hMWG1iZFJnei1jWlh5T0ZSVUUyWTdXWFlSb1U2bngxUjd6STFTV0pCeVlqR3lqNG9kWEJLSGhpN0ZmQS1HOUVPcEx1UllBUUNIUzBFTFd2VnNzZ1V2UU8xaUFidA?oc=5",
+      "titulo": "Circuit breaker: o que é, como funciona e quando é acionado na B3 - Safra",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOXlEYkNNMTZZRG9TQjEwb1huMmRNUk1va3dMSE8zdl9GbnlPaUk3eVBXWDlVa05NV0x0UVhIaUR3N3RKRDBfdGd0MGtDeEJhTDJWRW9GUXFpUWozSVdKTDhCYzFuMHFPdnFqYVlwNlE4a3BjbzY4ZGhpN0dvYmFhOGRR?oc=5",
       "categoria": "Ações",
-      "fonte": "Estadão",
+      "fonte": "Safra",
       "data_publicacao": "26/10/2026",
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
@@ -298,6 +298,14 @@
       "data_iso": "2026-07-06T07:00:00+00:00"
     },
     {
+      "titulo": "Novo corte da Selic destaca oportunidades em FIIs - Bora Investir",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUp1UDMwdk1aYVZJS1A0OWhvUkREeTZJeXpXQVZ6a3R5eXc0T0NiR2JsUlcxMTYzb3Y3YXNrX3llLXQyS3FzLXJRVjNrTVlUMl85ZGY5NV8zU2Fxanh1MHVDTzduc093UEloZmxXZEhkYnpNTmpMUDBjRHpsNzZmZHkzVFpWdkJjdnhtQWxoOEJhTVdWWllZV1phNllaSGRJeXBCLTZudmE1bjhxbnR2aHh1LTAzZlprcFg1QXdvTmxoOGhqbnQtcGRpeWtmb3hkVVBGSkZR?oc=5",
+      "categoria": "FIIs",
+      "fonte": "Bora Investir",
+      "data_publicacao": "23/06/2026",
+      "data_iso": "2026-06-23T07:00:00+00:00"
+    },
+    {
       "titulo": "ETFs de Commodities da B3: guia para investir - Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkX3ZMamNyd2U5Ym91NklkcXRmckxYS01seU5ZbXptS2pTOVRTZW9YQUNYR1B6TkRZSFdiMlJXZ05zQktOWEQtbXNmalB4ZERsWm5kUlppNXlQNGJXOFlFQi1PYVV1dXQ3Vnc?oc=5",
       "categoria": "Commodities",
@@ -320,14 +328,6 @@
       "fonte": "BBC",
       "data_publicacao": "28/04/2026",
       "data_iso": "2026-04-28T07:00:00+00:00"
-    },
-    {
-      "titulo": "Fundo desconhecido entra no top de FIIs mais negociados na B3 - Suno - Investimentos Inteligentes",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ETDViSTBvUU1TVVRzdVFKck1uQVlpSzVLRk9hc25COThPaTJCel9vc2pTeVVhMXpSbHhWd3JxVEdCdXplZlhnU2JveXNIbWJYZG9VWEc4b3lNckx6NEpvVXpiTTBLY3ZQRUhfVldmaF9YeVV3dFRkRmJ30gF_QVVfeXFMT3FZRG5wN0dSVk9TTzRIOFNoU0FRY2EtVmkxQmQxTHRnR3lHdmJqVlBnUGctcG9mcEg1TmcwTkhUeVpxR1ZpVm8tMmdtM1VKbHkxN0o1MjRsbUJxMVFVcl9VbXFTMFhNWHVfY0UwXzAtVEE2TjB6Uzl5dmtWUWo3UQ?oc=5",
-      "categoria": "FIIs",
-      "fonte": "Suno - Investimentos Inteligentes",
-      "data_publicacao": "25/03/2026",
-      "data_iso": "2026-03-25T07:00:00+00:00"
     },
     {
       "titulo": "FIIs superam 3,07 milhões de investidores na B3 em 2026 - Suno - Investimentos Inteligentes",
