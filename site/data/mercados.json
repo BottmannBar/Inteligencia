@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-21T19:50:13.689831+00:00",
+  "coletado_em": "2026-12-22T03:21:52.037790+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
@@ -9,7 +9,7 @@
       "variacao_pct": -0.084,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
-      "preservado": false
+      "preservado": true
     },
     "EUR": {
       "codigo": "EUR",
@@ -19,7 +19,7 @@
       "variacao_pct": 0.216,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
-      "preservado": false
+      "preservado": true
     },
     "CNY": {
       "codigo": "CNY",
@@ -106,34 +106,10 @@
       "data_iso": "2026-11-26T08:00:00+00:00"
     },
     {
-      "titulo": "Um mês após eleição de Lula, Bolsa perde R$ 1 trilhão: veja ações que mais subiram e caíram - Exame",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQXBCM09LQWtrY1otUkkzTG1lUXJVMDBlbGtQSWR4RVZTZ2VTaklMeVUzV3lBWHBwcEZUSGNscnNyRXNqeWZha2lmMTBnOVZvZ2RxSXdEMzB0OHFIVU9oMmNTeHhsVGlOaWFYVFdoU0VscDZHTmdhUlo1aWpaQjdTTGE3RzkzLTYyNTJnUGppVXpiSTNfbWx0bFdCTmlKZncyLTNyTlFzdW5ZbU13NHpvcThUbE42dUF6cngwVEFJQ3I?oc=5",
-      "categoria": "Ações",
-      "fonte": "Exame",
-      "data_publicacao": "25/11/2026",
-      "data_iso": "2026-11-25T08:00:00+00:00"
-    },
-    {
       "titulo": "Pela primeira vez em quase 60 anos, Ibovespa terá ações de empresas brasileiras listadas no exterior - O GLOBO",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNlJManBqc1d6cWpJWnNSU2FTczFuTkxTcWlPeU9IUlZPQ1MwQmRVNDFoTm90blVwUGtiWWdTS0x5ZHFQZnNvQnJXeUxEdTNjeE5ZdC04bnlPZEZfQkZkS0I1X0k1WVluSi1fbXVHUDVoRU44X1lQZkVyYnRKVHFSYV83Um5jNkZYeUdJN3VMZUFJWG1OZzMtODAzN2Q1elZMWXRsTNIBswFBVV95cUxNdjB0SE5XbXlHdTZxMWhtTC1kbGdPVEJsMV9wN3VNYUpSYzRBODJaOUpWdEpwY1hHd2JYNDR6a2hJU1JNNUs2SDFsbFkwc29SVFZabkstME13aUJHa3dCWjYxeXY5ZHJHMjRfVDBmTnY3anNoN2I2TTZJR3VUbG1TeGo5M0RTNE93QjdkZkxFNmpheUdkR1VQNFNBSFdGSGM2aDV6TjVFWXZmOEpqQUV2UFhjVQ?oc=5",
       "categoria": "Ações",
       "fonte": "O GLOBO",
-      "data_publicacao": "17/11/2026",
-      "data_iso": "2026-11-17T08:00:00+00:00"
-    },
-    {
-      "titulo": "Ibovespa abre as portas para empresas 'made in Brazil' listadas nos EUA; veja quais podem entrar no índice - Seu Dinheiro",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZVpMLUdXT0EzdkxZcnRVRnVZQ00zVFZjS0RyVTF1RFEzT3lFeVQxT2pQeU5HdTNmdFZRN0VQdXk2V0VIOXZGZ0NtSjE2djR3Z3lIR3RXbm1UOU84MnBRWUI5d1lIVjBfRzVxSjNzWjJzQmkyUjFubzYyZ3ZGY3VmSUppcVFMcEZ6YzRCem5MNFI5UmRXNnZUS01jU1VYaTFKWnZzeFMyZnI2WGNkNGNNem56Y1pnWlVwa29jRlp5SzRaajByVU1yLXI5eFVKWFdJenhB?oc=5",
-      "categoria": "Ações",
-      "fonte": "Seu Dinheiro",
-      "data_publicacao": "17/11/2026",
-      "data_iso": "2026-11-17T08:00:00+00:00"
-    },
-    {
-      "titulo": "B3 anuncia nova metodologia com a inclusão de BDRs na Bolsa a partir de maio - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSk1UOG9Mc2pqU3dCc1NkdFA1TkVGaF9kTGJMTUkwOENBSmkxV2xhZlctMDBBRWFJUkhoOWdFbi1zbE5EY0pjLWRWU1JyZURTak9qZ1NXOHllT1hMVWRRVmVreDBZZjNBRmhyT29aUjA5T3VOUEdha2xZakp1MzAtalRKN0ZUeFlwV2ZOYnh6QTZIQkVoRDJTTHJuemVYZ2lyd18zaE1FdVdhX05yXzNObDY0QV9hUdIBuwFBVV95cUxQRXZFel9DalliZjJHOUJMVkZYTnNhQ3dCU0I0WDFnYzhaMVpRLUJqZTRIdXVmYVRZUGwzdHA0UG4zbnppRlVxX3k3STFpN000cmJmYmlWMU1xVVJYWjBxWExieDhMN2dYaEcwVkNmV0dqTFIxSTlEMjBrQVVBQTUwVkY1TXRVZV9SZ09tamNDTVdjclRoM1labVdrcU9jNE5pbm1EQldrdDU4STNjcWdTeFh6MzBENmNPd0c4?oc=5",
-      "categoria": "Ações",
-      "fonte": "InfoMoney",
       "data_publicacao": "17/11/2026",
       "data_iso": "2026-11-17T08:00:00+00:00"
     },
@@ -154,18 +130,34 @@
       "data_iso": "2026-10-31T07:00:00+00:00"
     },
     {
-      "titulo": "Empresas na Bolsa perdem R$ 873 bilhões em valor de mercado após o 2º turno - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORXBST3RUQm5iVkkxd2Mtd3l6OHh5RUxiX0huUFFWNk10S2xLY0pncGowdmxvZ3ExT3pJQjlHMDFUNG1uWVU3bHhnV2FzenBTb0JzMHZZbGtRSERSZnZqQW1MZXRydXlvYmdNM0czekQ4X041ME1VZUJRcEJaUUJFQ3BZOGpLYWllZV8yLV91RTZzWDQ3MUxtVlViRm5VOWpOMnNhb2U4RTNQZmNCMjR3SlRPLTBLM0xWdVFzXzFXQkpZVlRRMlE?oc=5",
-      "categoria": "Ações",
-      "fonte": "CNN Brasil",
-      "data_publicacao": "29/10/2026",
-      "data_iso": "2026-10-29T07:00:00+00:00"
-    },
-    {
       "titulo": "Ibovespa desaba 13% após eleição, em dia de circuit breaker; dólar dispara 8% - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDA4WW8xM2FMNUpXZTEtX0U0Qlh4bVFFa3kwaEpuMUJSNVhDN3F3TFktVUJzdzZ6RGswaUJxd1hOWllGUVZsS00yeWh1SzhOUlFScjZaUkxTRGtWcS16MldJZlo2aEVyZ1Z6Unh0M1BoUlJuMHliTTlCc0ZCN3d2OWhyQ1dkbDdwQWVROVFBcw?oc=5",
       "categoria": "Ações",
       "fonte": "InfoMoney",
+      "data_publicacao": "26/10/2026",
+      "data_iso": "2026-10-26T07:00:00+00:00"
+    },
+    {
+      "titulo": "Ibovespa desaba após reeleição de Lula e ações recuam até 58%; veja as maiores quedas - G1",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmhCWi03VnhxbXJkeUlxUGozYW9xZnRmRm83eGt0U3c1X21QUFVtZWtlUy0tYlJRNTVBN2V3WGZ1WG9tWjExWXNOTzV0VjJQVkpnOVpORWlzM3c4UXh2NUdNWGpSdnZ6T1BzT3h1cFVRVWhvTE0yMnk5VG1KUUdPTjRxU0RmMlBBam5qeUJHU0x5bEMxN1EzanluNHhaNlHSAa4BQVVfeXFMUGpqY0V0djNMTTRMX0h6WXVhREZGRmt2Y1g0SjRDYjRoTHd5UkJwN3dsQ0d6MlFJZFh2RHU0ZnRFblhFZ0JyQWw1QUE0OTFKOG1UWDE3UzBVeDNFb0FwUmRPOU9OMHNlX1p2NTZsNUE0cTVPOTh1ZXZubjFBakU4TlQ1WE9iOHpscmdveEVnaTR5NC1fdHBId19sLWg4R2ZnckphS0JhMmlfNGgwOXJR?oc=5",
+      "categoria": "Ações",
+      "fonte": "G1",
+      "data_publicacao": "26/10/2026",
+      "data_iso": "2026-10-26T07:00:00+00:00"
+    },
+    {
+      "titulo": "Bolsa perde R$ 734 bi com reeleição de Lula, quase o valor de uma Petrobras - Exame",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUmpGd1hhU05vR24zV0xncldfLVBSbThzc3NpZWlSc19ESU5TcUVWY0J0UGFuck9nelhTNnkwNzNNd3psZlRrazBSaVNuUkNubU5CWnN2YVQ0clpJek5TQlNOZFZncGRrcDRHU0NhRjdFT2prM0N2WE51Uy1LTjBzczdQem9ZM1N6Rk0tVzlESXNlRXJRWWxnWGFEemJqTUY4LThpSmgtT1pVMzda?oc=5",
+      "categoria": "Ações",
+      "fonte": "Exame",
+      "data_publicacao": "26/10/2026",
+      "data_iso": "2026-10-26T07:00:00+00:00"
+    },
+    {
+      "titulo": "Ibovespa em choque: várias ações derretem mais de 40% após virada de Lula no segundo turno, apenas 6 sobem - Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNU3BIZ1V1M0RTZnN4R3hvMzdCTDhxLUhDUGZDYkpyamxpOWNVTjNha2JFcnVuNVZXM1RkQzNVcGRGTkhzaTBHd3NCT1pCRHFLVW5XRVVZQ2l3alRCYXpPd1htZjVUbklEc0dhSDh2STJKX1NITkQxSVZxQVRVSWJCT1B5ZWFveDQ3VXN4UzN5OVZ5OTZwTE5RRHF0Mnlacm5uRzhyM2p3VkZTc3BLMUxlaU1iU205ZkNTUG5yM1k1NHljZTBobFFDbFdVcVlMWWNyeE9tRXp0ZVNlb0lIWGhKcklMVUJTMXZoOHY4NU9KaDZoQQ?oc=5",
+      "categoria": "Ações",
+      "fonte": "Seu Dinheiro",
       "data_publicacao": "26/10/2026",
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
@@ -178,10 +170,10 @@
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
     {
-      "titulo": "Ibovespa desaba após reeleição de Lula e ações recuam até 58%; veja as maiores quedas - G1",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmhCWi03VnhxbXJkeUlxUGozYW9xZnRmRm83eGt0U3c1X21QUFVtZWtlUy0tYlJRNTVBN2V3WGZ1WG9tWjExWXNOTzV0VjJQVkpnOVpORWlzM3c4UXh2NUdNWGpSdnZ6T1BzT3h1cFVRVWhvTE0yMnk5VG1KUUdPTjRxU0RmMlBBam5qeUJHU0x5bEMxN1EzanluNHhaNlHSAa4BQVVfeXFMUGpqY0V0djNMTTRMX0h6WXVhREZGRmt2Y1g0SjRDYjRoTHd5UkJwN3dsQ0d6MlFJZFh2RHU0ZnRFblhFZ0JyQWw1QUE0OTFKOG1UWDE3UzBVeDNFb0FwUmRPOU9OMHNlX1p2NTZsNUE0cTVPOTh1ZXZubjFBakU4TlQ1WE9iOHpscmdveEVnaTR5NC1fdHBId19sLWg4R2ZnckphS0JhMmlfNGgwOXJR?oc=5",
+      "titulo": "Circuit breaker: o que é, como funciona e quando é acionado na B3 - Safra",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOXlEYkNNMTZZRG9TQjEwb1huMmRNUk1va3dMSE8zdl9GbnlPaUk3eVBXWDlVa05NV0x0UVhIaUR3N3RKRDBfdGd0MGtDeEJhTDJWRW9GUXFpUWozSVdKTDhCYzFuMHFPdnFqYVlwNlE4a3BjbzY4ZGhpN0dvYmFhOGRR?oc=5",
       "categoria": "Ações",
-      "fonte": "G1",
+      "fonte": "Safra",
       "data_publicacao": "26/10/2026",
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
@@ -314,6 +306,14 @@
       "data_iso": "2026-05-12T07:00:00+00:00"
     },
     {
+      "titulo": "Bolsa cai mais de 2% e atinge menor nível desde o fim de março - Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUjE0enQ1cUZrYzN4UWFja3pDdEpwczdLVXhDb0QxUV9wTlF5UlppLW84SlVsUXREa3d5WkFnbHpqR0lRZS1LTEhpeFZRc0kzWXN2S3daNlhSUzZvTWFOMy1tbXBfZV9GQlB3WXFjZlpoQXFoX0xPemttYURSWng3aGUzajdNa2JKRlAwUWNfUGZweTlLSWVBUC1sZlEzTUVEQ2ltVE0taEtFTW52TEtjWW8xbDNKSGFWeWVR?oc=5",
+      "categoria": "Ações",
+      "fonte": "Agência Brasil",
+      "data_publicacao": "07/05/2026",
+      "data_iso": "2026-05-07T07:00:00+00:00"
+    },
+    {
       "titulo": "Por que analistas estrangeiros indicam que Brasil vive 'momento de ouro' na economia - BBC",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOeTFwT3I2OGFvQXU4U1JsNnAyN1RBTUxtZ0xTLXZ3M0xyOGxaeUxmZWtBYXlVSWNfTVFUVHNsTkp5TUF1Z2dWZWdDNGNEc0FlUlVDY282SVEwdVRVNEgteExn0gFnQVVfeXFMT1JZbkJHaUNQME1NUU9WV0NvVy1FeEhsMWh0SWRPdVVUbFd5dzlIWG1zdkpTSDBiQVB1Yjh1S3FiajlLTzlGQThBQkVUaTVSWW5tQzRUUTZ4aXdvNmFWNXBNb0ZhRERrWQ?oc=5",
       "categoria": "Commodities",
@@ -419,6 +419,8 @@
     }
   ],
   "avisos": [
-    "PTAX CNY indisponível (ValueError)"
+    "PTAX USD indisponível (JSONDecodeError)",
+    "PTAX EUR indisponível (JSONDecodeError)",
+    "PTAX CNY indisponível (JSONDecodeError)"
   ]
 }
