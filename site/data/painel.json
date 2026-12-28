@@ -1,8 +1,8 @@
 {
-  "coletado_em": "2026-12-28T06:30:03.851968+00:00",
+  "coletado_em": "2026-12-28T22:27:15.058541+00:00",
   "populacao": {
-    "fonte": "IBGE Cidades e Estados — referência oficial 2026 (API indisponível)",
-    "url": "https://www.ibge.gov.br/cidades-e-estados/",
+    "fonte": "IBGE / SIDRA · tabela 6579 · variável 9324",
+    "url": "https://sidra.ibge.gov.br/tabela/6579",
     "municipios": {
       "4106902": {
         "nome": "Curitiba",
@@ -39,14 +39,6 @@
       "fonte": "Autoesporte",
       "data_publicacao": "22/12/2026",
       "data_iso": "2026-12-22T15:02:59+00:00",
-      "categoria": "Automotivo"
-    },
-    {
-      "titulo": "Carro importado pode ficar até 45% mais caro no Brasil em 2027 - Autoesporte",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOVVNTXgyaVJGYTZaQVVGbFNGWHhlb2R1RmNncXNDV0N6WTNDNVY2aEdQVGF6QWNhX1JlR05oV0h4MUxoeGl2U01Jb19oMzZZVEY2aTFVRjlHRWs1OExiQV9Tajl0cmlyTTJtUkdiOURmampMREoxYW05bGtjVDFiSkJDU21WNFJkRGJxQnZxcW9pbmZXc1Nua1VxRGJJRmhfRU1FX3pyQk5VUHprTG0xRUh0M1JROGVOOTNJZ3kyQVJqSkNNazFvTU9BTE95MmJRNXNvU2NDdDBLOHPSAeoBQVVfeXFMUEkzZXZaTXdRRlRkR2RpeUFMSUU5S2V0d0ZsRDI3UTJtSjF1bldTbF9XMzZJWVlwQzIzQ3lSY3JfcTRkejBENlllWDlJSTR3QUFNTVJHLU1NTXVycHhyMGtFSzE5OGVqV3Y0MWw0VnBjWlY0Qy04Z1lfUHhiN0FPNjBNeUEteEZoYkxrZ3VTd19TUzhUVFJyVVhwejhKS2lHcjAzZzRlaTlpUHBaUkVXS0ktSUVrQTQ0V1paT2xHMjY0OXdLLVZGclJRV0FqbnhBNXZEdWlBTXNOdVJoUzU0WWxRajZYRGRoQXJn?oc=5",
-      "fonte": "Autoesporte",
-      "data_publicacao": "22/12/2026",
-      "data_iso": "2026-12-22T14:35:23+00:00",
       "categoria": "Automotivo"
     },
     {
@@ -210,14 +202,6 @@
       "categoria": "Eletrodomésticos"
     },
     {
-      "titulo": "Expansão do setor automotivo abre espaço para mercado de seguros - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNekJxZkRzZVpQTjdqa05raU9fYXJpM1pVcEFheFN2YzVXNXlFVFl1dFE5ekJULURFR05XeWFpVUhWLVpyRzRGV1F0aTk1aF9TVFRkdlpxb1ZsUUVZbmJvemJmUXVOQ1ZOS1JBWVJmNUx4TWV3NWc5SHo2eUVqVS1LQzZXa01DQkZ5QnU4Qm5xM0trdFhjY2tBTnlVM2JEN2xnX0lRZFNxOXdXNlNrRFNYb0c4NTV2VHZYTnVIdEE5ai0?oc=5",
-      "fonte": "CNN Brasil",
-      "data_publicacao": "16/11/2026",
-      "data_iso": "2026-11-16T08:00:00+00:00",
-      "categoria": "Automotivo"
-    },
-    {
       "titulo": "Paraná registra segunda maior alta do comércio varejista do Brasil em setembro - Banda B",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmhpLTI3U2Y1d2VqU3YzN3ZYMTRzd0IzZlNaQTNYR19Sc2tVTWRlWk5WMVY2SElWSk5jaFZ0a2owZktMUkQ1aTFYWGI4anNPX2htajRPWlpreGFmdFJHdFV2Qk5lTHk3UjFqd3hfQWNVSllzbXlyTjZTRzI0U2JVNE1tM0RhRjJiTmVXVHpnVkZkajRTek9uTUtFTWxadzhjOGZlcWxUSDlnalJKUUZ4a19GWGvSAboBQVVfeXFMUE1HRDRYYjZVcGRQMDdPd1RGTVplX01nVGtDX3BVdHREMTFKN1hadHdMVjR3aEFST0FLZDZ5Q0dhbUhLTlpkazhWYl81ajY5Q2xRQzhuRjhxekVCMGp3YjEzSDgxV245QU9RMlVReHpSQTBtdkRJUHVlNkZzX1BJeW4zLV9rWVdJTm1nU3pmc2hVcTJ4djZYTTVOUGJvUVA0bE96bkttcDlySW1vVlVJSVFseUh5SnNDVWdn?oc=5",
       "fonte": "Banda B",
@@ -258,9 +242,17 @@
       "categoria": "Construção"
     },
     {
-      "titulo": "Tecnologia rastreia produtos agropecuários e apoia acesso a mercados internacionais - A Embrapa",
+      "titulo": "Os gigantes invisíveis que o varejo brasileiro precisa encarar e que podem custar caro ignorar - FecomercioSP",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMklURjlRUWswcy1pMm92UkN1LTQ0VHoxWHFzYkZNY1RWSzdCcmFyZXVFY0stWGliMWdBcS1abVhYZEFNbk4yVDlna0htYW1kM3dBVDhOZ0Jfd0tWQ0p2YmsxeVVPSmRQY05xSHNNQ21rYmxveWtIV1BMczc3SkduSlhpd0dJY2VqT1dXYWhOWmpjUF9lakc5SWl1cTFDeGs2WjVfYjZDbU5ScWFDNFp2SVJiQjVwT05EQ3B4WS1TSERvbFFCYlN3TmhKYw?oc=5",
+      "fonte": "FecomercioSP",
+      "data_publicacao": "04/11/2026",
+      "data_iso": "2026-11-04T08:00:00+00:00",
+      "categoria": "Eletrodomésticos"
+    },
+    {
+      "titulo": "Tecnologia rastreia produtos agropecuários e apoia acesso a mercados internacionais - Embrapa",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMjhwblQtdTVnYW14aHd2SFdnVFVzd1VPM1cwUkNQOERPT2ZPakxOTzM1ckduRm9xR0JHTDVEVXNuQXhzZU1heTk3WDVpV0p6Z25XWTh3Q2ttcDZwRWphdGdfOVBNMHVyMkl1SzlGTHlXaEsweW9NWmZQeThlUnF1UEdqTHNucEl1NDBDT3R1ZTBmeWIxek5UMWhrQ2U3aTNCTFNNUmVsX08yTy1DSWQ0LTlyNEoxMHVMUUJLbW9BbU1yaFZFYkJDR3otOWVkQXJkaGNDWkVlaG5EM05m?oc=5",
-      "fonte": "A Embrapa",
+      "fonte": "Embrapa",
       "data_publicacao": "03/11/2026",
       "data_iso": "2026-11-03T08:00:00+00:00",
       "categoria": "Tecnologia"
@@ -288,6 +280,14 @@
       "data_publicacao": "30/10/2026",
       "data_iso": "2026-10-30T07:00:00+00:00",
       "categoria": "Tecnologia"
+    },
+    {
+      "titulo": "Os grandes nomes do mercado de automóveis no Brasil - O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQelVGVGJscl9CWXhGUzUwWmhrZDY3QTlEdk40TUdfdG5tNHdFWkpqQmVOaV9IRHRnZXhINVRja2xjZm1SNjJGa0F0eV8yUEhKLTJHckdtUkt1LUtldm8ycFNvb1RaX19uaW5rYURfelQtcW5KN3llNnRoa0NCQzlPYVAxQ0dyR1B6NXd3STJzaDJBTWlNeGFVWVhaN0RDN1FFQ0NCNFRGYlJNV2g0aUlmRzZIZnZjMWJtMC1nQlRFZWVQdS1lcHfSAdQBQVVfeXFMT0NlMzlTaXBYVkFqRG5YUUY0SmFvTzc4WUZLN3dHX0g5RmhlZFl1eWtHRUFqWDlIR01SdDE1ZGJOQ0hjZ2NlRkRBM2pBVVFhSDhHc3NSSHRhOXRhOEJBOXVTZVJMVEJzNG9Ic3l6emZ2c0ZxQ0pfS3dtU3dvN0tuV0F3aGEzVmdvam5JMndHTUJacmoxT0pJdU03TDBrVzQyM19YcVAxbnNlVEhRclVaTERVSFc5NVJVV1lteE1Wb25QaFJpZFFOaEFMTHI4WFREU21kdU8?oc=5",
+      "fonte": "O GLOBO",
+      "data_publicacao": "30/10/2026",
+      "data_iso": "2026-10-30T07:00:00+00:00",
+      "categoria": "Automotivo"
     },
     {
       "titulo": "Varejo de alimentos sobe 6,5%, e associação de supermercados vê impacto da proibição das bets - Folha de S.Paulo",
@@ -346,14 +346,6 @@
       "categoria": "Celulares"
     },
     {
-      "titulo": "Maior marca de eletrodomésticos do mundo escolhe a Serra para conquistar o Brasil - Portal Tempo Novo",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GLVNqeXBDcFdHTUNtT0x0RzJFNUZGT1dPd3RQdDI1cHpXWDB6UHNBUWlUd2VqSEJRcll6elFOa2RDbXdrZThZY2hnNS1OSnJTd0c5NmRFUnNwY1FIS0NXVXJLMVZUQm5RX2Jqb2RkNDlXUzAyNHc?oc=5",
-      "fonte": "Portal Tempo Novo",
-      "data_publicacao": "20/10/2026",
-      "data_iso": "2026-10-20T07:00:00+00:00",
-      "categoria": "Eletrodomésticos"
-    },
-    {
       "titulo": "David Zylbersztajn | Sem transparência, não há confiança no mercado de combustíveis - Poder360",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUEJMOHg0M3pjSU9uY2dONXV1Z3o5MVVjV01PUl9jMnBmTHkzdmtzaWpjeHRVaHR2US1vRjQxdmN5TEtlaG5YR2NfQUxGb3JJbDVWdlVIT3JOeHYyVF9KdmdJYjFmU0NmMkVpdzJTeEsyTWhGZTh2WHR4YUtmcFpZSTJSUVprNjdRYXZvZDJJWS1sNzBDanVnWTkzZkFxdw?oc=5",
       "fonte": "Poder360",
@@ -376,14 +368,6 @@
       "data_publicacao": "15/10/2026",
       "data_iso": "2026-10-15T07:00:00+00:00",
       "categoria": "Eletrodomésticos"
-    },
-    {
-      "titulo": "Escola 5.0 aposta em tecnologia e IA para preparar jovens para o mercado de trabalho - Prefeitura de Itapevi",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPelZNdzBrV09fY1JZU01kVkcxVDlPYU01LVJYdHlQNXNOYmdtaERVWFZweGFHX1lyVWFGZHZsM1F0MlBtWjg4S3ctTE1yVDNkQktQWWVVdTBXeDFyMGd5RnhlX1lncmNKVDJhUi11TVZBYUo1R0FSbUVDQXRhNUNPdUhCdldicnVqRVpKNGtMZW5NVVhMcVpfVXYxRmdTeGF5M0JtYW5lWTh0Y2hjMFpvMXhCLUVTZ0RIc3J3UQ?oc=5",
-      "fonte": "Prefeitura de Itapevi",
-      "data_publicacao": "14/10/2026",
-      "data_iso": "2026-10-14T07:00:00+00:00",
-      "categoria": "Tecnologia"
     },
     {
       "titulo": "Varejo cresceu 6,3% no terceiro trimestre de 2026, aponta Stone - E-Commerce Brasil",
@@ -415,6 +399,14 @@
       "fonte": "Prefeitura de Aracaju",
       "data_publicacao": "09/10/2026",
       "data_iso": "2026-10-09T07:00:00+00:00",
+      "categoria": "Tecnologia"
+    },
+    {
+      "titulo": "Mercado de tecnologia reage à IA e abre mais vagas; veja quais profissionais ganham espaço - Exame",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGZkQ25hTFlBMmF1VElfbURZWEg1blF3aW9JdU5oSEV6SlNvTjZMVEVlUVJFLXR6QlJZRHFYOW5neGU4dE1kanZYZTVaa1VNempWaS1jczhVWGpIMDJZM3pxOUtfMEYzUmxNdHJRbHFjcUU3eXk5YVJmR01OUGNoTV9NanFoalhLOFNubEhBMmVFRDhPQ0gxeHZOVmlrYnhpRkVGUjBqekhQMTBMU3d6d25YeFhRZHpBdzJieHpoVElIZlRaUEZFQnlXUWM?oc=5",
+      "fonte": "Exame",
+      "data_publicacao": "05/10/2026",
+      "data_iso": "2026-10-05T07:00:00+00:00",
       "categoria": "Tecnologia"
     },
     {
@@ -738,6 +730,14 @@
       "categoria": "Moda"
     },
     {
+      "titulo": "Mercado de reposição brasileiro deverá dobrar de tamanho até 2040 - AutoData Editora",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkxYcUdOa0FxVWtMWTd0RVo0eWZBcEQwWHhfZ3lJWjJKeExqZXh0WE1sMkJDQVJ6VW9wd0hyMUNCY0RwcGFjQkNCSmExcmh4VEx6V2h3WkJfWHV2SnhkUmkzTXUxejluVW56bmZNOGtpdWpVUE1COUpsTkc2WVgwQmRMd3Zyekt6Q0ZwLVNqQ1Y2YTFsU2tEZjc3c1hSRGNGOGhxbkRrQ0szYWtEVzBEd0FuWGlsOE05X2FmT25R?oc=5",
+      "fonte": "AutoData Editora",
+      "data_publicacao": "21/05/2026",
+      "data_iso": "2026-05-21T07:00:00+00:00",
+      "categoria": "Automotivo"
+    },
+    {
       "titulo": "Dia das Mães deve movimentar 37,91 bilhões de reais no varejo; 78% dos consumidores pretendem presentear, mostra pesquisa CNDL/SPC Brasil - Confederação Nacional de Dirigentes Lojistas",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPM3B0THdXVTdlTFhURWN4YTd1VldjdENHUXRkY04zUkVtU0pzOVZacm1hdzJuR0JtYl9BSFRBRUZJM1V4T0djei0zVHlKVks2MG1DRGFiVHFia3FBb2V5aHh0NHlZOUF3YWN6WFVjS0toWk5DLXF3MFI2Yk92OW5PSWVqS0MtdlhPdS12UzdZaHJ5a1NvenYydUNGSmgzVUZnbDRNaFE0T2FGWnB6TkxvdVN6VktkTUdsUnlmWVVLdlZiR3MxNjZaTTQ1akpHQVJHamNoSF9lRTF1R3R4Rjk5SWZqUFVBaUw0T2hFaHFraWplTHIxaUE?oc=5",
       "fonte": "Confederação Nacional de Dirigentes Lojistas",
@@ -810,7 +810,5 @@
       "categoria": "Moda"
     }
   ],
-  "erros": [
-    "API do IBGE indisponível (HTTPError); usando referência oficial de 2026"
-  ]
+  "erros": []
 }
