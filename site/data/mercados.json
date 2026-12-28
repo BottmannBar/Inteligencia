@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-27T16:58:48.151142+00:00",
+  "coletado_em": "2026-12-28T02:11:21.730720+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
@@ -98,14 +98,6 @@
       "data_iso": "2026-11-27T08:00:00+00:00"
     },
     {
-      "titulo": "Trump propõe novas tarifas contra Brasil e outras economias e coloca mercado agrícola global em alerta para 2027 - Portal do Agronegócio",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOVkpldkQ1RzZlWEc2ZDRSNjVmMEszZVBCenpRX0tzVFVDSFE4amU2Z0FSaEo3TjBGUzhnSmloN1E3VXlVSjNEdXhUUFgxZkkxQUVtYzExRWV4QmxjSWpCY083U2o1REJkVUVjMmRfd0FqblFiaVhJTG5PVEJHVF94Q1V1WWRkOTV6cUtXdmNUR0g5NlEyUC1VUktVb1VlVHNxTHBQRGhTQnFUS1BHYkE2aFNUeXVELTg0V2s3TW1oTFdBYVY1dkZ2QzRTVW5tV1NIbXpqblAzenhQdGxsSmtCSUkwTEItTHY0ZndidVlwN1N3MFBhV25qanF3WlZVUEdBc1BldTNuVlo4Y2RoZDIwZg?oc=5",
-      "categoria": "Commodities",
-      "fonte": "Portal do Agronegócio",
-      "data_publicacao": "26/11/2026",
-      "data_iso": "2026-11-26T08:00:00+00:00"
-    },
-    {
       "titulo": "O que pode acontecer com os FIIs depois das eleições? - Bora Investir",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd3FtTzdTd3hFQzRmNm5aczBaRUhPc0kzUTFuTzF4U0QyeDUwWVpmSUtCT1FvYTR1RnpZX3duWG5KdkRtdzR3V056TEUzTXlWbjIteThRSGtId2FyNGZMY1NOTzRKMjRBMmdrTkF5elYzLVEzbEk3bkZQay1lSmVvNVgzdFRHRzhUZ1o4c3RiNjkzWFZKcWExMVpSTkp3ZmxWU2VPMnFmSW1LbC12NTBtYXJaNms5Tm1RMDVJNXFKZ085WDN2MzRIUU5MUi05elcta0d0Q3RnZXdhQQ?oc=5",
       "categoria": "FIIs",
@@ -144,6 +136,14 @@
       "fonte": "Money Times",
       "data_publicacao": "17/11/2026",
       "data_iso": "2026-11-17T08:00:00+00:00"
+    },
+    {
+      "titulo": "FIIs: três estratégias de crescimento diante de juros altos - Bora Investir",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOenlyOTQ5aE0zckdUdXZQeFlHNkozb05sVG8zQUdKd2hxSEt4VnZOWGJ2Y3NLeHNvekdGWTJSX1I0X1kxWmQ4TUU2dllXTDM1X1cxMmtRSFoxWGZCOG50bjBvUm94YVFna043ZVpOWVZSSWJ4YjJsNndLaVJVSE1UMEhtME9yc1FSWjN6ckdFY2ZmN0w2aUYzWUpxdFE4eC0yMzRCVkwtZHBpdnJDcUxmRHM0Z0Y3cGhtcTBicGI4NzFJcmRxNmdTbU9sZEJXazlLSXVYSW9QUGNtbFJhcEZDR2FB?oc=5",
+      "categoria": "FIIs",
+      "fonte": "Bora Investir",
+      "data_publicacao": "04/11/2026",
+      "data_iso": "2026-11-04T08:00:00+00:00"
     },
     {
       "titulo": "Empresas perdem R$ 948,8 bilhões em valor de mercado em uma semana - Poder360",
@@ -250,28 +250,20 @@
       "data_iso": "2026-09-17T07:00:00+00:00"
     },
     {
-      "titulo": "Tempo real: Ibovespa cai aos 185 mil pontos com exterior e cenário político; dólar sobe - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBscDg0c0dTb0FkdmY3R0tWMGR5Sl9WNG1HQTJvSlY1aUdsaVVrWjdwcUFlWE8yV3gtellHV2JWT1RPWEVSTDl6YnVhNzh4OUN0bF9ZZnhxWVpvTE8yVjhhZG41enlSclRTOGlB?oc=5",
-      "categoria": "Commodities",
-      "fonte": "Money Times",
-      "data_publicacao": "14/09/2026",
-      "data_iso": "2026-09-14T07:00:00+00:00"
-    },
-    {
-      "titulo": "Com galpões cheios e cotas descontadas, FIIs de logística desafiam juros altos; vale a pena investir? - Bora Investir",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNejBHem94RmNIdFRIYXhDSFM3OXpBTG15ekE5d25ScjdSZG5BSHVjamJkNVlaSHZ5Vm1GR2ktR0pzQmlJaFBSa053anV6NUE2ZXpxWUpDZ1JYSW53cWpFZDgtWlpIbWdLdkJnamJGT3dGTjRqbmVOcnJTZl92R1ktWnI3RUFrX1dyMWQ2aWptR3dVOVpCMmxTWGdjdUtLN3VPNDVMUkR0ZzdTZWw3OV9FRktHTEw1ZDVBMmc3Z2NrNGFnUHh0UjVMUXVrOURoZGxNUDM3V29RVUpjX0szMlFRVGZ5UlRTY3luTVFmUzdvX2RWOHN5dl9jN0prdHR0eEpUM3ZZeEFmbElPM3U0anVLNEZUQ3ZFcjQ?oc=5",
-      "categoria": "FIIs",
-      "fonte": "Bora Investir",
-      "data_publicacao": "20/08/2026",
-      "data_iso": "2026-08-20T07:00:00+00:00"
-    },
-    {
       "titulo": "FIIs chegam a 3,3 milhões de investidores em julho, alta de 14% em nove meses, diz B3 - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNTdzSGVhN3NNU3czU21MM1l4OVd5ZFM2ckdqTkVKbEdUSTFoWVBNcWlQUk5vTm1VYkRGMlVPMnp6LWxlYVN4Slh0UmYtOHdySUJlQjhMRzM1MXhKWldpOTVrSEVQUUg0ajgxd3pGMExJSEN1OENENm5BdkdTQThRME82bmx1eGs0T0gyNG5OQVJ5RUd1aDNKLXAwN1JqSTF6eExwZ0NJZlM5NjZoOC1MNm53MHFyZFFJbUMwR2RLZFpHaFXSAcgBQVVfeXFMTkpfRmdVRHdKbVUzaWJTUDZwOHZMY19hX2FQREVHU2tvc0U0TUlLeXlhbjZyU3FfMTJwYmZXaDRRTC1sVTJKSWljVlVEWHZhdDlXbVMyOGxhN0dFVHpjTkVXOTgzZ0tNN2k3Mm9FbF9YbUZzalJrWDRfTW5wVFFmUElzZENaendDUzNrU1p1ZkM1VE1rN2NRVW9XcDVYR2E1d3pLb05yRXBfT1Y0X2lRaGJiZjBESDhyN2tXOFhpMlo3bVI3bTBnT1U?oc=5",
       "categoria": "FIIs",
       "fonte": "InfoMoney",
       "data_publicacao": "19/08/2026",
       "data_iso": "2026-08-19T07:00:00+00:00"
+    },
+    {
+      "titulo": "Mercados globais operam entre cautela e oportunidades; Ibovespa acompanha exterior, Selic a 14% e commodities sustentam o agronegócio - Portal do Agronegócio",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOQk1YRkExaE9rdUh2XzdNdnl2ODQzU21RVEhSOGpoSEJ4UGlXTFNDWHVNWnE2YW1HaXhTaWRESXFzSEU5SVhGa3phVVNMRG1LMlNPSXhER0RCVmxNSFdhVUt2MURBNlMweE11ZW9reXZvcEtyWERSRDhBMlVPNURQSGJFdzZwQUhtdUpWSFAzVEhCeVpZUlQwYlNzSHRObDY2QUNJQzh4RXZ5SGZDcFczRE8waGJKM0tHVF96SG5oOU1pZW9WTjgxZDdNSDZHWEg3R09CM1ZKWWJZaGNnN3huWjNwZ1N0X1VhMzVYeUpldmxUNXR1SE9FZFR5NHoxTnBKNmYtRWNicUxaLXUtYk5nOEotTmRkb2xkUmNoTkxWTXgxN0xkaHNva2JGY1kzekU?oc=5",
+      "categoria": "Commodities",
+      "fonte": "Portal do Agronegócio",
+      "data_publicacao": "06/08/2026",
+      "data_iso": "2026-08-06T07:00:00+00:00"
     },
     {
       "titulo": "O que é uma commodity? - www.stonex.com",
@@ -330,18 +322,18 @@
       "data_iso": "2026-03-14T07:00:00+00:00"
     },
     {
-      "titulo": "Como a guerra do Irã pode impactar os preços e a economia do Brasil - ISTOÉ DINHEIRO",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZdWl3SE01YVpQVld1eTg4eE9yQ2Q4VnFKOEtMNzM5Z1pqM2ozbkxsemRqZGdacVlnQlVISUp1dU9IWEpLRUFFOTBuaDZCYzRZdVNRTjJIOGswbWs0cnpNUnphdjFOWUkwZlVSVVVQbEY3QQ?oc=5",
-      "categoria": "Commodities",
-      "fonte": "ISTOÉ DINHEIRO",
-      "data_publicacao": "03/03/2026",
-      "data_iso": "2026-03-03T08:00:00+00:00"
-    },
-    {
       "titulo": "Guerra no Oriente Médio aumenta busca de investidores por ativos seguros - UOL Economia",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMFNzbGxWbjV3UnQweFg5OHdVZ0kxb19DMWwwcHVYRWdLWFFWSkZoTl93Y18ybGYwR0g4ZVJiNkRtMHdHOVYtYmd3OExWaVBMdVlOckhfaVI4QmlBOGkycHIwM1I3cmROUjBYeHJvSGhaWWJQQzh3YkpJOW83SmhZN25TZlpDOUVIOXJKa25ZQ1BiNTZhOVZaU2psVURWdHVEVEU4X0prcmozLTVCa2t4dUhvdXZ6XzNjWEV0bnE2VkRBbVAzbzRCVQ?oc=5",
       "categoria": "Commodities",
       "fonte": "UOL Economia",
+      "data_publicacao": "03/03/2026",
+      "data_iso": "2026-03-03T08:00:00+00:00"
+    },
+    {
+      "titulo": "Como a guerra do Irã pode impactar os preços e a economia do Brasil - ISTOÉ DINHEIRO",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZdWl3SE01YVpQVld1eTg4eE9yQ2Q4VnFKOEtMNzM5Z1pqM2ozbkxsemRqZGdacVlnQlVISUp1dU9IWEpLRUFFOTBuaDZCYzRZdVNRTjJIOGswbWs0cnpNUnphdjFOWUkwZlVSVVVQbEY3QQ?oc=5",
+      "categoria": "Commodities",
+      "fonte": "ISTOÉ DINHEIRO",
       "data_publicacao": "03/03/2026",
       "data_iso": "2026-03-03T08:00:00+00:00"
     },
@@ -352,6 +344,14 @@
       "fonte": "Forbes Brasil",
       "data_publicacao": "24/02/2026",
       "data_iso": "2026-02-24T08:00:00+00:00"
+    },
+    {
+      "titulo": "Ibovespa fecha dia em alta, com bancos e Vale; Petrobras cai com petróleo - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSE9lUXZ5UVI2akl2ejJMbXF5M0RDQTZoMThkakd1RjlRRl94OUZGZlZaUXdtU1hzWFpaRkw4dktodXh0Tkh0QnVEeFBNRm50SVdzSHBvZi1na2FOTVItR1plczZFTXhfTnBuOWtVbkt2dzI4NUNLd3IyTWJVQ3IwVHlncXRVWGJITzlma1d6Zw?oc=5",
+      "categoria": "Commodities",
+      "fonte": "InfoMoney",
+      "data_publicacao": "02/02/2026",
+      "data_iso": "2026-02-02T08:00:00+00:00"
     },
     {
       "titulo": "Moeda da China já é a 4ª mais usada no mundo: veja o que isso tem a ver com ideias de Lula para o Brics - O GLOBO",
