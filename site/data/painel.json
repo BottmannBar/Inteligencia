@@ -1,8 +1,8 @@
 {
-  "coletado_em": "2026-12-27T22:15:32.533770+00:00",
+  "coletado_em": "2026-12-28T06:30:03.851968+00:00",
   "populacao": {
-    "fonte": "IBGE / SIDRA · tabela 6579 · variável 9324",
-    "url": "https://sidra.ibge.gov.br/tabela/6579",
+    "fonte": "IBGE Cidades e Estados — referência oficial 2026 (API indisponível)",
+    "url": "https://www.ibge.gov.br/cidades-e-estados/",
     "municipios": {
       "4106902": {
         "nome": "Curitiba",
@@ -48,6 +48,14 @@
       "data_publicacao": "22/12/2026",
       "data_iso": "2026-12-22T14:35:23+00:00",
       "categoria": "Automotivo"
+    },
+    {
+      "titulo": "Negócio 'escondido' no interior do RS fatura R$ 210 milhões vendendo livros em mercados e farmácias - Exame",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ1BVYk95eUE5SE9tZnk1ZlU4cF8yUXNDLWpiaTZmeURMZndNZXgxV2s4VDgxeVVEY0xBTktoZ25Hd2RYeFlLQ1BhSWp5U3Zhck9UZVdFWC11Wmc5eGpyV3Q5SjJXS29hTmc3QTJNMS1BLVl6bVY4eEI4VzVReVhwdk9QTWZaQ2FxRTI0ZS1NS0RickJjamhXQWdLdFFWWjc3THRNQUZWQkdPaFZjNWdlV1VRanZrRUxuLTREZU85Uzh5Zw?oc=5",
+      "fonte": "Exame",
+      "data_publicacao": "22/12/2026",
+      "data_iso": "2026-12-22T11:06:18+00:00",
+      "categoria": "Papelaria"
     },
     {
       "titulo": "Mercado de celulares pode retroceder 14 anos em 2027 - Mundo Conectado",
@@ -194,14 +202,6 @@
       "categoria": "Tecnologia"
     },
     {
-      "titulo": "Black Friday 2026 deve movimentar R$ 17 bilhões no Brasil - BPMoney",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZkV6VDFjNFVtOEtPT0h2d0xuQ3ZIbEdUa0kzT3pzdFpQekpTTWdBWGs0NXlpSUgwMHFNTmF6VXFGQ25JRkpDa0FRN1pLQnJQOUJzVVRaU3V1cHp3MnM2Z2FlandlZWJLVGJRQWdNQXZFWTBSUDVob1JCcURReXhCUy15ZkdqUWx5R1VqQlR4dEkzV1E?oc=5",
-      "fonte": "BPMoney",
-      "data_publicacao": "17/11/2026",
-      "data_iso": "2026-11-17T08:00:00+00:00",
-      "categoria": "Eletrodomésticos"
-    },
-    {
       "titulo": "Ainda vale investir no varejo pensando no longo prazo? Especialistas apontam vantagens e riscos - Bora Investir",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbXBDZldTaDhkNE4xamxrMU1PWHFMeEpGbThXeE1RSmJ1cTZFNDZpd3p6RDVYSGs2eFdISDBfNDVhc285b05KcnVvbjFsQ3F2ZHd3T0ZSTEdWRWphV1hkbzBfNUpfVnJXYWNHLTFoVmpia3BiT1E3TmpVY1d4TG94YjlmSUU2VnMxbklwOFhUa2toSUlfeXRBZ3BzdFUzSHVyOG1tUnJjQl9xYlVYRzIyWDkxT0cwRnYxTFVDMEtDS1p5WmJYa2Fxamd5dWRNcFdZ?oc=5",
       "fonte": "Bora Investir",
@@ -258,14 +258,6 @@
       "categoria": "Construção"
     },
     {
-      "titulo": "Vibra prevê margens acima da média histórica e ganho de mercado em 2027 - MegaWhat",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc0szcGhYLXFCT2J3NV96alBibkYzRHZ5a19MRUxSZ0FFZDJBdGg1bi1xb2FjTjNuMGhtR0dIS2J1blN3SDJGMHY4X1dxYXNDeWUwazM1bHZnWVRTTDhVdEFvOUp1VWRST0NTTFdLZXltMnRyTE9GcWNjSEdHWFNoYzRjd0lEaEZHblhOd2N5UWpMNTZQX0pmM09rTFpXRjhPTFdTS1dYa3gtOTh4UEM3azgtMm5hZjVydFZ5aEw2YVE5cjA2dzlQdA?oc=5",
-      "fonte": "MegaWhat",
-      "data_publicacao": "05/11/2026",
-      "data_iso": "2026-11-05T08:00:00+00:00",
-      "categoria": "Combustíveis"
-    },
-    {
       "titulo": "Tecnologia rastreia produtos agropecuários e apoia acesso a mercados internacionais - A Embrapa",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMjhwblQtdTVnYW14aHd2SFdnVFVzd1VPM1cwUkNQOERPT2ZPakxOTzM1ckduRm9xR0JHTDVEVXNuQXhzZU1heTk3WDVpV0p6Z25XWTh3Q2ttcDZwRWphdGdfOVBNMHVyMkl1SzlGTHlXaEsweW9NWmZQeThlUnF1UEdqTHNucEl1NDBDT3R1ZTBmeWIxek5UMWhrQ2U3aTNCTFNNUmVsX08yTy1DSWQ0LTlyNEoxMHVMUUJLbW9BbU1yaFZFYkJDR3otOWVkQXJkaGNDWkVlaG5EM05m?oc=5",
       "fonte": "A Embrapa",
@@ -293,14 +285,6 @@
       "titulo": "Pré-mercado: Novas Baixas nas Ações de Tecnologia Derrubam Índices nos EUA - Forbes Brasil",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQlBTb0NtWTVYWE1LX29OTHJjaW1FeU1RcjJ2QnJmanJEQW5GaTNLUTFaWWtCTHJyTWlBTGp4NE9RaVNPN2RBcjR6VG5Ydnpnb1dnNUE0akFLb0xJS0I5S3otbXloS3prNFRhTGJOQW82N05ieVk5a3NOT3h2MDFNYm8xc0liMjZZLXNSbG9DeGpfUVdDekx0a1ZubzNWTHFYQmNBLWJfbzFGaW5UclhR?oc=5",
       "fonte": "Forbes Brasil",
-      "data_publicacao": "30/10/2026",
-      "data_iso": "2026-10-30T07:00:00+00:00",
-      "categoria": "Tecnologia"
-    },
-    {
-      "titulo": "Ações de tecnologia despencam nos EUA com temores sobre gastos em IA - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNGJ1MXhfaFpTTXhnT2E1SHpiOEZTTVlUYTVRLVByOTJLaEV1V1MwYVQtZUNTbEFYcl9TcldwVHNUcmxMOHBlVlNhNkZ2a01WMWdfbTE1NDJfNEg2NWlRVVpwaHg4N0plMTAzcjBVbVcwb0tFSS1hMTVkVFhQT1REZ2l1SW5wdS1mT3FZXy00cHRSSzMwUElYYUs1RTRVRXhYRzZxSUdva2dKTHfSAbABQVVfeXFMTk16bGZqblNWdDJPNkdQc00xZ0tFMzlCYmVJNWFBOWhva3dVU2VOUTFkODJlSXpRa0ExN3RaWmE1UkdzSk5hdi04UXVZcDIxbXg3djhjSXZNMC1kNzBWbU5nNHB3U2NJVXNrb1p5QUk3ZnJmRjNZMTBpQ3p4cXFTRndwdndjckhUZEQwSlJ4X05fOTJkemMwblJrS0h5WVhsWThWcmRuNVNKTFBFOWtxX04?oc=5",
-      "fonte": "InfoMoney",
       "data_publicacao": "30/10/2026",
       "data_iso": "2026-10-30T07:00:00+00:00",
       "categoria": "Tecnologia"
@@ -354,14 +338,6 @@
       "categoria": "Combustíveis"
     },
     {
-      "titulo": "K-beauty avança e desafia estratégia das farmácias - Panorama Farmacêutico",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTRTSndwb24tbGZOSTVYQTktenR5bXVWMzNlNk1jYS1ZNzRlbUlYSzBvQWJsS3RzRXRJRDBlZl94SFZRUGQzMHU4RENXZEhSeFpIYUo5WHJtbThJNFFVNHJnX1BlejJnSFlDanhuUm9fV3BIaGFtaDJCaVVMVldoQ1dTakRtYzJoUVBNUWF2Skk?oc=5",
-      "fonte": "Panorama Farmacêutico",
-      "data_publicacao": "26/10/2026",
-      "data_iso": "2026-10-26T07:00:00+00:00",
-      "categoria": "Farmácia"
-    },
-    {
       "titulo": "OPPO muda política de lançamentos de celulares mirando novo mercado com smartphones premium - TudoCelular.com",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOHRoWHNTUkg0SFNZNjVXc1ZIaTVWdmU0bWRIT1ZCTHdPTjBSQTBVWDhPUVIxbkRLdlJTamJaWXF1SjlhYUxFc1BGMG9ocDNqazF3MTBfWFU0Uml4ZXNpNS11R1k5dWFJQ1RncWRhYTUyY0RLOVk1NUdaY3NsVVEyelJYSDlNb0ktcHlBeEkzOHZ6aFdOdzljb3hWWHRkcDRxN1Q0?oc=5",
       "fonte": "TudoCelular.com",
@@ -400,6 +376,14 @@
       "data_publicacao": "15/10/2026",
       "data_iso": "2026-10-15T07:00:00+00:00",
       "categoria": "Eletrodomésticos"
+    },
+    {
+      "titulo": "Escola 5.0 aposta em tecnologia e IA para preparar jovens para o mercado de trabalho - Prefeitura de Itapevi",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPelZNdzBrV09fY1JZU01kVkcxVDlPYU01LVJYdHlQNXNOYmdtaERVWFZweGFHX1lyVWFGZHZsM1F0MlBtWjg4S3ctTE1yVDNkQktQWWVVdTBXeDFyMGd5RnhlX1lncmNKVDJhUi11TVZBYUo1R0FSbUVDQXRhNUNPdUhCdldicnVqRVpKNGtMZW5NVVhMcVpfVXYxRmdTeGF5M0JtYW5lWTh0Y2hjMFpvMXhCLUVTZ0RIc3J3UQ?oc=5",
+      "fonte": "Prefeitura de Itapevi",
+      "data_publicacao": "14/10/2026",
+      "data_iso": "2026-10-14T07:00:00+00:00",
+      "categoria": "Tecnologia"
     },
     {
       "titulo": "Varejo cresceu 6,3% no terceiro trimestre de 2026, aponta Stone - E-Commerce Brasil",
@@ -514,6 +498,14 @@
       "categoria": "Celulares"
     },
     {
+      "titulo": "Projeto quer liberar gasolina sem etanol nos postos do Brasil - NovaCana",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSkNXSGI0Q19mcUM1NmhXVU5WenB6RU1uQjd6Y1pTMDltLTJreWh4VGpBbHkycnd3S2N0bG9uVWY2WGJlWEVjV0V0N0xkVlBISlY3c3EyT1ZKbjNYQ2tuNXVTb0VwLXlIckFCTEt5aUEwY1RtSS12bmp5SWpMWURDX01yS2RaX1dNaW9Oc2w1ZVZLYXIt?oc=5",
+      "fonte": "NovaCana",
+      "data_publicacao": "09/09/2026",
+      "data_iso": "2026-09-09T07:00:00+00:00",
+      "categoria": "Combustíveis"
+    },
+    {
       "titulo": "A maior profissão do Brasil não tem escola - Monitor Mercantil",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbGJlNEUyTHptejlDMGJHcjdkNGhWZy0xWUxQTGVBTXMzUHZHWGN5V09Rd0ZzcWNOc1NNamxsdDFubG5ScDFZMGE3aDBqazR4TXJreldmSVVnUFpOZXJ5T0U3OUpfUElMdkRibFRhZlB4VlB5eW45NGlpY05wcEtvOQ?oc=5",
       "fonte": "Monitor Mercantil",
@@ -544,6 +536,14 @@
       "data_publicacao": "01/09/2026",
       "data_iso": "2026-09-01T07:00:00+00:00",
       "categoria": "Moda"
+    },
+    {
+      "titulo": "Análise: Crise em Moscou pressiona mercado global de diesel - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbmZ5a0VmZkQxQ0J2eXRYYnlnQlg1emNyckF3VS02eGdiclFzb28wV3cxQXdab3VBWlpGN2N0aDNhYjNqXzl2NjR0RkZuVmtGNmdJd1hvR0JrUGJHVnFpM195TUExU3N0Nzh2WDNmN1AwMVh2VFZMWngxellrd05RTzRBdl84ZTVOU0hOMHRkMXRXN3FiUXRxb3g4VHhINnoxWUZQUm1STkdJSE1JNEFrVFV4T29wNnJlY0paM1A1My1yQ01GdFdocm8tT2NCcnhIQUE?oc=5",
+      "fonte": "CNN Brasil",
+      "data_publicacao": "25/08/2026",
+      "data_iso": "2026-08-25T07:00:00+00:00",
+      "categoria": "Combustíveis"
     },
     {
       "titulo": "Ações de tecnologia impulsionam mercado internacional após alta da Anthropic - Bloomberg Línea Brasil",
@@ -602,14 +602,6 @@
       "categoria": "Papelaria"
     },
     {
-      "titulo": "Dona da Leroy Merlin acelera segunda rede no Brasil e avança sobre mercado de R$ 239 bilhões - Economic News Brasil",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkF2czdfWm5heWV4dnlIeUlLdVV2dXo5U1BXNTFSRFNnUUExRVJWTmwycmo2R2pvREdSRXdFQURzbkJSUWtXOVRIS2pSaDFMNjRXbGZ3cmFPMkljOUJJTTlnakZSOEo1Y2NBMmY5THRQNTNwS2lGbHFxb3RZN3ZfYXlXaHk4S3NfSnBKUHQ4MHNEWERSTVg3Qw?oc=5",
-      "fonte": "Economic News Brasil",
-      "data_publicacao": "11/08/2026",
-      "data_iso": "2026-08-11T07:00:00+00:00",
-      "categoria": "Construção"
-    },
-    {
       "titulo": "Efeito Lula: Brasil volta a vender mais livros e mercado editorial registra crescimento em 2026 - Revista Fórum",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkXzljZ2lTenkyZnhLNTlMa3d1WF9mVGhSNm5Mbk95dzE0NkEyanZOd2ROMFZXSEFyUjFkRzhXRTlDZW1YSXFpb0dWVXFhRzFEaTdjZU1wU28yVk41WTZSN21NU05ua0RnUHhlR1FoVmRyNXc?oc=5",
       "fonte": "Revista Fórum",
@@ -650,6 +642,22 @@
       "categoria": "Papelaria"
     },
     {
+      "titulo": "Livrarias independentes crescem com retomada do mercado editorial no Brasil - Brasil 247",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZTJrbmZUcFl3d0RuUGRyenFMT0pCVlRpY0hvWnJyNWVjbGhQUmVweUFPYXRPREVUUDRFYm8zbzB0OG5WYjU1WVRRV1ZLaW9TUEhTQmEtM0pCMWZRelE5Q2JIdWNBMEp5bkpnRFh1YVlFTWtER2dJN2VJaWhkS1BrWUExZHhVTFJnZFFYQ1hydnRCdk01VmUybUd1NFp6dWx2aXQ3dFo0SVZSVkhwbTZza2lJbw?oc=5",
+      "fonte": "Brasil 247",
+      "data_publicacao": "04/08/2026",
+      "data_iso": "2026-08-04T07:00:00+00:00",
+      "categoria": "Papelaria"
+    },
+    {
+      "titulo": "Farmácia virou loja de beleza: Raia e Drogasil apostam em premium para crescer - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUGliSEtEZWVqTU9DaHVLbGZnWHM4cXdLY1FQZGN0NExKU3NhT0phcXZCX29uVVY1SWx2SjcxX2NkTHRrVTRyWGVjaWtrc1F6eVdLczhEV0NBb2RBQ3V3akQ4b1NyUnhPaDRCQUZNR3g5Y1FudUNhZDY1VGxEVHdTSzB5eVRxVktEQU93NjZob2VfMHJMRVhBYWQzSDR5Vm1qOE9LeGtaWlhxMWpxSjNCSTBFTWpHd9IBuwFBVV95cUxOcGtmdkJhcnpwdEFrUFhxbjhSdjV5VlpXNW5BZ3E1ZmdIU0ZzY3hodVhmUmhYRGNfYlFmazdkdXR1RlA5WHV5bjNhR0F1TUZ2X1lObjBtNFZra2RmSV9YYkxzNnFkRklITUZSZ05VWEVORFc5Mmw5S2cxWHQ4V2NVZzFsc3ZLMmwzNHVwalRER2VadlhsRzcxQlFxbzBxdlF6R00yUDZ5LUNlaUNBa3IxUVB5NW5Oc1pVWXk0?oc=5",
+      "fonte": "InfoMoney",
+      "data_publicacao": "03/08/2026",
+      "data_iso": "2026-08-03T07:00:00+00:00",
+      "categoria": "Farmácia"
+    },
+    {
       "titulo": "RD Saúde lança farmácia com cara de Sephora para ir além dos remédios - Folha de S.Paulo",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOazQ4N29fU2NmMFgxZmY2cjd3YmcycU9OUGdQY0RDVkNoczBTZldjMHFKalM1NF9xMzlxS0wzZGhldjNGaVRVMFNiT1ZRbHRSQ01ZVW02NTJtZmllWjBMenhKcXNsMmtTNjlWRFFIRVFtWEVoMlhlal9zTkFoQUhGS0VsblN6OTc5MzVNSEY2dE9ma29NMmt1bURxYmhTdllrVW4zeWJfLTJPRExzMU9DVmZEQVhUZ2VhTS1TLW1R?oc=5",
       "fonte": "Folha de S.Paulo",
@@ -680,14 +688,6 @@
       "data_publicacao": "17/07/2026",
       "data_iso": "2026-07-17T07:00:00+00:00",
       "categoria": "Supermercados"
-    },
-    {
-      "titulo": "Comércio brasileiro encerra 2° tri de 2026 com alta de 4,2% nas vendas - Mercado&Consumo",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcll5OXVNNTM5STFYSUlGYTR3aFduZGNrckJ6emNmN0NKZ1BaaU5ubTZxaUNIbmwwcmNDS0djdElRTHF1Tk1IWWNYc2kzS19SdnJoTVljQkZRN3NubzBqYV9VXzJqQjV3akFjNnRBY05ma3VlS2RvWHFVdlJlSkJIQjg2YWJubVN0SkNjUTRYUkdqVjcwVjRnbzhLZS0xMk9sbVd1RU9tbzgySXdrWTlUdTRZcjNPb2FaN1hkQ2VEMkF1WmFK0gHKAUFVX3lxTE1HSGh1eXN2NzlwUjJKanZraWtWY2RfdExGUmpKTVZKTjQ0dVl5TGxtb1Bta3ZiVElyMWJOOE1NUTNlYm1Dd0RpYW5wQTZaWEF5UjBoaGZSSzhrRWxYRkZlbzZqVGN0QTlsWWV0VE5rNnNnWGlYUHlUVjlpNGxoVlFTRC1nRUhva1ZLN21MS25tWGdyYzJsNTA4SFlWcTdXYllaajV2LVNOcjAyMDNpcnBHU0N6RFktN2N4VURKY0hQMGJZaHBNN21RbHc?oc=5",
-      "fonte": "Mercado&Consumo",
-      "data_publicacao": "13/07/2026",
-      "data_iso": "2026-07-13T07:00:00+00:00",
-      "categoria": "Papelaria"
     },
     {
       "titulo": "Confiança do varejo volta a crescer em junho, puxada por moda e calçados - Portal do Comércio",
@@ -746,14 +746,6 @@
       "categoria": "Moda"
     },
     {
-      "titulo": "Distribuidoras ganham margem no mercado de combustíveis - Safra",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLUwxdVpOcGl6MG90RnUzQWlwcEVTX1IyX1QyTmFMZmVSSHNLTHFOZTdiczdkRG55cmFNaFV4aEh6WUhrYXlwSE9jVTA5bUl2OEprUmlycnR1Qkh5UWUzel9tOFc3dUtlZUt6UHRzSlRTWW12ZjNZb0ZhR01rSGZJWlc4NDVIWTJycVFkLTFjTQ?oc=5",
-      "fonte": "Safra",
-      "data_publicacao": "30/04/2026",
-      "data_iso": "2026-04-30T07:00:00+00:00",
-      "categoria": "Combustíveis"
-    },
-    {
       "titulo": "As 11 maiores empresas de moda do Brasil em 2025 - GBLJeans",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMm13SEg3NFJPYWRna1FYUWJLVUZocmRyN0NEV2NHQWtubXV2aEpSRlVacmgxMHl1bW1qQ3h1a2NOOEFOb2V0bTVwOVFEN24wNzJZc204Y3cya1k0Z093Mkd5My1YWDJMWGw2V1NmZUtvNnhGUnA1MUZHenlEeFR1ZmR2SVg5ZkdYQTh2SXRvUHJQdw?oc=5",
       "fonte": "GBLJeans",
@@ -770,12 +762,20 @@
       "categoria": "Papelaria"
     },
     {
-      "titulo": "Livraria carioca desafia gigantes do e-commerce e vai faturar R$ 154 milhões - Exame",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUkxJcG9OcWpuLWhiZ1VJSGM5cFNQakdqV1UzRG0wbEpNekxSUlVkUlJ4enljb3ktaXlfMEtrZEg4WWFGZW5wY1c4bkN4VDJYZzBEVklFaC03ZVYyUHRYZnk4a0ZydW1LaE9vMHl1dVlmZmhDekxMSURMcVhFZ1pXbDl5N1dYcVJKbXJWOFF2VnlZRW5CMVlGVHdUTnZfMUZxTl9vWTFB?oc=5",
-      "fonte": "Exame",
-      "data_publicacao": "15/04/2026",
-      "data_iso": "2026-04-15T07:00:00+00:00",
-      "categoria": "Papelaria"
+      "titulo": "Serviços se tornam diferencial competitivo no varejo de materiais de construção - Mercado&Consumo",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaW9XQkJEYWRveFVhVXQ3a2JSczJYM1doRDYyaTNUNGpRdmVDNTJickMwUEVOck16S01majRUSEFXckFxMVROemR6azNpc3JJdGxLUFV1bGY4SFJGMy1KSThBZWNUc0Z1R0tUQlk4dGtkTUJhSVllRDhmeEVidm9WMU5GRWMxakt2R2JRbzlUODJzbl8yQ2F0ZGFlQThKQXJHVGVwSFVsOV9PdkNWdzlnRDYxQmnSAboBQVVfeXFMUHo5S2NvekUzOHNtVGZ6RzBKZFhOMlBnYldPWllxbTRvTVY0WkNxZmNCYjI1Y2lrVDcwVW44aWxIY0hnYnZrWHprVmVVVHA0Y0ZjNmpoeUNlYldVLUYxZWt0YU9KNUFZRkJZX2RFTEdwYW9pdXU2Z3N5T2xJTWM3d0xWbC1DRGNSOTlfRDB6VDFLN1FGLWQwWEpkU0Rjckc0cW92M1BUd0M2SjNWcmFaR2E3NTNKRnFfd1Fn?oc=5",
+      "fonte": "Mercado&Consumo",
+      "data_publicacao": "10/04/2026",
+      "data_iso": "2026-04-10T07:00:00+00:00",
+      "categoria": "Construção"
+    },
+    {
+      "titulo": "Ranking 2026 - Revista Anamaco",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON3RDWG4ycVpuU3hGQkUxb29oQWx1WUltczkyd0pQUlFZdU1TNDBPMnNmVVRHTGJQVU9XZHhLY2M3cGNrakVZT3ZSWDJVdEFkNTlaTzJmU09wMFZTMHZWZkZzWlFEUkc1Tmp1ZDdLVHNpUV9WMlU5ZmtQZWp2aDk0TklQcU0wT2lDZndMamhUbUFQU3BydWIxUFl1eHRIUzdHY2gzMFdIOGZpT3FnUGNQelNlMzlDd3RJ?oc=5",
+      "fonte": "Revista Anamaco",
+      "data_publicacao": "27/03/2026",
+      "data_iso": "2026-03-27T07:00:00+00:00",
+      "categoria": "Construção"
     },
     {
       "titulo": "Moda em 2026: transição tributária, isonomia nas importações e reforço de compliance pautam agenda do varejo, avalia a ABVTEX - Varejo S.A - Confederação Nacional de Dirigentes Lojistas",
@@ -784,6 +784,14 @@
       "data_publicacao": "15/03/2026",
       "data_iso": "2026-03-15T18:58:34+00:00",
       "categoria": "Moda"
+    },
+    {
+      "titulo": "Vendas no varejo cresceram 1,5% até novembro de 2025 - Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcjA2VzlZMkt6OTVCQnNfekZfaENFQ0hBR3lKMm5GZUVVQTQ3S3VGNFFkcGNZQ1RmTEltYWg4dGtVMF9PcVF4UHFNQ0MwQU5RUHlrU0oyVXJZNTJBdEdjSTB4VXJ6VEt3Sm5DWWExM2lNbjd2SHFZbWZOYUQ2MkdGT0lfT1VWZnJDNTdrRFBiRUprVW5walVNT1pXXzZJV19PMnVaRjIyMGQ1WWdT?oc=5",
+      "fonte": "Agência Brasil",
+      "data_publicacao": "15/01/2026",
+      "data_iso": "2026-01-15T08:00:00+00:00",
+      "categoria": "Eletrodomésticos"
     },
     {
       "titulo": "Vestuário e calçados movimentam R$ 396 bilhões ao longo de 2025 - FashionNetwork Brasil",
@@ -802,5 +810,7 @@
       "categoria": "Moda"
     }
   ],
-  "erros": []
+  "erros": [
+    "API do IBGE indisponível (HTTPError); usando referência oficial de 2026"
+  ]
 }
