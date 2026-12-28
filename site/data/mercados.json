@@ -1,22 +1,22 @@
 {
-  "coletado_em": "2026-12-28T02:11:21.730720+00:00",
+  "coletado_em": "2026-12-28T20:51:03.877834+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
-      "venda": 5.6779,
-      "data": "24/12/2026",
-      "data_iso": "2026-12-24",
-      "variacao_pct": 0.373,
+      "venda": 5.6691,
+      "data": "28/12/2026",
+      "data_iso": "2026-12-28",
+      "variacao_pct": -0.155,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
     },
     "EUR": {
       "codigo": "EUR",
-      "venda": 6.0765,
-      "data": "24/12/2026",
-      "data_iso": "2026-12-24",
-      "variacao_pct": 0.674,
+      "venda": 6.0529,
+      "data": "28/12/2026",
+      "data_iso": "2026-12-28",
+      "variacao_pct": -0.388,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
@@ -33,6 +33,14 @@
     }
   },
   "noticias": [
+    {
+      "titulo": "Soja mantém perdas acima de 20 pontos em Chicago com pressão do farelo e temores sobre demanda chinesa - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZakpmY2UtTXplZzh6TGFmNEtIMzVPbk5kZHJOYUF6VmJoaGtEczZGNzk3bS1yLURkUGhSbThXWlF5U2F0WWhtLU5rRkFibWw3X2R0LXdYM1JHcEt5YlI1Q2FoOG9uYVo5cHN2NEFGSUl5VzNr?oc=5",
+      "categoria": "Commodities",
+      "fonte": "TradingView",
+      "data_publicacao": "28/12/2026",
+      "data_iso": "2026-12-28T15:19:40+00:00"
+    },
     {
       "titulo": "Yuan chinês hoje: cotação do yuan chinês em tempo real - Remessa Online",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFdFN0bnZXVFlKUF9CZkh6b25vXzdLSGpzaUhHNEEyVGVvd25GUUMwVVlzdVZybkdsX1FoLWZzN09jNktLQWtuX2xmczlfS3RSTjQyT2RxOUNlR1MyLW53ZkhHM0RCcmpyMjJRaQ?oc=5",
@@ -58,14 +66,6 @@
       "data_iso": "2026-12-21T19:22:00+00:00"
     },
     {
-      "titulo": "Soja sobe em Chicago nesta 5ª feira, com óleo avançando quase 2% e novas altas do petróleo - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsOEViNUFlV1ZkVkFEbm1UY2lLbnF3akR4NEthOVRsdlFLZGVfNEdOZEczRUdSZmpLYVptOTRfV0hldjduemNQblFTeEtWTVY4MEFuOUJZODZZWTg1azAwTUdORjNISHdKbGNSLVUxWWpOM3Y0c1E?oc=5",
-      "categoria": "Commodities",
-      "fonte": "TradingView",
-      "data_publicacao": "17/12/2026",
-      "data_iso": "2026-12-17T10:54:35+00:00"
-    },
-    {
       "titulo": "Dez FIIs concentram 45% das negociações do mercado; TRXF11 lidera - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1Z6OFYyM04tcS1fa0JILVRibS0tSmF0aDBEeHh2OTZhNFhpZkdOWVNqaHMyNHJ0TEtUOWxXNE4wNjIxelgtZDdLWEJwaUk3Wk16NnNGWFZYSHRsVnFoUUI1bFhsQ080UDFoMi0yZzBOZ2tqT292RE9QT19PVUJrSW5QY3oyd1HSAYwBQVVfeXFMTTluMDZ2S01zak95dlFULXF4UVp1dFlleFZNdmRHWkFXbHhTMWdKcUthbWhPN2trT2lwOVJVVHpPWVllXzY4OHR4Y05VQVpmWVU0VHUyRnN3VjNxWGRyejNjT0I4czNJZFhnX0FTWE1CVm96TnlxcU1qRnlEX2JIVHhGSnNpdHBHNERoNlg?oc=5",
       "categoria": "FIIs",
@@ -74,12 +74,12 @@
       "data_iso": "2026-12-16T08:00:00+00:00"
     },
     {
-      "titulo": "Dólar de Hong Kong hoje: cotação em tempo real - Remessa Online",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82RE0zaDFZOXNNMHVSOE9jNVlhMmEzYXVrSlFaTEdPMlNRblBPVjhZSU1FczR2OE9xREtIektyY2daOHRfRlBBOVhzbDFyV2I3S25vdDZQUjZJU04yZjBzV1JSeWNHTFRhQU1tcG8zUmdOM21ERHc?oc=5",
+      "titulo": "Moedas da Ásia: cotação de hoje frente ao real - Remessa Online",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ocFpNcHFueXpoYXJvZlplZ1dxbkx5cFNUNVoyRWNDNkUzMEJEM09JTnJlTjFKbFZKZmlqMkJsOVc0MGI3WWJTdmRORFlSdlc5LXl2UEdWOWVfQi1fNS1DRm5kem96Zw?oc=5",
       "categoria": "Câmbio",
       "fonte": "Remessa Online",
       "data_publicacao": "10/12/2026",
-      "data_iso": "2026-12-10T16:08:08+00:00"
+      "data_iso": "2026-12-10T17:28:13+00:00"
     },
     {
       "titulo": "Queda da Bolsa acelera para 2%; bancos pressionam - UOL Economia",
@@ -122,6 +122,14 @@
       "data_iso": "2026-11-17T08:00:00+00:00"
     },
     {
+      "titulo": "Ibovespa vai mudar: índice passará por segunda grande alteração em quase 60 anos - Money Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSUhBREZ6UnMxbEtvYXdQcmJuVWxBZkY0UnVlRzZMVjVrYW13WjVvRzhBTHpuSHFZSlBxLVk1MlFLNzU4VWRvcDNNbld0ZkhYOWduWk9QUmJ4WFFtejJoeFR1dHl4ZFhFUTJHaG1DY1ZwVmplcXcySmJJVDdMYzJNT05OVGViODV2bHhkZEpkRFBBRGUxQzBtSFN5SFZsTGV3Yk5ZMkd4dXdjcno3LVVTbjF5bnoyUQ?oc=5",
+      "categoria": "Ações",
+      "fonte": "Money Times",
+      "data_publicacao": "17/11/2026",
+      "data_iso": "2026-11-17T08:00:00+00:00"
+    },
+    {
       "titulo": "Ibovespa abre as portas para empresas 'made in Brazil' listadas nos EUA; veja quais podem entrar no índice - Seu Dinheiro",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZVpMLUdXT0EzdkxZcnRVRnVZQ00zVFZjS0RyVTF1RFEzT3lFeVQxT2pQeU5HdTNmdFZRN0VQdXk2V0VIOXZGZ0NtSjE2djR3Z3lIR3RXbm1UOU84MnBRWUI5d1lIVjBfRzVxSjNzWjJzQmkyUjFubzYyZ3ZGY3VmSUppcVFMcEZ6YzRCem5MNFI5UmRXNnZUS01jU1VYaTFKWnZzeFMyZnI2WGNkNGNNem56Y1pnWlVwa29jRlp5SzRaajByVU1yLXI5eFVKWFdJenhB?oc=5",
       "categoria": "Ações",
@@ -130,12 +138,12 @@
       "data_iso": "2026-11-17T08:00:00+00:00"
     },
     {
-      "titulo": "Ibovespa vai mudar: índice passará por segunda grande alteração em quase 60 anos - Money Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSUhBREZ6UnMxbEtvYXdQcmJuVWxBZkY0UnVlRzZMVjVrYW13WjVvRzhBTHpuSHFZSlBxLVk1MlFLNzU4VWRvcDNNbld0ZkhYOWduWk9QUmJ4WFFtejJoeFR1dHl4ZFhFUTJHaG1DY1ZwVmplcXcySmJJVDdMYzJNT05OVGViODV2bHhkZEpkRFBBRGUxQzBtSFN5SFZsTGV3Yk5ZMkd4dXdjcno3LVVTbjF5bnoyUQ?oc=5",
-      "categoria": "Ações",
-      "fonte": "Money Times",
-      "data_publicacao": "17/11/2026",
-      "data_iso": "2026-11-17T08:00:00+00:00"
+      "titulo": "Últimos dias: Fundo imobiliário anuncia saída da B3 e será incorporado por outro FII - Investidor10",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdkg0cE1PaTlPMVJ3Y3hLSnM0Z1JneDVZSGhyR2N0b2YxSFFTbGJWVVVqZm5jT1dCbmhmZk41NElyMTVqSHFWTHZLYXdXcGFMRk1ZenpFaDctNTd1SGJsaWNCTzJ3SUpRUVk1VF91N05RR2ZPS0N2UDhTTGV0Yi1iMnVXU3BqLWRpLXRzUWFncVNTS2xjdElRR1U5NF9tRFVudkhuTm9nZlRIQ2RoQ1czNllKR05GTzdCdmptNEtQdTJOcl9UN2fSAcsBQVVfeXFMT1A4TURqZkdhR00tcTA5aHQtZnhlS3UwWmllY3pzYVJWZ090RmJETV83bmFSNy1TWGpDRXNtQ1RPTGhnUWVhY1QtcU9vdTU2OE9UVk1kb2hZNmZUVGVIWEdlWWxmaDhRMW9lenFNbEFoM0QtWEFjMzRYT1R2Z1lKM0otSFpYUmVuZ21HUmRUQVlMM25pUDNCRkpIT3BMODdIZFd3RlQyU3ExWU5hZ0RuV2dYVm1sYnl2LUgyOTJrVVVEal9RcGdIaVpkZE0?oc=5",
+      "categoria": "FIIs",
+      "fonte": "Investidor10",
+      "data_publicacao": "05/11/2026",
+      "data_iso": "2026-11-05T08:00:00+00:00"
     },
     {
       "titulo": "FIIs: três estratégias de crescimento diante de juros altos - Bora Investir",
@@ -234,6 +242,14 @@
       "data_iso": "2026-09-30T07:00:00+00:00"
     },
     {
+      "titulo": "Ouro cai abaixo de US$ 4.300 com pressão do petróleo e apostas no Fed - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYzJsY0E4emFYWm51STA2WGc5b2szNllrcjFqd01MWk9RRUxZUllielkxWGxIdEk4N01GWVIxbHE4UkhPenpCUlNQcVhRYXI5QjV4eENKRHFILVFNYzR0U1NKVmdsOEpvYXFULTF4N3I0RTBUTGtJclpmdWVFaFRvN1diOVBWckpIemcySEZUV3FGRE9FR002YTFSSGZUMWxZWG9nTk1jV01TMDdiUkFNWVBoclVxdG1MLU9ZdzBoTQ?oc=5",
+      "categoria": "Commodities",
+      "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "data_publicacao": "27/09/2026",
+      "data_iso": "2026-09-27T07:00:00+00:00"
+    },
+    {
       "titulo": "“Novo Mercado” dos FIIs? B3 revela o que vem sendo feito para melhorar governança - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSmdwdkdWanFKRE1icC1KS3NwenFSYUN1anhuUmFLV1ZEY285eWdqMUlxM0F5cno2bElSUmlyV3VIMlRUSDFKUVJfVUZvT28xOUY5TVhob1RHelFnT28ycW1ZRmRfWVdVOHFTRHBtMjRweHdXTkg2WVQwbElWUDU5YXZsc1ZOY0tkZmEyNVE1Rm15X3hXWmk0dzRVSVZtdFVXbUl0clhLUm9xRTY1UjZuQzFhQWZfRHE0VWJ6UHJ4Z9IBxAFBVV95cUxQTlRveE5SZEM3aGxwZnZkNWpLNnlKOV8tTU9DYnBRM1lPRkhTWWFQMGUtV0F1YVhpSzRfQWY0dXJMM1FOS3BoZGh5LWM3VjJoaGpVTmcxWFZUZFFhSEY0a1U0ZEFFekRXUUtUakM2aXozN1l2eTdINXRoVHFWNF91Q2NPREN5LU9kMU9NUmtzRE5pcHdKZ0piUzlneERGdDM2MGh6SEZjUTlQV2lxdUwtRXRaSldxSnRTOGp1aC1aLUJVbW5O?oc=5",
       "categoria": "FIIs",
@@ -250,12 +266,12 @@
       "data_iso": "2026-09-17T07:00:00+00:00"
     },
     {
-      "titulo": "FIIs chegam a 3,3 milhões de investidores em julho, alta de 14% em nove meses, diz B3 - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNTdzSGVhN3NNU3czU21MM1l4OVd5ZFM2ckdqTkVKbEdUSTFoWVBNcWlQUk5vTm1VYkRGMlVPMnp6LWxlYVN4Slh0UmYtOHdySUJlQjhMRzM1MXhKWldpOTVrSEVQUUg0ajgxd3pGMExJSEN1OENENm5BdkdTQThRME82bmx1eGs0T0gyNG5OQVJ5RUd1aDNKLXAwN1JqSTF6eExwZ0NJZlM5NjZoOC1MNm53MHFyZFFJbUMwR2RLZFpHaFXSAcgBQVVfeXFMTkpfRmdVRHdKbVUzaWJTUDZwOHZMY19hX2FQREVHU2tvc0U0TUlLeXlhbjZyU3FfMTJwYmZXaDRRTC1sVTJKSWljVlVEWHZhdDlXbVMyOGxhN0dFVHpjTkVXOTgzZ0tNN2k3Mm9FbF9YbUZzalJrWDRfTW5wVFFmUElzZENaendDUzNrU1p1ZkM1VE1rN2NRVW9XcDVYR2E1d3pLb05yRXBfT1Y0X2lRaGJiZjBESDhyN2tXOFhpMlo3bVI3bTBnT1U?oc=5",
+      "titulo": "FII não pagará mais dividendos e dá adeus à B3 em agosto de 2026 - Investidor10",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMXQxMDBFU0hIY0xUNkdKOEkzc0tLWFRILWZ1emFEdHpoQXJJY2RPYjMtb2IwaXBPaTY5MENHdFRQVlpNRWVYUmRPWGNQR1JiWm92MTlLMWo0Vjdkbzk1cndTNVBvcXhNU1ozMDQzSzVvZG8yX0gwYVlsLUEwMjd6alpfQjFJbU4yMURMRTVlQVQ1b3YzV2x2bDBabEFMVmw3WDBsSnRwd3JHQk5wdFHSAbMBQVVfeXFMTnE2ZEdiVkJ4SHZULWpTYTFqRlRGN25pZ1lIekxCOTl5M1paZmtTX0ZmR052SEFHa2FIdGNYQ2psWEcwOVhPaGZrbFhoMWNfTUwtRko1SWpmMWhtWjk2T1VlRDA3NXp2OWk0aHpxY1o3eFAyNnVRWUkwZ3ZTR3VMbDVkWFpldnAxTXFkd3hPdlZHUlRzTnByd2pDb3VxNFk3UXEzZG1UWGZsOHdHWE4yc21HVE0?oc=5",
       "categoria": "FIIs",
-      "fonte": "InfoMoney",
-      "data_publicacao": "19/08/2026",
-      "data_iso": "2026-08-19T07:00:00+00:00"
+      "fonte": "Investidor10",
+      "data_publicacao": "07/08/2026",
+      "data_iso": "2026-08-07T07:00:00+00:00"
     },
     {
       "titulo": "Mercados globais operam entre cautela e oportunidades; Ibovespa acompanha exterior, Selic a 14% e commodities sustentam o agronegócio - Portal do Agronegócio",
@@ -288,14 +304,6 @@
       "fonte": "Seu Dinheiro",
       "data_publicacao": "25/05/2026",
       "data_iso": "2026-05-25T07:00:00+00:00"
-    },
-    {
-      "titulo": "ETFs de Commodities da B3: guia para investir - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkX3ZMamNyd2U5Ym91NklkcXRmckxYS01seU5ZbXptS2pTOVRTZW9YQUNYR1B6TkRZSFdiMlJXZ05zQktOWEQtbXNmalB4ZERsWm5kUlppNXlQNGJXOFlFQi1PYVV1dXQ3Vnc?oc=5",
-      "categoria": "Commodities",
-      "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "data_publicacao": "12/05/2026",
-      "data_iso": "2026-05-12T07:00:00+00:00"
     },
     {
       "titulo": "Bolsa cai mais de 2% e atinge menor nível desde o fim de março - Agência Brasil",
@@ -338,14 +346,6 @@
       "data_iso": "2026-03-03T08:00:00+00:00"
     },
     {
-      "titulo": "FIIs Atingem R$ 200 Bi e B3 Prepara Nova Fase com Derivativos - Forbes Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0JKNjJhNmlpT0czalZZZ3JXRThTWmJuekRMXzJwZHllNzUyTk5lMEk0SFdsaW5qcGVzdndqMzdhaTdwbDRtTy1ZbGNoOU1WWTlleFJ2LW1VZjMyblcxUngtdU00ZDh5RVJWV0VDdWQtNnpwWXJOc2VxUDNJSlg3dVo1UzNfMGo1bGUwaWRvV1p0aGtWWGdFVzlQREVtODVTdjJTNS1MdWNFdElicmRaV2lOYmhGNExSWXdIRzRKeE0?oc=5",
-      "categoria": "FIIs",
-      "fonte": "Forbes Brasil",
-      "data_publicacao": "24/02/2026",
-      "data_iso": "2026-02-24T08:00:00+00:00"
-    },
-    {
       "titulo": "Ibovespa fecha dia em alta, com bancos e Vale; Petrobras cai com petróleo - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSE9lUXZ5UVI2akl2ejJMbXF5M0RDQTZoMThkakd1RjlRRl94OUZGZlZaUXdtU1hzWFpaRkw4dktodXh0Tkh0QnVEeFBNRm50SVdzSHBvZi1na2FOTVItR1plczZFTXhfTnBuOWtVbkt2dzI4NUNLd3IyTWJVQ3IwVHlncXRVWGJITzlma1d6Zw?oc=5",
       "categoria": "Commodities",
@@ -354,12 +354,12 @@
       "data_iso": "2026-02-02T08:00:00+00:00"
     },
     {
-      "titulo": "Moeda da China já é a 4ª mais usada no mundo: veja o que isso tem a ver com ideias de Lula para o Brics - O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc0ZrMFFUTXJHM3ItdzV4QjUxLVFQZnF2S2tJVzgxa3oyeThlRTMyQjhVV19rZ05sSFQ4WXl6dFdSam5MLUpsQzk3c0ZvNmg5aTVfeHhMajQxUk1Ea0FINkhnNVFBcEhjTWlBUWM4aDVtOV9RWnBCV2RJZFpQZHFpMDhqcjFZZEltNk1MNE5qaU1BN19uZk4xOGItT2lLVWtab2xISndRZWNneGtJVndwMXczTjE1a01fSXdCN3NCQVkzeFdocEZHREVoT01VMzhjeUVKRkdrZWFyaXc1Z05rQU5ib2VMSlF3SWJ4MHd4b1ZCaG_SAYICQVVfeXFMT1JNUXBQYUxtazZZMlBJYXlHRHdaeGozc1BzdmNsRkJ6VTF4eVBlNFFzUjJRX2tEUkJvVmRIc1J4UXItOS1NTVFxa0ZDdTRmVDNTSnBqWWlzMlE1Wkg4endUUFhURHAzcFhYR053RUFPeFl2d3R1QXRqTXJLRk5UQWxDTW90cFdMS3B5NEVBV3lwTDhaVUJPMklzcWROeE0wMHBqYmhvZzc3Smxzdk03TXJaTnlwcTVROU5rWGZHMUtmSHdDWWI3amJzYTUyczlSWWZ4ZzdSRHVFSEVINDBrWTEwY3VJY1REOVh2ZDh0MjZKTExCOXJvVDJ0SXpNR0ZHNm53?oc=5",
+      "titulo": "Por que o yuan cresce, mas ainda está longe de desbancar o dólar - G1",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY183YnZEX2cxYW13Uy1VVFgwSlpBTXBXVE85VEtYMzBaRW9Ucmt2MXdpSEFlMUthX0lBZ21mTUJmVHFaQlhGRDFFVUNZUUdHU29iVFpTeGNfUXdtN3ZVNXllTVZyTkxpbHI5UmpXZk91c1Z2TjZSWExDRDgtM3JFMzYtc1IxakxDblowXzZKanRmMlRRZWRyNUZpa3RLMmdBc1ZBc1FpR09wcWc0UHBxaUVxMFBmRWl1aGfSAcgBQVVfeXFMUDBsMXlkVThZTHFIV2ZmUmdmVURMcWRJQ01kVzgzU1VqSkpQX0ZMSmFzdDkxd2hGOC1ROG04WUhxNmdsczk1VVJrLW1lSW5CbnhINUlobTZPeFNLTTFNUk1Rd004OC1oYldiWGN0VmJrY3dvTC1Sanh3V2sxTHFPTlVwaHQzTWhzNGp2T1BIQi1kMlZ5U1Qwc0tUQTY5UG4xRm42WGRTdmkzU0ZCSHl6SDJLRlJqb1ZDTVhLT1NMVU9lNmRsLVAyUlo?oc=5",
       "categoria": "Câmbio",
-      "fonte": "O GLOBO",
-      "data_publicacao": "13/05/2025",
-      "data_iso": "2025-05-13T07:00:00+00:00"
+      "fonte": "G1",
+      "data_publicacao": "10/11/2025",
+      "data_iso": "2025-11-10T08:00:00+00:00"
     },
     {
       "titulo": "Dólar enfraquece frente às principais moedas em 2025 - Poder360",
