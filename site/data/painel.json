@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-28T22:27:15.058541+00:00",
+  "coletado_em": "2026-12-29T07:05:13.490427+00:00",
   "populacao": {
     "fonte": "IBGE / SIDRA · tabela 6579 · variável 9324",
     "url": "https://sidra.ibge.gov.br/tabela/6579",
@@ -58,6 +58,14 @@
       "categoria": "Celulares"
     },
     {
+      "titulo": "Mercado automotivo brasileiro vive transformação e acirra disputa entre montadoras tradicionais e chinesas - Folha de Brumadinho",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNckZTSkU0a1RxZzhKQTNrZWdhTWtOQlNpOG05QWcwS0p5YlZzV2ZTWEdKbWRFeld0a0lNdEQ0YjBIeF9OYWZxamYxOGVRZHlvZmdXZWJDLVNORUN4R1V3UzBKVGY1cEprM1JtcTdFQTB1Nm5vZlV1Q2RJX3U4RTg4UmxXcWhHTEVtX3lGdnRBbGdQOUNiT21ZVnhnRnBVc1VhTjd5WVJYNENqNmN3QmZQamg5bHM5SV9NVE9KLVIwbWltNTVjdGZ5VHk1VDN6TVZnVWR3SF9zUmx0bU9DNHItR1h4OVhxY1kxcW5oR2xaWGc5SUU?oc=5",
+      "fonte": "Folha de Brumadinho",
+      "data_publicacao": "19/12/2026",
+      "data_iso": "2026-12-19T07:03:37+00:00",
+      "categoria": "Automotivo"
+    },
+    {
       "titulo": "Mais de 50 milhões de celulares novos podem chegar ao mercado com memória usada em 2027 - Mundo Conectado",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRERLbUgybjkwV2kxaHRSaTNfSEcyYWJzT0VGUlEyUzNLakVxTF9fbGlWdEJCYmp1eTJJQUVOc2xNa1dQbU9oR0ctYldGVE1tdmVGeUhmUU5NTFlTX0ZrdzNkTjVyZXBrTDVLUkpYWU9DLWsxbkdzT1p3eGI0V25yMldrajNlRzltU3JQNVdPOWlCZUJ0N2FJNnhPTFJmbE5ONjhZWno3S0tzSVdVeWRudXZweUtYc0ZjaGlLWWpIREpfM1M1bG9scGppY2RYc2c?oc=5",
       "fonte": "Mundo Conectado",
@@ -114,22 +122,6 @@
       "categoria": "Automotivo"
     },
     {
-      "titulo": "Varejo brasileiro cresce 0,1% em outubro com supermercados - Tribuna do Paraná",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWQyMm5uVjJhcmRQTVowM3RNY1psakhzUkdINmhtU1huVHJPemc2cmFiZEpuWWpSQXNfaXJzRkg0Ri1Lb1VsZGFVSXhXTWw1ZUhwODYzS3hiQ0lEV0NiVG9EM285U1I2S3lVd1J2MU15ZE9WeEtKYlhHN3dUV3oyaVNrOW4tWDdtTXAxOUFMeDhMWnZVUDlrY2xYYzdubFpSSlVQdkFCN1RVRFd2M3NQYtIBtgFBVV95cUxPRXBydGhGODkzdlZQM25LTExLSm9aZUxHdm0xdURxbUE0anl2RmZfaEd0RE5LZ1FuVmlzNzcyOFNGcGpBbzZGcU01MFVWQ0FfZnNOdTZqMEFjY1N1amZUM3hMWkV2TDE3MERfUk1fWGFtU3NYT1Q0UUdQWkpjV1h5LTJnNG44MlotTDFEcE5ndkNxM3A4Qy1MRDF1SlY0YW1RZndYWVRLQU9VRXhpckNZNWZtWVVOdw?oc=5",
-      "fonte": "Tribuna do Paraná",
-      "data_publicacao": "08/12/2026",
-      "data_iso": "2026-12-08T08:00:00+00:00",
-      "categoria": "Supermercados"
-    },
-    {
-      "titulo": "Vendas do varejo sobem 0,1% em outubro com impulso dos supermercados - Bahia Notícias",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWp1aHZtUlZ0WS1BbGVfNDR4LXdHdGRINmQwVXdJUEdtWHdNRGhSMzBacUtnNExxd3Nob1pIeDJ4LUZFUkw5eVhRYzBRNnRjMXhqNTlzVFhzcVJJQjZ6bDJMX2EyczZYUERwM0JHa3pBbk9KRERsaGJEbklNeFEyUUhCeUVjNWZaekpvWVZQZ2ZQbHdQeFEwWmF6V3E2MEl5clp3SFZnVnYwQjdTTEFDU0NXWGlWQlk?oc=5",
-      "fonte": "Bahia Notícias",
-      "data_publicacao": "08/12/2026",
-      "data_iso": "2026-12-08T08:00:00+00:00",
-      "categoria": "Supermercados"
-    },
-    {
       "titulo": "Frota envelhecida impulsiona autopeças e abre espaço para componentes de maior desempenho - DOL",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbVdnSVVyU3U4WFNBWkhpWE1wX2huTmpUbFNtcTBWTURObFFiZ2FjWEVzUmRodGRFeXN6VzNQblh4bi1iclFwOGhaNWozb0hsd2xNZFZ4VTRkd1NkMXRYelU4alU5TzRVV1NqVUNLSk11Z2kxN080LTRfWnVJMXplcGhNQUN2U2dncU1qbFBTZWFqQ3BUb2tFakg2UDRoYVlCQ2ZrQlJkVGI5NjdJekN0UWhMR3NOUDFmOHkybTJmVGV4WWZ3Qk0xSTJ5bmRJd2dq0gHYAUFVX3lxTFBHYnhQS2NFa1hmakVsVFdDZ1M4c19RUjlXUlhhOXFsVnBENXBVT0lqM1NnaC1wT1dxU0Z0WDFtZE5XbUNFUXNUdkd0WU5pWVhIUjBWZEhOam9aVllvRG9Va1lNbkFMRm1tSDRYbHo2ZnlZZ2hJVXhxdFp4ZFFzaGstZkVQU1Y4QWJyZEZvVUlFOWtfV3BUZW9BaVNkZExHaUlIUndidDViUlkxbjAwV0V5QW1sTW0tSnpSMmVVM2t3QmpSQXo5ekpOR05NaDdiMEFXSTdTbDUwVQ?oc=5",
       "fonte": "DOL",
@@ -160,6 +152,14 @@
       "data_publicacao": "01/12/2026",
       "data_iso": "2026-12-01T08:00:00+00:00",
       "categoria": "Automotivo"
+    },
+    {
+      "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias - Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORlg1NEsyOUhJOVdIUWhkUWh5RFhjdGVfcndyTl9Wa1hhNkYwbm9GdHliSUhLc3Nac0Q4T1JUalRSbmZXcDZYcTlUY3hEM1JCYzl5VWhaeEl3cjg5eTJmZktLcUF6U1hBUXVCWEFxMEhyNVFndkVDUXNfaTY2dlVwMzhKUmh2ZG9xSGJGRWJoMnlpUE1sU081NEF5WUxad0k0a3JxdHpUSzhZOWY1eWphR3BWQnM5TXpyVHhv?oc=5",
+      "fonte": "Agência Brasil",
+      "data_publicacao": "26/11/2026",
+      "data_iso": "2026-11-26T08:00:00+00:00",
+      "categoria": "Combustíveis"
     },
     {
       "titulo": "Chinesas já dominam quase um quarto do mercado automotivo brasileiro e pressionam rivais - Gazeta do Povo",
@@ -258,14 +258,6 @@
       "categoria": "Tecnologia"
     },
     {
-      "titulo": "Vendas de alimentos nos supermercados crescem até 6,5% após restrição às bets, aponta Abras - Portal do Agronegócio",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaDA5THdPbEdvWE93TW5ySXktdTkxUUFYVEVNRm1idTFCQlpzNHh0V2xuMGpnOGNiNFRURlFiVktZZVVuTXo4RWo4TkhKcThDMk0tNWZIR0pHOGxJSEkyTW5jZ0NpYTJQSHpQbVJfVDRhUVFPaVlUTUlxa3VrZk15S19LdGJERlRLX3ZEOW40WnZnZHVlY0NyRlVSbG5GYVE3NjFyVV8wNHRnR3lMdEViNlpwcUk5LWVYVlVMeElfcXotVkJiWWp5M3B3dnRtWlloM1lpZ2dITXhERUl0cDN5NVlnQjFFbWZTMVZvOWVVM29yTTdBMzJmd1duSndHUQ?oc=5",
-      "fonte": "Portal do Agronegócio",
-      "data_publicacao": "03/11/2026",
-      "data_iso": "2026-11-03T08:00:00+00:00",
-      "categoria": "Supermercados"
-    },
-    {
       "titulo": "CG Tech Day: especialistas abordam IA e mercado de trabalho em tecnologia – CGNotícias - Prefeitura de Campo Grande",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUWxmQTdVTVgwcUI5bVdPNzBSelozSHBRbHY3NGFlZVRFSXlBME02WVhfVTA1SG5uSk5nNGQwYTNWRThwem9ONzYwbWxzcjUzQTNoZm5USkMyQS0zV2h5VFRlb0Z2SVNnQ1lIdW1BSUFKaVdvdTJ5Y2FtdkhUN0FvZ0JobzV0Z0JNcGx3Z1ZScndhQjFmQVpMYWwtS1RrckNmNFVFWDdfZER4b2JhdDZoNDBpNXlZY0k3cy0zQmZXZUxHa2hS?oc=5",
       "fonte": "Prefeitura de Campo Grande",
@@ -280,46 +272,6 @@
       "data_publicacao": "30/10/2026",
       "data_iso": "2026-10-30T07:00:00+00:00",
       "categoria": "Tecnologia"
-    },
-    {
-      "titulo": "Os grandes nomes do mercado de automóveis no Brasil - O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQelVGVGJscl9CWXhGUzUwWmhrZDY3QTlEdk40TUdfdG5tNHdFWkpqQmVOaV9IRHRnZXhINVRja2xjZm1SNjJGa0F0eV8yUEhKLTJHckdtUkt1LUtldm8ycFNvb1RaX19uaW5rYURfelQtcW5KN3llNnRoa0NCQzlPYVAxQ0dyR1B6NXd3STJzaDJBTWlNeGFVWVhaN0RDN1FFQ0NCNFRGYlJNV2g0aUlmRzZIZnZjMWJtMC1nQlRFZWVQdS1lcHfSAdQBQVVfeXFMT0NlMzlTaXBYVkFqRG5YUUY0SmFvTzc4WUZLN3dHX0g5RmhlZFl1eWtHRUFqWDlIR01SdDE1ZGJOQ0hjZ2NlRkRBM2pBVVFhSDhHc3NSSHRhOXRhOEJBOXVTZVJMVEJzNG9Ic3l6emZ2c0ZxQ0pfS3dtU3dvN0tuV0F3aGEzVmdvam5JMndHTUJacmoxT0pJdU03TDBrVzQyM19YcVAxbnNlVEhRclVaTERVSFc5NVJVV1lteE1Wb25QaFJpZFFOaEFMTHI4WFREU21kdU8?oc=5",
-      "fonte": "O GLOBO",
-      "data_publicacao": "30/10/2026",
-      "data_iso": "2026-10-30T07:00:00+00:00",
-      "categoria": "Automotivo"
-    },
-    {
-      "titulo": "Varejo de alimentos sobe 6,5%, e associação de supermercados vê impacto da proibição das bets - Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVHVxd01LZFZ0dGdELUs5NGU4SnN1SXhzM3VZNUtCczN3elRUdXkwZmlyS014Z0V4MS1uZ0F6Zzc2blVVOFJkUTZKQmNGQVNSejlOMFFlcGE2NjF3QWhhTkdLV0Uxbl9pWjhQMnUtYkoyWjJUZjhiTkZYVTJXdXFrSDd6dWo4UjdkbEN2RWMxaEhHU3VIdGJfN2Y1ZkNUdjY2bHpRQzlNMDZ1RHNuTUNKdTlBZVNQaWx1cndLeG5FLUUyVXMzTWR4akNUVTNTXzZaMVQzS2E1YVlldw?oc=5",
-      "fonte": "Folha de S.Paulo",
-      "data_publicacao": "30/10/2026",
-      "data_iso": "2026-10-30T07:00:00+00:00",
-      "categoria": "Supermercados"
-    },
-    {
-      "titulo": "Varejo de alimentos sobe 6,5%, e associação de supermercados vê impacto da proibição das bets - Jornal de Brasília",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSVlUTjl3T0xYTU90ZkZIcXJjM1ZhVHNGb1FMeG5NX0sxWDFXZ1pYbS1zTGpzRVQ3MUpUZGdfeklYbXJfNl91VXJnQjFNaDcwM1l0c2o1WUd3ejloczdFNFVwckR3REJabGg0WVN3dHpyRERQNWlWLUduV1Y4NFRyMW03akRBSEw0dFZ4dV81QWdaSHFoZWxWb01SQ0lBS2N2TGlrUURaSGdXU0RNbE1zc0kxTFFDZzhfQUlBSUhxbGtzQ1hscUFXS3UxN0dxNUtFcTVmRjVadkE?oc=5",
-      "fonte": "Jornal de Brasília",
-      "data_publicacao": "30/10/2026",
-      "data_iso": "2026-10-30T07:00:00+00:00",
-      "categoria": "Supermercados"
-    },
-    {
-      "titulo": "Consumo de alimentos cresce após proibição das bets no país, diz Abras - Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNzFqMV9mXzM3Y2Z3TmFCaGQ1b1VIUk0xSWdINTVzMTNCLUtNbGdINUNQYUx5UDRwLVlEcXdobnBESTk0c2VpSGlaQjRfUFJsYjA0eDRoWFdEeWVyaGRnTkZKbC1MbzdkdnItdTktTWdoQjNNRlg2bERLeVRnaUk4b3lRVUxuNEpvWE5sS0ZXLURhRWhtbk5lcGdxTWNPeHlic1N4cXg2Z0xHN0lseDZwa1ZBRnp3WEJCcHcxNHlESUJqTmRQUHc?oc=5",
-      "fonte": "Agência Brasil",
-      "data_publicacao": "28/10/2026",
-      "data_iso": "2026-10-28T07:00:00+00:00",
-      "categoria": "Supermercados"
-    },
-    {
-      "titulo": "Compras de alimentos em supermercados crescem 6,5% após proibição das bets, diz Abras - Exame",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOEVOa01HUVJKTEs5ZHVZdFFzOEF3ZFdKVE52Ync0SXBzSDVRTDlGNHJLYnhvVGlZamVKb0hqd3NDbDUydXhFRnc2SUQwajhwX2tBbWUyR0F2ZzhxR3d2X2MtX1FuTWpnTXNPQVE4bXI3SXQ1d0JfXzNTc2xiVnV6UV9kS3RMT0U3MUZkTEFqX0F6VWF1TUU0bm5QSkYwSFFSZ21tQVpZX1JmOU9Y?oc=5",
-      "fonte": "Exame",
-      "data_publicacao": "28/10/2026",
-      "data_iso": "2026-10-28T07:00:00+00:00",
-      "categoria": "Supermercados"
     },
     {
       "titulo": "Fenalaw lança coletânea sobre o uso da tecnologia em negócios jurídicos - Consultor Jurídico",
@@ -368,14 +320,6 @@
       "data_publicacao": "15/10/2026",
       "data_iso": "2026-10-15T07:00:00+00:00",
       "categoria": "Eletrodomésticos"
-    },
-    {
-      "titulo": "Varejo cresceu 6,3% no terceiro trimestre de 2026, aponta Stone - E-Commerce Brasil",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYjBXeGJWb1FLaHBXdEdNRFhsdURFZVJhNHJoZ3Z2ejR4NGJiVHlfTGVyZjZUMkFRdUhVUV9nNUxWMEl1QmU0d1g3Q2RRUFNfamh0R1Z4ZWNBcFVkMHp6SHl6cVZxbkdSS2RQLTZHWlFhTDFaQTltajB4LWVub0x5UEpVUnMxZ0ZTV3ZZNmh0bFlqSGhySFhrT3V4ekFMcFYtMXNDN01uNA?oc=5",
-      "fonte": "E-Commerce Brasil",
-      "data_publicacao": "13/10/2026",
-      "data_iso": "2026-10-13T07:00:00+00:00",
-      "categoria": "Supermercados"
     },
     {
       "titulo": "Varejo e serviços recuaram em setembro e indicam perda de fôlego, aponta IGet - E-Commerce Brasil",
@@ -546,14 +490,6 @@
       "categoria": "Tecnologia"
     },
     {
-      "titulo": "Rio avança no combate à informalidade dos combustíveis: como ajuda Vibra e Ultrapar? - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ3p0c2JISjVpT3RRVXoxVGphU2tRUGFwRmVFYkxXQW9wQ3VPTzZ0UGJIMjlqZGZHZXJnbGxLQzE2bXo2RHFKXzNxX2l5YnQ4ekFnSmpxTTZ4c2o3WFRvMExsQnZ2S1lkWk1EZzYtbk5CVjZHLUNTLXZpSVNFREstbkhtUWtmS2hrdjR1SGtHaG9KMnlWVFF6VGxjR0x2Zk1tdjVDcWdCdmt3bEMyejZDY2dkTG1URlZxRERNWVVKUkR3U3pNZ0IyVVRTQdIB0AFBVV95cUxOVlBRak1SdGE3QUFhZ1NsUVctc1ZFSFJKLW52NE13aW5vZlFWbVFMRWR5UGVVNVZaZjF0bFdjaXFGenh0RS1BR2VXOWxqLUdQcnNzSVR3WGduWEFjS3Vld29IWXJYUnBLXzZpUS1la0ZLZXlqTXVqdHF6cU1ERFVDYUc3TTduRTIxUWxFTHVUT3BXV0x2WHRNZFUwOGFHTld3cmF4cEM0V28wVHMxczdoWUx2WTQ0YWRWY25QYTRkS1d0MlBxRFNOZ2Q5bEVWeFMw?oc=5",
-      "fonte": "InfoMoney",
-      "data_publicacao": "16/08/2026",
-      "data_iso": "2026-08-16T07:00:00+00:00",
-      "categoria": "Combustíveis"
-    },
-    {
       "titulo": "Serviços financeiros viram aposta do varejo - Capital Aberto",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVXRxOTdKNm15YjZ0Y1Izd0RtODhDd0JyYVZhOGh2M1NtVDVyQ0gyQXhOT25YdG50TUJPMHgxajZ0Q09ubHdyNDNBUTRfYWpFcnNmY1RJVHpaMVNhdUdBd0liT2wyeFJTdkN1VEJwVUtYa1FNTmVXck1GUmRSVHBzNlEtdUpPUjNLWW5OV20xbzAzOFp4azF4STFjbmVUb2VoamtMbklER0NqalhDNWpBNWZ5eTN3b1pFb0tzQQ?oc=5",
       "fonte": "Capital Aberto",
@@ -578,20 +514,20 @@
       "categoria": "Eletrodomésticos"
     },
     {
-      "titulo": "Vendas no varejo do Brasil avançam 0,5% em junho, acima do esperado - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFB3eUU2R181UmRpTExtRWhwRHNyLXJ0STlGaGZ1bTJYX2hpSFlxR1NYaHplc1RwcUstRlBGaEgweGY5b3RubTdFZDBCc25VbGoyNmQwODFYcWRid2FYUEc2SVd6WV9WbG01cHg3Umw0V0U3Y3hIS2gySENjSW82bUY5U1BJclA5LVJvbTUzeTF0QWM5YUNMa3hQc3hPNkN0eURyM0Zn0gGrAUFVX3lxTE9wRDVpUUJCM09Tb2duOHptd2Z0RHdfVktCZFlfT1hvTkdIVlFuRGJRUGNjMTNxSDRka2R1aVcyU0FiYkdmRklBUDJMbjZET2pvZkppakVTVHN1Z0ZaVFItYnFueUFIbTJvVW9IeE9kMl9tcy1BYlBnY05vRlZFNzdfZWVkTGxiVHhyQ1M5OWxxLTFzdVpaMlFXS1p5WEtpSjlUbVNXTk9fbGVETQ?oc=5",
-      "fonte": "InfoMoney",
-      "data_publicacao": "13/08/2026",
-      "data_iso": "2026-08-13T07:00:00+00:00",
-      "categoria": "Supermercados"
-    },
-    {
       "titulo": "Vendas do varejo crescem 0,5% em junho, com impulso dos supermercados - UOL Economia",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVgyaVd6WWM5dXh3Y0sxMEZ2b0ttWWxxRG8tYW1VeGVuZlZTU2JNOTFDMEppQ1puN1prakFicW1CcHdvUFJlQWxDcVlkM21pZ0N0enJiTFBGelE1OW42a0tBUkJXZml4UHlLSHBzc1NOemRubVlRdDNtYUQyelQ3cGR4TQ?oc=5",
       "fonte": "UOL Economia",
       "data_publicacao": "13/08/2026",
       "data_iso": "2026-08-13T07:00:00+00:00",
       "categoria": "Papelaria"
+    },
+    {
+      "titulo": "Dona da Leroy Merlin acelera segunda rede no Brasil e avança sobre mercado de R$ 239 bilhões - Economic News Brasil",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkF2czdfWm5heWV4dnlIeUlLdVV2dXo5U1BXNTFSRFNnUUExRVJWTmwycmo2R2pvREdSRXdFQURzbkJSUWtXOVRIS2pSaDFMNjRXbGZ3cmFPMkljOUJJTTlnakZSOEo1Y2NBMmY5THRQNTNwS2lGbHFxb3RZN3ZfYXlXaHk4S3NfSnBKUHQ4MHNEWERSTVg3Qw?oc=5",
+      "fonte": "Economic News Brasil",
+      "data_publicacao": "11/08/2026",
+      "data_iso": "2026-08-11T07:00:00+00:00",
+      "categoria": "Construção"
     },
     {
       "titulo": "Efeito Lula: Brasil volta a vender mais livros e mercado editorial registra crescimento em 2026 - Revista Fórum",
@@ -672,14 +608,6 @@
       "data_publicacao": "23/07/2026",
       "data_iso": "2026-07-23T07:00:00+00:00",
       "categoria": "Papelaria"
-    },
-    {
-      "titulo": "Inflação de alimentos pesa e compromete desempenho de vendas do varejo em maio - Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOGhVZWgyNThkRm9CRzBkclpQYzdqS0xTbmhSZEN3bmdFMFQtNFZzd0lJUXZuY2o2NXZVb1Z2dkhIR1k4VlBpcXYwV1owdUk0MHNGV0NsUVFFU0d6YzJscThfU2JsSmo1ZUNCNzlDYW1nelJvTUpxNEl0OXNzZzRFOUxsQllBelF5bUNjbXRFX0NQX3FSX1J1TGUyUTEwOHh5NklTT3RTM2VIdmNPS3EtTUl3N3BSS0VCeVpNYzJPeVRaZ1BtbDRuVDI2OTZCblnSAd4BQVVfeXFMTl8tMG9PelJRdkd1M3BLQnRZSU90azYtT0N6eEhPN1dLWTRCWE83TW12Q3pmdW1Pd3JkdWJ0WjVCUDZzTXJmd2d4THhPc3BiUnJtcUtZQlN0VzI3OGprcEptR28xWHFzeEZsYXBRWVRuTTNGdUNxeHNnZ2lpYzY3VXcwUXJtWURyc2FTUlRfRFNrWEFqa285M2stVE5lWFVaRlQzdkVCNWFEcHdRZUxhcDdiRGlqbkthQ3FYNW00UXpIVXZ5S2JzWE9QcVNCdTJRdDF5MktOdE8xaGtmanNn?oc=5",
-      "fonte": "Valor Econômico",
-      "data_publicacao": "17/07/2026",
-      "data_iso": "2026-07-17T07:00:00+00:00",
-      "categoria": "Supermercados"
     },
     {
       "titulo": "Confiança do varejo volta a crescer em junho, puxada por moda e calçados - Portal do Comércio",
@@ -770,14 +698,6 @@
       "categoria": "Construção"
     },
     {
-      "titulo": "Ranking 2026 - Revista Anamaco",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON3RDWG4ycVpuU3hGQkUxb29oQWx1WUltczkyd0pQUlFZdU1TNDBPMnNmVVRHTGJQVU9XZHhLY2M3cGNrakVZT3ZSWDJVdEFkNTlaTzJmU09wMFZTMHZWZkZzWlFEUkc1Tmp1ZDdLVHNpUV9WMlU5ZmtQZWp2aDk0TklQcU0wT2lDZndMamhUbUFQU3BydWIxUFl1eHRIUzdHY2gzMFdIOGZpT3FnUGNQelNlMzlDd3RJ?oc=5",
-      "fonte": "Revista Anamaco",
-      "data_publicacao": "27/03/2026",
-      "data_iso": "2026-03-27T07:00:00+00:00",
-      "categoria": "Construção"
-    },
-    {
       "titulo": "Moda em 2026: transição tributária, isonomia nas importações e reforço de compliance pautam agenda do varejo, avalia a ABVTEX - Varejo S.A - Confederação Nacional de Dirigentes Lojistas",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2s3N0pTNUxKRVNiZkxUR2piZGo2VUtJT3dzbnM1WXBaQUxxVGZUSF9udDE5enJOb1BieldUZWdNcHhzUG9KMUxiQ1pKVU5rVjFNb3hDZWlfS09rVkd0M0RsNnMwRnR4cmo2bFVuYVBkdW5ELW9MTUMxdXVIbDVJRWM2NTQycTFGUmVqM1JPNTZMakhqazRpRndsdGVXWjdsRVFHR2NEdE40TW5KaVVZNTdrcFZab3lXVURFbDJBclBYcE92UXFPajhITVdvWVBJTm5FWXpMZ3BhN19hQk1JX1FERWVhREU?oc=5",
       "fonte": "Confederação Nacional de Dirigentes Lojistas",
@@ -810,5 +730,7 @@
       "categoria": "Moda"
     }
   ],
-  "erros": []
+  "erros": [
+    "RSS Supermercados indisponível (HTTPError)"
+  ]
 }
