@@ -1,22 +1,22 @@
 {
-  "coletado_em": "2026-12-31T02:48:19.731461+00:00",
+  "coletado_em": "2026-12-31T17:55:59.358649+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
       "venda": 5.6768,
-      "data": "30/12/2026",
-      "data_iso": "2026-12-30",
-      "variacao_pct": -0.051,
+      "data": "31/12/2026",
+      "data_iso": "2026-12-31",
+      "variacao_pct": 0.0,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
     },
     "EUR": {
       "codigo": "EUR",
-      "venda": 6.0288,
-      "data": "30/12/2026",
-      "data_iso": "2026-12-30",
-      "variacao_pct": -0.426,
+      "venda": 6.0106,
+      "data": "31/12/2026",
+      "data_iso": "2026-12-31",
+      "variacao_pct": -0.302,
       "fonte": "BCB / PTAX fechamento · venda",
       "url": "https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios",
       "preservado": false
@@ -98,12 +98,12 @@
       "data_iso": "2026-11-27T08:00:00+00:00"
     },
     {
-      "titulo": "O que pode acontecer com os FIIs depois das eleições? - Bora Investir",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd3FtTzdTd3hFQzRmNm5aczBaRUhPc0kzUTFuTzF4U0QyeDUwWVpmSUtCT1FvYTR1RnpZX3duWG5KdkRtdzR3V056TEUzTXlWbjIteThRSGtId2FyNGZMY1NOTzRKMjRBMmdrTkF5elYzLVEzbEk3bkZQay1lSmVvNVgzdFRHRzhUZ1o4c3RiNjkzWFZKcWExMVpSTkp3ZmxWU2VPMnFmSW1LbC12NTBtYXJaNms5Tm1RMDVJNXFKZ085WDN2MzRIUU5MUi05elcta0d0Q3RnZXdhQQ?oc=5",
-      "categoria": "FIIs",
-      "fonte": "Bora Investir",
-      "data_publicacao": "18/11/2026",
-      "data_iso": "2026-11-18T08:00:00+00:00"
+      "titulo": "Trump propõe novas tarifas contra Brasil e outras economias e coloca mercado agrícola global em alerta para 2027 - Portal do Agronegócio",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOVkpldkQ1RzZlWEc2ZDRSNjVmMEszZVBCenpRX0tzVFVDSFE4amU2Z0FSaEo3TjBGUzhnSmloN1E3VXlVSjNEdXhUUFgxZkkxQUVtYzExRWV4QmxjSWpCY083U2o1REJkVUVjMmRfd0FqblFiaVhJTG5PVEJHVF94Q1V1WWRkOTV6cUtXdmNUR0g5NlEyUC1VUktVb1VlVHNxTHBQRGhTQnFUS1BHYkE2aFNUeXVELTg0V2s3TW1oTFdBYVY1dkZ2QzRTVW5tV1NIbXpqblAzenhQdGxsSmtCSUkwTEItTHY0ZndidVlwN1N3MFBhV25qanF3WlZVUEdBc1BldTNuVlo4Y2RoZDIwZg?oc=5",
+      "categoria": "Commodities",
+      "fonte": "Portal do Agronegócio",
+      "data_publicacao": "26/11/2026",
+      "data_iso": "2026-11-26T08:00:00+00:00"
     },
     {
       "titulo": "Estrangeiros já respondem por um terço do volume negociado em FIIs na B3 - InfoMoney",
@@ -210,14 +210,6 @@
       "data_iso": "2026-09-25T07:00:00+00:00"
     },
     {
-      "titulo": "FIIs: TRXF11 e GGRC11 lideram liquidez em agosto na B3 - Suno - Investimentos Inteligentes",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb21NdEdBcEY1MU5hRjBBNkVQd2dkY1ZiWEF1MnZ4VGwzcmpZbUM4bC1Kb29ZRENfcXNjNk1HalBqZEtUTDIxLWlvRVZmYTJKN2hhanhzRXlNYUpOREE3Q1JwY1pzVFNFNlR0enFqTllESHhqdFZkSEptQlNsQVhfeWJFa0NIQUpfMWgzQjRzazPSAZYBQVVfeXFMUDBaS1Z0OUd1cXJ5NmJSbm8xY01ZdVAwT0hTdFFjY25yWGJhRm1nRmMwaHhudUdpd09qZnJJTk91VWRYU19kTzItaGxhc21wcUdzU0cxMWVnN1pQTkhLVi1mVmxHZ1ZHQXBWQURITFE0eEhtUmtsME9PVGZyYVMzLWxDYTNOdEpiSEZ1Z1poWk1UM2JZekpR?oc=5",
-      "categoria": "FIIs",
-      "fonte": "Suno - Investimentos Inteligentes",
-      "data_publicacao": "18/09/2026",
-      "data_iso": "2026-09-18T07:00:00+00:00"
-    },
-    {
       "titulo": "Commodities caem em bloco nesta 5ª; petróleo desaba e pressão chega a grãos, café, açúcar e algodão - Notícias Agrícolas",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRHBDUWN2TmRMemVId093VUhnV25kZURHazhqWFBqcER0NmpfNm9DN2RQaDRqQ1pWcjd5MHY5Ym9lVE9XU0JmVlBqTWxfSTVPMkp6N3VOWVBxbHNXRFZFLU50a2c4N3MzbmVaOUFmSmlCbFhpVzh1U0UtWjVYbFN3cnNobDBzTm1UZEN6OEdFOVJGLVZGTDlyYzNIWXRSdkRiMkl4WUZwSjJETE14WFpnOEk2VzFiR0tjbEhob1dwRm9Nb1M5YlBndEpzQXFMVU85TkxsR05lQVVIM2trRnc4Y0lhNFZTS012b2dDZ0pJUmlJYXdqV3N0N9IB_gFBVV95cUxQLWpacVhXZEozcTRZdWI4bHRKdE5JTy0wODg1eU5TUnlPcUJPQWtVSmpobEFFU2cwSWFwSGNsNXZ6eTZtQjFsQXYza2pHNlFkVEZ1cks5aDRSOHN3cHN2V1ZSVF9pcU51VDZsNHF1a0l2RVdodWdjeEwydy05bkJMUnltc005UE1GOVgzS1RkeENIRWlCenh1SGxxbHpRR0laaU1YbUx6dmhkdWZpQVEyLWZNTGc2eWhiOVBLNy0wYVlPb0FQdDBEbTd2dmlWcDZZWk1VbTFsSnF1c2VIUnM4Q21kN2pNc0UzWm1PNEZHSlZkVDhEOS16YVJieExmZw?oc=5",
       "categoria": "Commodities",
@@ -242,20 +234,12 @@
       "data_iso": "2026-08-19T07:00:00+00:00"
     },
     {
-      "titulo": "Mercados globais operam entre cautela e oportunidades; Ibovespa acompanha exterior, Selic a 14% e commodities sustentam o agronegócio - Portal do Agronegócio",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOQk1YRkExaE9rdUh2XzdNdnl2ODQzU21RVEhSOGpoSEJ4UGlXTFNDWHVNWnE2YW1HaXhTaWRESXFzSEU5SVhGa3phVVNMRG1LMlNPSXhER0RCVmxNSFdhVUt2MURBNlMweE11ZW9reXZvcEtyWERSRDhBMlVPNURQSGJFdzZwQUhtdUpWSFAzVEhCeVpZUlQwYlNzSHRObDY2QUNJQzh4RXZ5SGZDcFczRE8waGJKM0tHVF96SG5oOU1pZW9WTjgxZDdNSDZHWEg3R09CM1ZKWWJZaGNnN3huWjNwZ1N0X1VhMzVYeUpldmxUNXR1SE9FZFR5NHoxTnBKNmYtRWNicUxaLXUtYk5nOEotTmRkb2xkUmNoTkxWTXgxN0xkaHNva2JGY1kzekU?oc=5",
+      "titulo": "USDA eleva projeção de milho nos EUA com área colhida maior, mesmo com produtividade menor - BPMoney",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjIzREU0V2tFcnlKM2pXOGRSVHJpT3NpOWZyUEpzeF9ZS2xEa1lsWS1QVU43dkZvbEw4LTRBZ2Z4dHBRaTNpOE02elhYVFlBVjczNGlWVFJvSG1FUXBXZFZ2WHRUSkNCNjBXV3ItdzQ3cDNYanlkamhHcklEM3Nfa0lOcExwZmMxMUk1VE9faHJYTnRiZkdnWg?oc=5",
       "categoria": "Commodities",
-      "fonte": "Portal do Agronegócio",
-      "data_publicacao": "06/08/2026",
-      "data_iso": "2026-08-06T07:00:00+00:00"
-    },
-    {
-      "titulo": "Calendário dos FIIs em agosto: confira as datas e os dividendos do mês - ISTOÉ DINHEIRO",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU05LTWxkWlVlWE8zcGpvNGVYeGUxcktYN0NEZEVEQWtLQWQwNFRuWjVucm81dkdCVm91TUdjM2I3ZzdQVl9Rc1p0NEg5d1IyMnFCdmo2TDQ4Sm9YMGdYNTR6cjlyZi1QU0t3UjZlMldFdGlWcW5DejhIcXVBcWNldXJqVFlJNExiWmN5cUQxdTBVV01Cc3VpRmdjLVI3LUU?oc=5",
-      "categoria": "FIIs",
-      "fonte": "ISTOÉ DINHEIRO",
-      "data_publicacao": "04/08/2026",
-      "data_iso": "2026-08-04T07:00:00+00:00"
+      "fonte": "BPMoney",
+      "data_publicacao": "12/08/2026",
+      "data_iso": "2026-08-12T07:00:00+00:00"
     },
     {
       "titulo": "O que é uma commodity? - www.stonex.com",
@@ -298,6 +282,14 @@
       "data_iso": "2026-05-07T07:00:00+00:00"
     },
     {
+      "titulo": "Número de investidores em FIIs quase dobra em cinco anos; confira o perfil de quem investe - Bora Investir",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRVB0cDRuMy1CbnJhV1BFdTRVTU5JYjhGZDUtQndWUEpHV3UtcDhoRy11VUl1dlBERDN4V0x4X0IySG5ER01VOXFIekNSOGxISTJUUl9IaDlOY05QcEN5TEJVWmJTQ1BMVUpRbmZRZFVSVUNoUWRZOW14aFhmTU9EVzEtbklSRUQ5MFBXTTlvaGpJUTNCRlVGOFpZMkQ3NktGUUFlVEw4dHItNUhkYlpWQjUwbGEzZV9tSFpxM0lmMkxfa1BrMzJCR3FNN3RqLTdCbjhUR3hQeHVmY2RZUjJYc3NBV3FQczBMUWQwdUk1ZnprcnJiTWNBaGZyemJBQUF1b2NuSm01SUxpZjg?oc=5",
+      "categoria": "FIIs",
+      "fonte": "Bora Investir",
+      "data_publicacao": "30/04/2026",
+      "data_iso": "2026-04-30T07:00:00+00:00"
+    },
+    {
       "titulo": "Por que analistas estrangeiros indicam que Brasil vive 'momento de ouro' na economia - BBC",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOeTFwT3I2OGFvQXU4U1JsNnAyN1RBTUxtZ0xTLXZ3M0xyOGxaeUxmZWtBYXlVSWNfTVFUVHNsTkp5TUF1Z2dWZWdDNGNEc0FlUlVDY282SVEwdVRVNEgteExn0gFnQVVfeXFMT1JZbkJHaUNQME1NUU9WV0NvVy1FeEhsMWh0SWRPdVVUbFd5dzlIWG1zdkpTSDBiQVB1Yjh1S3FiajlLTzlGQThBQkVUaTVSWW5tQzRUUTZ4aXdvNmFWNXBNb0ZhRERrWQ?oc=5",
       "categoria": "Commodities",
@@ -306,20 +298,20 @@
       "data_iso": "2026-04-28T07:00:00+00:00"
     },
     {
+      "titulo": "Troca de cotas domina emissões de Fundos Imobiliários em 2025; entenda o impacto - Bora Investir",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPM2N4dEhFY3M4QmpjRElmdV8xNkdOTzBxaTNfRXBGdFU0bGlJY0pqMndSYmJaUXJoNXhEUnJBeFpWX0h6aGNmaG80Z2ZGLVo0TG1mZnFwRmlXZDJJMVdGWmFKanliX2tpdURyazlGcDRQOV9RRVNlUzJ1ak1FTW5DVDRWWFl4aDBac0VuUlBVVFZlanB3Q2NjNXp2cm01ckcxODRsNlQ1RDAyMFp3OEdQSXJhdWlONFRKWUFMSWtiZ3M1VjZ6amFNQTdKYlUybzBkV0VYd0xTYWhtdmM1NFNHU0xYbnlZaGZvQnZHRmlzRndVc05TRmYycHFUcnJ4UQ?oc=5",
+      "categoria": "FIIs",
+      "fonte": "Bora Investir",
+      "data_publicacao": "01/04/2026",
+      "data_iso": "2026-04-01T07:00:00+00:00"
+    },
+    {
       "titulo": "O cenário acionário do GPA (Companhia Brasileira de Distribuição) registrou uma mudança significativa nesta quinta-feira (12 de março de 2026). O investidor Silvio Tini de Araújo, por meio de sua holding Bonsucex, elevou sua parti",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Oek9yUGEyTmZpNWVyUjlDdEhQUndvMG1vYVNpekd3ZEhtdC1zVWpZVTRzZ3V1R1RuQzZlQUM5c2Yzek14R2xIQVBDQ2ktV3B5X1E?oc=5",
       "categoria": "Commodities",
       "fonte": "Instagram",
       "data_publicacao": "14/03/2026",
       "data_iso": "2026-03-14T07:00:00+00:00"
-    },
-    {
-      "titulo": "Entenda a relação comercial do Brasil com Irã e Oriente Médio em 6 gráficos - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWx2bWdMOWVHMjlJZEpRck1SMWRSblRHY09mUlpWX1ltQmJDWV9GZlFJRXNUNFBQd3J4OGJQUXFuRkpUQ2tpb2xTMS1GUHVqaVRTY1g2M1J4aWwxV1hTR2hKZjJaY1dYYTUwc3lJUVVITEhnZzBLSl96NUk4dXdqNHRULXdITE0zVTJFNlRwZVFsRUpCYlVQMVh4VnVOWjJGVmpiT3pVWDU5RVhaNGdERDN3NjZSQmRYRVY4eHhZQVFCUV9RdVAxeFBJaEltMkk?oc=5",
-      "categoria": "Commodities",
-      "fonte": "CNN Brasil",
-      "data_publicacao": "06/03/2026",
-      "data_iso": "2026-03-06T08:00:00+00:00"
     },
     {
       "titulo": "Como a guerra do Irã pode impactar os preços e a economia do Brasil - ISTOÉ DINHEIRO",
@@ -338,12 +330,12 @@
       "data_iso": "2026-03-03T08:00:00+00:00"
     },
     {
-      "titulo": "FIIs Atingem R$ 200 Bi e B3 Prepara Nova Fase com Derivativos - Forbes Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0JKNjJhNmlpT0czalZZZ3JXRThTWmJuekRMXzJwZHllNzUyTk5lMEk0SFdsaW5qcGVzdndqMzdhaTdwbDRtTy1ZbGNoOU1WWTlleFJ2LW1VZjMyblcxUngtdU00ZDh5RVJWV0VDdWQtNnpwWXJOc2VxUDNJSlg3dVo1UzNfMGo1bGUwaWRvV1p0aGtWWGdFVzlQREVtODVTdjJTNS1MdWNFdElicmRaV2lOYmhGNExSWXdIRzRKeE0?oc=5",
+      "titulo": "FIIs de papel dominam lista dos que mais se valorizaram em 2026 até agora. Veja os top 10 retornos - Bora Investir",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMGJFN0NhdDB4LXd1b1Z5ODF1TFFtcDVXbE5UTFhBN25HclllZW9YYW55bFJkMmxvcEI5MWZKeXBsazIwVG5zT05oSmxaTklycXVub09JcWtRdEl0dDVCaFd2TnN3UkxDLS02VndvSUdrdWVZRnRuV0NuN3l2WXV4UGJHd09aMU1VVzdVV0sycmN3VEQ2czRjZEJkZUNPaW04VWVsVzBoRHNaakVDZk91Y2lOMlJHaUNyLWx3LXhiTUNlSktKeWtMd0Fma1pwV2s0SEJfRnlpTTBwbmRSVmkyejZqZVEyQnVuU3ZBMVRpUC1mRk4zTDJTXzJfRlM2SlN1b3cxamc2dnI0bExEWkp4U1pxZHdkUQ?oc=5",
       "categoria": "FIIs",
-      "fonte": "Forbes Brasil",
-      "data_publicacao": "24/02/2026",
-      "data_iso": "2026-02-24T08:00:00+00:00"
+      "fonte": "Bora Investir",
+      "data_publicacao": "23/02/2026",
+      "data_iso": "2026-02-23T08:00:00+00:00"
     },
     {
       "titulo": "Ibovespa fecha dia em alta, com bancos e Vale; Petrobras cai com petróleo - InfoMoney",
@@ -352,6 +344,14 @@
       "fonte": "InfoMoney",
       "data_publicacao": "02/02/2026",
       "data_iso": "2026-02-02T08:00:00+00:00"
+    },
+    {
+      "titulo": "Mercado de fundos imobiliários (FIIs) atinge marca de 2,96 milhões de investidores em 2025 - Bora Investir",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUEdtTHBhcmZyWERVRUNMTEtid3FhdndzZDNjQi1DU2pBRkhYMFBiTlFKNmgyM2JVS0JSNDNhLVk4cU9vdWdOcWJvUGNncXRDSUpsR2d6ZDV6c0xOdENUVl9CSDJxb1ZCdzROZjgwbGl1RzNxMHFIRm5uUHZOeVBMSzdoTzViTGk0TkNPQ2RTUXRnRHhDZ1N4TWVaeklwcTlJaGNRRklxNEQ5Q2UySEs3TWdMc3VmaHprRXhjZDhLVl9VQzV4R3ZWSlNHaWxCTFY3MjBsOFVTVFhQTzRlcmRXYi1sd1R2M0dVNTN0NFozQVo5TmF3aGFjb2plaC1OOVBuOVpRRzBacVU?oc=5",
+      "categoria": "FIIs",
+      "fonte": "Bora Investir",
+      "data_publicacao": "21/01/2026",
+      "data_iso": "2026-01-21T08:00:00+00:00"
     },
     {
       "titulo": "Por que o yuan cresce, mas está longe de desbancar o dólar - DW.com",
@@ -419,6 +419,8 @@
     }
   ],
   "avisos": [
-    "PTAX CNY indisponível (ValueError)"
+    "PTAX CNY indisponível (ValueError)",
+    "RSS Ações indisponível (HTTPError)",
+    "RSS Câmbio indisponível (HTTPError)"
   ]
 }
