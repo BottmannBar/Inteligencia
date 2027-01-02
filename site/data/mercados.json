@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2027-01-02T02:43:12.081476+00:00",
+  "coletado_em": "2027-01-02T16:56:10.508003+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
@@ -34,6 +34,14 @@
   },
   "noticias": [
     {
+      "titulo": "Yuan chinês hoje: cotação do yuan chinês em tempo real - Remessa Online",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFdFN0bnZXVFlKUF9CZkh6b25vXzdLSGpzaUhHNEEyVGVvd25GUUMwVVlzdVZybkdsX1FoLWZzN09jNktLQWtuX2xmczlfS3RSTjQyT2RxOUNlR1MyLW53ZkhHM0RCcmpyMjJRaQ?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "Remessa Online",
+      "data_publicacao": "30/12/2026",
+      "data_iso": "2026-12-30T20:59:50+00:00"
+    },
+    {
       "titulo": "Dólar hoje: cotação do dólar em tempo real - Remessa Online",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jOTJvOVl5emRVbGhYY3NqQ1ZOeGliV0dBb1pCUGFjX2d5S2xNbWUtT2lFUlpVaE1SS1RGNHlXX3NHazJBTklPdkRGSmkyOU4xUFFqZGh5N2tqQ2ljcjJiUnYtVlI?oc=5",
       "categoria": "Câmbio",
@@ -42,28 +50,20 @@
       "data_iso": "2026-12-23T08:00:00+00:00"
     },
     {
-      "titulo": "Dividendos dos FIIs: confira os fundos que pagam nesta semana - Bora Investir",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNnE4UVVHZ3NwUzh3RmU3OUVsTVlmVWFyQ29rbFhNWTAtMWJ1OS1haTlmMWlKVFVqallNX21UU2dtTTBTcjhBZTJuTXZINXd4MDVPWW5kSjRrcDZNUFFjN3IzcGhyZDR6bVlfTDNpdFdOc3lBN0ptMXJONWRfeGVWOVBwdV9GWGRLSnFHbUtFSUpsd2ZtN2lCSHBNZmVCWFpRakc0dktCekJyTXhlRVMwbWR4bkJ1VHRGWjE5LUkyRldMbHFZY29ZNFpMSWU5Uko2U1pBYUxBN0Y2SmFHdGd6dk5qRHY?oc=5",
-      "categoria": "FIIs",
-      "fonte": "Bora Investir",
-      "data_publicacao": "21/12/2026",
-      "data_iso": "2026-12-21T08:00:00+00:00"
-    },
-    {
-      "titulo": "Moedas da Ásia: cotação de hoje frente ao real - Remessa Online",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ocFpNcHFueXpoYXJvZlplZ1dxbkx5cFNUNVoyRWNDNkUzMEJEM09JTnJlTjFKbFZKZmlqMkJsOVc0MGI3WWJTdmRORFlSdlc5LXl2UEdWOWVfQi1fNS1DRm5kem96Zw?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "Remessa Online",
-      "data_publicacao": "10/12/2026",
-      "data_iso": "2026-12-10T17:28:13+00:00"
-    },
-    {
       "titulo": "Ibovespa hoje: bolsa sobe 0,23% e encerra seis quedas após decisão do Fed - ADVFN",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMWpnRHdJZWs2ODMwNUZzanJTcHpCTlhlS3lqNzdZRUk4M0UzMU9rcTBaa3pmWXhzMTlVUjdqemJaZXpRcjBhR0dWbU9ZcFVYa2paQ1pHTHdJMU1wekphTVhHMnRfLXVwTGRra09yM0l3R1NtZG9rVWttam1wMlkwOWUtNThvSVVqT3RjTG9B?oc=5",
       "categoria": "Ações",
       "fonte": "ADVFN",
       "data_publicacao": "09/12/2026",
       "data_iso": "2026-12-09T08:00:00+00:00"
+    },
+    {
+      "titulo": "Queda da Bolsa acelera para 2%; bancos pressionam - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTTRIWmZrTTNLYnZ6enp6T3RUZTcxQWNSS3BaUVVBMWdtLXZBbDFMSHdKZFg4TG8wRUFONjE2NTR1QU1fenc5bFlhVUVOWEx6U3dnU0hMMDNTU3hydkJTVGpySURmSGF4VUJGOW9Ubko2WTRnbFNibUcyNnh1U0I4T3V1X1RrblVfZnhFYm5meUQ2bWJqaFFJbU5seDVJaXhQVzJKRk1n?oc=5",
+      "categoria": "Ações",
+      "fonte": "UOL Economia",
+      "data_publicacao": "01/12/2026",
+      "data_iso": "2026-12-01T08:00:00+00:00"
     },
     {
       "titulo": "Ibovespa de cara nova em 2027: veja as duas ações que podem entrar no principal índice da bolsa brasileira - Seu Dinheiro",
@@ -114,14 +114,6 @@
       "data_iso": "2026-11-17T08:00:00+00:00"
     },
     {
-      "titulo": "B3 anuncia nova metodologia com a inclusão de BDRs na Bolsa a partir de maio - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSk1UOG9Mc2pqU3dCc1NkdFA1TkVGaF9kTGJMTUkwOENBSmkxV2xhZlctMDBBRWFJUkhoOWdFbi1zbE5EY0pjLWRWU1JyZURTak9qZ1NXOHllT1hMVWRRVmVreDBZZjNBRmhyT29aUjA5T3VOUEdha2xZakp1MzAtalRKN0ZUeFlwV2ZOYnh6QTZIQkVoRDJTTHJuemVYZ2lyd18zaE1FdVdhX05yXzNObDY0QV9hUdIBuwFBVV95cUxQRXZFel9DalliZjJHOUJMVkZYTnNhQ3dCU0I0WDFnYzhaMVpRLUJqZTRIdXVmYVRZUGwzdHA0UG4zbnppRlVxX3k3STFpN000cmJmYmlWMU1xVVJYWjBxWExieDhMN2dYaEcwVkNmV0dqTFIxSTlEMjBrQVVBQTUwVkY1TXRVZV9SZ09tamNDTVdjclRoM1labVdrcU9jNE5pbm1EQldrdDU4STNjcWdTeFh6MzBENmNPd0c4?oc=5",
-      "categoria": "Ações",
-      "fonte": "InfoMoney",
-      "data_publicacao": "17/11/2026",
-      "data_iso": "2026-11-17T08:00:00+00:00"
-    },
-    {
       "titulo": "Empresas perdem R$ 948,8 bilhões em valor de mercado em uma semana - Poder360",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWNBMHhyVlJMTXVJM1JRNWtuN2QzMDEzYWdIekRfblRtcWphOW1HSFRWdXk3M18tWGgtQ2RCSnlGZVp4UmJIWFJYZGhuMnFBZHpFc1RWRm43dVd0Z3pGME1Mc0hlTnVPdjJYTnR3dU5VM3BiUU5PeDVfaU9tZU5ZZFBFbVhnMjZrQ3VoZnZ6SUxadVpUclRjMU9BMllzV25MVUZV?oc=5",
       "categoria": "Ações",
@@ -138,18 +130,18 @@
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
     {
-      "titulo": "Reeleição de Lula: Ibovespa derrete quase 14% e dólar tem maior oscilação desde janeiro de 1999 - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNm1GTjRzX3dVNVNnSUozbjV3ZHJKRWkwNXQydEp6dEE4eHAwV21NbW5xS201NWRLSnY0ZTAzdmFDdTI5YXVzWHVoRzNBTXZUdkRfdlNSSnFEUUlyeWxQUnl1Q0ZhU2FYRFY1ZXpiNXNGajhZYjFfdG9PZVdxSlVhbEJiSlpQbzZ4YXFZN3ZBUWdFSDNKd2k5U0V2d0FDeHhEZldHQnJOM291Mnl1YnY4ZmhpMEY3TGFEZXhFZnhOZmo4YUxMY0dPLU9JektmTzNyaDl30gHYAUFVX3lxTE90NWZqTG42dVhCWE5MVkg3d1lNeHdjckdRQ3llTnFLa3FfU3Z0Y2ZiS2VhNmJRbUNHWXBMdmN2ZmhhcndnUWllekxnb1FjcVVuVHBIYXNueWxiVWdJeVF4cjV6ZEtOX29PSlNyQXFFYUhkY0YzeGdvSmduY0hMWG1iZFJnei1jWlh5T0ZSVUUyWTdXWFlSb1U2bngxUjd6STFTV0pCeVlqR3lqNG9kWEJLSGhpN0ZmQS1HOUVPcEx1UllBUUNIUzBFTFd2VnNzZ1V2UU8xaUFidA?oc=5",
-      "categoria": "Ações",
-      "fonte": "Estadão",
-      "data_publicacao": "26/10/2026",
-      "data_iso": "2026-10-26T07:00:00+00:00"
-    },
-    {
       "titulo": "Bolsa perde R$ 734 bi com reeleição de Lula, quase o valor de uma Petrobras - Exame",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUmpGd1hhU05vR24zV0xncldfLVBSbThzc3NpZWlSc19ESU5TcUVWY0J0UGFuck9nelhTNnkwNzNNd3psZlRrazBSaVNuUkNubU5CWnN2YVQ0clpJek5TQlNOZFZncGRrcDRHU0NhRjdFT2prM0N2WE51Uy1LTjBzczdQem9ZM1N6Rk0tVzlESXNlRXJRWWxnWGFEemJqTUY4LThpSmgtT1pVMzda?oc=5",
       "categoria": "Ações",
       "fonte": "Exame",
+      "data_publicacao": "26/10/2026",
+      "data_iso": "2026-10-26T07:00:00+00:00"
+    },
+    {
+      "titulo": "Reeleição de Lula: Ibovespa derrete quase 14% e dólar tem maior oscilação desde janeiro de 1999 - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNm1GTjRzX3dVNVNnSUozbjV3ZHJKRWkwNXQydEp6dEE4eHAwV21NbW5xS201NWRLSnY0ZTAzdmFDdTI5YXVzWHVoRzNBTXZUdkRfdlNSSnFEUUlyeWxQUnl1Q0ZhU2FYRFY1ZXpiNXNGajhZYjFfdG9PZVdxSlVhbEJiSlpQbzZ4YXFZN3ZBUWdFSDNKd2k5U0V2d0FDeHhEZldHQnJOM291Mnl1YnY4ZmhpMEY3TGFEZXhFZnhOZmo4YUxMY0dPLU9JektmTzNyaDl30gHYAUFVX3lxTE90NWZqTG42dVhCWE5MVkg3d1lNeHdjckdRQ3llTnFLa3FfU3Z0Y2ZiS2VhNmJRbUNHWXBMdmN2ZmhhcndnUWllekxnb1FjcVVuVHBIYXNueWxiVWdJeVF4cjV6ZEtOX29PSlNyQXFFYUhkY0YzeGdvSmduY0hMWG1iZFJnei1jWlh5T0ZSVUUyWTdXWFlSb1U2bngxUjd6STFTV0pCeVlqR3lqNG9kWEJLSGhpN0ZmQS1HOUVPcEx1UllBUUNIUzBFTFd2VnNzZ1V2UU8xaUFidA?oc=5",
+      "categoria": "Ações",
+      "fonte": "Estadão",
       "data_publicacao": "26/10/2026",
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
@@ -198,14 +190,6 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb21NdEdBcEY1MU5hRjBBNkVQd2dkY1ZiWEF1MnZ4VGwzcmpZbUM4bC1Kb29ZRENfcXNjNk1HalBqZEtUTDIxLWlvRVZmYTJKN2hhanhzRXlNYUpOREE3Q1JwY1pzVFNFNlR0enFqTllESHhqdFZkSEptQlNsQVhfeWJFa0NIQUpfMWgzQjRzazPSAZYBQVVfeXFMUDBaS1Z0OUd1cXJ5NmJSbm8xY01ZdVAwT0hTdFFjY25yWGJhRm1nRmMwaHhudUdpd09qZnJJTk91VWRYU19kTzItaGxhc21wcUdzU0cxMWVnN1pQTkhLVi1mVmxHZ1ZHQXBWQURITFE0eEhtUmtsME9PVGZyYVMzLWxDYTNOdEpiSEZ1Z1poWk1UM2JZekpR?oc=5",
       "categoria": "FIIs",
       "fonte": "Suno - Investimentos Inteligentes",
-      "data_publicacao": "18/09/2026",
-      "data_iso": "2026-09-18T07:00:00+00:00"
-    },
-    {
-      "titulo": "FIIs chegam a 3,3 milhões de investidores na B3 - Fiis",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ3JpVVpUX05IdXdkeVBEb01aRHlnc1ZMWmtpc2JScnh3bEloVmFhYmkxN1RlYkdPTldLTGd6MlRhRXN2ZUI1OVIwMzV0RUlXemFodnBlTUMtQ1BCbTduLTB1WlgxZm4wNHVYb2JDMXFtZEZ3dUQ2WElDc1FBRzZGMXl0Szd4cVA4SU53Z2tOaDI0OFd0Rkhicl80dGlIM00?oc=5",
-      "categoria": "FIIs",
-      "fonte": "Fiis",
       "data_publicacao": "18/09/2026",
       "data_iso": "2026-09-18T07:00:00+00:00"
     },
@@ -306,6 +290,14 @@
       "data_iso": "2026-05-07T07:00:00+00:00"
     },
     {
+      "titulo": "Número de investidores em FIIs quase dobra em cinco anos; confira o perfil de quem investe - Bora Investir",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRVB0cDRuMy1CbnJhV1BFdTRVTU5JYjhGZDUtQndWUEpHV3UtcDhoRy11VUl1dlBERDN4V0x4X0IySG5ER01VOXFIekNSOGxISTJUUl9IaDlOY05QcEN5TEJVWmJTQ1BMVUpRbmZRZFVSVUNoUWRZOW14aFhmTU9EVzEtbklSRUQ5MFBXTTlvaGpJUTNCRlVGOFpZMkQ3NktGUUFlVEw4dHItNUhkYlpWQjUwbGEzZV9tSFpxM0lmMkxfa1BrMzJCR3FNN3RqLTdCbjhUR3hQeHVmY2RZUjJYc3NBV3FQczBMUWQwdUk1ZnprcnJiTWNBaGZyemJBQUF1b2NuSm01SUxpZjg?oc=5",
+      "categoria": "FIIs",
+      "fonte": "Bora Investir",
+      "data_publicacao": "30/04/2026",
+      "data_iso": "2026-04-30T07:00:00+00:00"
+    },
+    {
       "titulo": "Por que analistas estrangeiros indicam que Brasil vive 'momento de ouro' na economia - BBC",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOeTFwT3I2OGFvQXU4U1JsNnAyN1RBTUxtZ0xTLXZ3M0xyOGxaeUxmZWtBYXlVSWNfTVFUVHNsTkp5TUF1Z2dWZWdDNGNEc0FlUlVDY282SVEwdVRVNEgteExn0gFnQVVfeXFMT1JZbkJHaUNQME1NUU9WV0NvVy1FeEhsMWh0SWRPdVVUbFd5dzlIWG1zdkpTSDBiQVB1Yjh1S3FiajlLTzlGQThBQkVUaTVSWW5tQzRUUTZ4aXdvNmFWNXBNb0ZhRERrWQ?oc=5",
       "categoria": "Commodities",
@@ -338,6 +330,22 @@
       "data_iso": "2026-03-03T08:00:00+00:00"
     },
     {
+      "titulo": "FIIs Atingem R$ 200 Bi e B3 Prepara Nova Fase com Derivativos - Forbes Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0JKNjJhNmlpT0czalZZZ3JXRThTWmJuekRMXzJwZHllNzUyTk5lMEk0SFdsaW5qcGVzdndqMzdhaTdwbDRtTy1ZbGNoOU1WWTlleFJ2LW1VZjMyblcxUngtdU00ZDh5RVJWV0VDdWQtNnpwWXJOc2VxUDNJSlg3dVo1UzNfMGo1bGUwaWRvV1p0aGtWWGdFVzlQREVtODVTdjJTNS1MdWNFdElicmRaV2lOYmhGNExSWXdIRzRKeE0?oc=5",
+      "categoria": "FIIs",
+      "fonte": "Forbes Brasil",
+      "data_publicacao": "24/02/2026",
+      "data_iso": "2026-02-24T08:00:00+00:00"
+    },
+    {
+      "titulo": "A nova corrida do ouro e a \"desdolarização\" do Brasil - O POVO",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdVpULWx2bTBLbEpDRk1veEhTX19nbFlqWVdrNjBLSTQ5NHRpcU5YUGo0MTU5YUZ5Unhzam51TmF6RzZWODRXZ2FaTEdyLVNpZG1oODkwZlJoT2hZNFRQMlB3NzNEdnJ3RW1ZV0ZkczA2dW4wY3V1dHp5MHk4ekRNd3AyY2NrVi1GV1l2aE5WaF82Yzltd0FIM0RvZi1VSnloSG5VZkZfeTBLZnRjdEM5dUZvOEg1RVJBMHA3TFZ1OE1Xdw?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "O POVO",
+      "data_publicacao": "08/02/2026",
+      "data_iso": "2026-02-08T08:00:00+00:00"
+    },
+    {
       "titulo": "Ibovespa fecha dia em alta, com bancos e Vale; Petrobras cai com petróleo - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSE9lUXZ5UVI2akl2ejJMbXF5M0RDQTZoMThkakd1RjlRRl94OUZGZlZaUXdtU1hzWFpaRkw4dktodXh0Tkh0QnVEeFBNRm50SVdzSHBvZi1na2FOTVItR1plczZFTXhfTnBuOWtVbkt2dzI4NUNLd3IyTWJVQ3IwVHlncXRVWGJITzlma1d6Zw?oc=5",
       "categoria": "Commodities",
@@ -346,20 +354,12 @@
       "data_iso": "2026-02-02T08:00:00+00:00"
     },
     {
-      "titulo": "Por que o yuan cresce, mas está longe de desbancar o dólar - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYU9RcG04X0hkOHowZFpkZkptc25rajFqOWZKdFNNYURLUFljRGJQTGRSWHZWeHhoZFh1YXQxT2hwa0gteUlhSmZDeGZYTS1VZjhCc1k1MG1KR2daUElzYWtENlZ5aWFJc3NjOGI3TTFjMHduQzNwd3BTc1RLbUFDMHpqZGRuekswbDNOOHE5RzZkUExIV1AwNHRCdGFnTGRGZGEydTF3c0JWa0E3MnfSAa4BQVVfeXFMTVdaZi1vS1l4ZDB1NTJKdktIWHZPdGtudEM4MFJnNFFPelFJY043TGRGU3NJUEJpcmhtS2VoUTJPWlkyMWZGUEtpeWstOU1lT2tmVDFHY04teW85c0psdVlma2VpdGxrb3diWFlQSFFxSE9vbGxMWU1ha1ZXbWxwYUtFWlY0b3BvYllIeWpVSmRpRFhRMmI3OWZSeHFCR1h6SThOUlhIX2lOeXMwTUd3?oc=5",
+      "titulo": "Por que o yuan cresce, mas ainda está longe de desbancar o dólar - G1",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY183YnZEX2cxYW13Uy1VVFgwSlpBTXBXVE85VEtYMzBaRW9Ucmt2MXdpSEFlMUthX0lBZ21mTUJmVHFaQlhGRDFFVUNZUUdHU29iVFpTeGNfUXdtN3ZVNXllTVZyTkxpbHI5UmpXZk91c1Z2TjZSWExDRDgtM3JFMzYtc1IxakxDblowXzZKanRmMlRRZWRyNUZpa3RLMmdBc1ZBc1FpR09wcWc0UHBxaUVxMFBmRWl1aGfSAcgBQVVfeXFMUDBsMXlkVThZTHFIV2ZmUmdmVURMcWRJQ01kVzgzU1VqSkpQX0ZMSmFzdDkxd2hGOC1ROG04WUhxNmdsczk1VVJrLW1lSW5CbnhINUlobTZPeFNLTTFNUk1Rd004OC1oYldiWGN0VmJrY3dvTC1Sanh3V2sxTHFPTlVwaHQzTWhzNGp2T1BIQi1kMlZ5U1Qwc0tUQTY5UG4xRm42WGRTdmkzU0ZCSHl6SDJLRlJqb1ZDTVhLT1NMVU9lNmRsLVAyUlo?oc=5",
       "categoria": "Câmbio",
-      "fonte": "DW.com",
-      "data_publicacao": "08/11/2025",
-      "data_iso": "2025-11-08T08:00:00+00:00"
-    },
-    {
-      "titulo": "Moeda da China já é a 4ª mais usada no mundo: veja o que isso tem a ver com ideias de Lula para o Brics - O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNc0ZrMFFUTXJHM3ItdzV4QjUxLVFQZnF2S2tJVzgxa3oyeThlRTMyQjhVV19rZ05sSFQ4WXl6dFdSam5MLUpsQzk3c0ZvNmg5aTVfeHhMajQxUk1Ea0FINkhnNVFBcEhjTWlBUWM4aDVtOV9RWnBCV2RJZFpQZHFpMDhqcjFZZEltNk1MNE5qaU1BN19uZk4xOGItT2lLVWtab2xISndRZWNneGtJVndwMXczTjE1a01fSXdCN3NCQVkzeFdocEZHREVoT01VMzhjeUVKRkdrZWFyaXc1Z05rQU5ib2VMSlF3SWJ4MHd4b1ZCaG_SAYICQVVfeXFMT1JNUXBQYUxtazZZMlBJYXlHRHdaeGozc1BzdmNsRkJ6VTF4eVBlNFFzUjJRX2tEUkJvVmRIc1J4UXItOS1NTVFxa0ZDdTRmVDNTSnBqWWlzMlE1Wkg4endUUFhURHAzcFhYR053RUFPeFl2d3R1QXRqTXJLRk5UQWxDTW90cFdMS3B5NEVBV3lwTDhaVUJPMklzcWROeE0wMHBqYmhvZzc3Smxzdk03TXJaTnlwcTVROU5rWGZHMUtmSHdDWWI3amJzYTUyczlSWWZ4ZzdSRHVFSEVINDBrWTEwY3VJY1REOVh2ZDh0MjZKTExCOXJvVDJ0SXpNR0ZHNm53?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "O GLOBO",
-      "data_publicacao": "13/05/2025",
-      "data_iso": "2025-05-13T07:00:00+00:00"
+      "fonte": "G1",
+      "data_publicacao": "10/11/2025",
+      "data_iso": "2025-11-10T08:00:00+00:00"
     },
     {
       "titulo": "Dólar enfraquece frente às principais moedas em 2025 - Poder360",
@@ -410,12 +410,12 @@
       "data_iso": "2019-08-05T07:00:00+00:00"
     },
     {
-      "titulo": "Cotações: Câmbio, conversor de moedas, bolsas e índices - UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BU2JRak84Nm5Gak5neXNzRU93cHVBMVVGMk9TMHNXMW40U3BYV21OYWtHX2RIcDMxYmhhV29iMzF4UzNoNnBNWHAyUVdCUQ?oc=5",
+      "titulo": "Dólar Comercial: Cotação de Hoje, Gráficos e tabelas - UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Rd0ZoR0dwUFFCTjdUZUk0NjMxNWQtSlhqSTRHeEdGaHFYSzd3YWJLMlNUR04tT180T3hsNnd6TUFOZ21pazZwTHVYeE0ySkh6LTN1RnRaRQ?oc=5",
       "categoria": "Câmbio",
       "fonte": "UOL Economia",
-      "data_publicacao": "30/08/2016",
-      "data_iso": "2016-08-30T23:42:51+00:00"
+      "data_publicacao": "24/08/2016",
+      "data_iso": "2016-08-24T11:05:05+00:00"
     }
   ],
   "avisos": [
