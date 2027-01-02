@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2027-01-01T18:16:28.721999+00:00",
+  "coletado_em": "2027-01-02T02:43:12.081476+00:00",
   "cambio": {
     "USD": {
       "codigo": "USD",
@@ -56,14 +56,6 @@
       "fonte": "Remessa Online",
       "data_publicacao": "10/12/2026",
       "data_iso": "2026-12-10T17:28:13+00:00"
-    },
-    {
-      "titulo": "Dólar de Hong Kong hoje: cotação em tempo real - Remessa Online",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82RE0zaDFZOXNNMHVSOE9jNVlhMmEzYXVrSlFaTEdPMlNRblBPVjhZSU1FczR2OE9xREtIektyY2daOHRfRlBBOVhzbDFyV2I3S25vdDZQUjZJU04yZjBzV1JSeWNHTFRhQU1tcG8zUmdOM21ERHc?oc=5",
-      "categoria": "Câmbio",
-      "fonte": "Remessa Online",
-      "data_publicacao": "10/12/2026",
-      "data_iso": "2026-12-10T16:08:08+00:00"
     },
     {
       "titulo": "Ibovespa hoje: bolsa sobe 0,23% e encerra seis quedas após decisão do Fed - ADVFN",
@@ -146,18 +138,18 @@
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
     {
-      "titulo": "Bolsa perde R$ 734 bi com reeleição de Lula, quase o valor de uma Petrobras - Exame",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUmpGd1hhU05vR24zV0xncldfLVBSbThzc3NpZWlSc19ESU5TcUVWY0J0UGFuck9nelhTNnkwNzNNd3psZlRrazBSaVNuUkNubU5CWnN2YVQ0clpJek5TQlNOZFZncGRrcDRHU0NhRjdFT2prM0N2WE51Uy1LTjBzczdQem9ZM1N6Rk0tVzlESXNlRXJRWWxnWGFEemJqTUY4LThpSmgtT1pVMzda?oc=5",
-      "categoria": "Ações",
-      "fonte": "Exame",
-      "data_publicacao": "26/10/2026",
-      "data_iso": "2026-10-26T07:00:00+00:00"
-    },
-    {
       "titulo": "Reeleição de Lula: Ibovespa derrete quase 14% e dólar tem maior oscilação desde janeiro de 1999 - Estadão",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNm1GTjRzX3dVNVNnSUozbjV3ZHJKRWkwNXQydEp6dEE4eHAwV21NbW5xS201NWRLSnY0ZTAzdmFDdTI5YXVzWHVoRzNBTXZUdkRfdlNSSnFEUUlyeWxQUnl1Q0ZhU2FYRFY1ZXpiNXNGajhZYjFfdG9PZVdxSlVhbEJiSlpQbzZ4YXFZN3ZBUWdFSDNKd2k5U0V2d0FDeHhEZldHQnJOM291Mnl1YnY4ZmhpMEY3TGFEZXhFZnhOZmo4YUxMY0dPLU9JektmTzNyaDl30gHYAUFVX3lxTE90NWZqTG42dVhCWE5MVkg3d1lNeHdjckdRQ3llTnFLa3FfU3Z0Y2ZiS2VhNmJRbUNHWXBMdmN2ZmhhcndnUWllekxnb1FjcVVuVHBIYXNueWxiVWdJeVF4cjV6ZEtOX29PSlNyQXFFYUhkY0YzeGdvSmduY0hMWG1iZFJnei1jWlh5T0ZSVUUyWTdXWFlSb1U2bngxUjd6STFTV0pCeVlqR3lqNG9kWEJLSGhpN0ZmQS1HOUVPcEx1UllBUUNIUzBFTFd2VnNzZ1V2UU8xaUFidA?oc=5",
       "categoria": "Ações",
       "fonte": "Estadão",
+      "data_publicacao": "26/10/2026",
+      "data_iso": "2026-10-26T07:00:00+00:00"
+    },
+    {
+      "titulo": "Bolsa perde R$ 734 bi com reeleição de Lula, quase o valor de uma Petrobras - Exame",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUmpGd1hhU05vR24zV0xncldfLVBSbThzc3NpZWlSc19ESU5TcUVWY0J0UGFuck9nelhTNnkwNzNNd3psZlRrazBSaVNuUkNubU5CWnN2YVQ0clpJek5TQlNOZFZncGRrcDRHU0NhRjdFT2prM0N2WE51Uy1LTjBzczdQem9ZM1N6Rk0tVzlESXNlRXJRWWxnWGFEemJqTUY4LThpSmgtT1pVMzda?oc=5",
+      "categoria": "Ações",
+      "fonte": "Exame",
       "data_publicacao": "26/10/2026",
       "data_iso": "2026-10-26T07:00:00+00:00"
     },
@@ -346,12 +338,12 @@
       "data_iso": "2026-03-03T08:00:00+00:00"
     },
     {
-      "titulo": "Quais setores e ativos brasileiros podem ser afetados pelo conflito entre EUA e Irã? - InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZVl2VnBNTWs3cGs4VWxyRWZsUU9PNUhlWDczUXNXbjFsc1Vna09EY2czVUxDRGFDTkNtWTR4R3Y4NWpVU2tkazRfRFNoVFRpZHpLbDF4cXZSX09rbm8xdHpBNnVPdXJrSm43Mi1IMk9BWEtsM0FWZm5TYVh4QXpDeHdtVFFNTktNR0haY3BBbEh1SHZEMlRjVjV0V1hwTFVBc3U0NmtTMUpPNjJaV1VJdjJPbDc3d9IBuwFBVV95cUxNbUQzTzViYTJ6NlRFeExOdFQ3bmpFM0ZLa2hMaGxicW1wMkkxWHpzd2EwWHFaeFpvT0E1RFdieFBFUFRMMUU2TnZ6cEszOEpIRk1FOGRzdlRoMHplTXZ5ZENsMVUxOEg5SEV0MDJRQ1lCckE4N3dzMnNRZERwTFRBeWpqbi1sQS0tbDF3ZFRVNDNUcktFZ2Y5LTNVWHo0WFVlZG1OZURveXBqdU16VXFFUGhYYkttb2dPd2dr?oc=5",
+      "titulo": "Ibovespa fecha dia em alta, com bancos e Vale; Petrobras cai com petróleo - InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSE9lUXZ5UVI2akl2ejJMbXF5M0RDQTZoMThkakd1RjlRRl94OUZGZlZaUXdtU1hzWFpaRkw4dktodXh0Tkh0QnVEeFBNRm50SVdzSHBvZi1na2FOTVItR1plczZFTXhfTnBuOWtVbkt2dzI4NUNLd3IyTWJVQ3IwVHlncXRVWGJITzlma1d6Zw?oc=5",
       "categoria": "Commodities",
       "fonte": "InfoMoney",
-      "data_publicacao": "02/03/2026",
-      "data_iso": "2026-03-02T08:00:00+00:00"
+      "data_publicacao": "02/02/2026",
+      "data_iso": "2026-02-02T08:00:00+00:00"
     },
     {
       "titulo": "Por que o yuan cresce, mas está longe de desbancar o dólar - DW.com",
@@ -408,6 +400,14 @@
       "fonte": "InfoMoney",
       "data_publicacao": "07/06/2023",
       "data_iso": "2023-06-07T07:00:00+00:00"
+    },
+    {
+      "titulo": "China desafia Trump, afunda o yuan e desencadeia o medo de guerra cambial - El País Brasil",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQjRnem5MX2ZRNk03eVNPcjBCWE8zTnRqdHZkU3NXcHlEdFliemlzb3BWb3pUZEkyZkR1aUFONC1mQVFpRXdjTlBSSnRhSmNVcVVXUVhSMDdrOWRvemNKVHZ3b2oxVjFhbkZWalM4YzZycW9hTEpWX2dMUk9LbVlHatIBlAFBVV95cUxQRXVodUY3NVQyclhOQmNsQVNOaHplMjlUaG9tcFlPOW9PeW1JVTdmMThaUTVDMmYyR3hhM3FqazRRV0pTTWJ2cXZ1T2hfSEs3Q3Nlem5EQXpQMUFVWmc1VlZkOW93YWczdV9YYTVialhvTFZpTl92UURPeF91WXM1OWlfZnpjMWxCWGdtYzQwYnJmN2pp?oc=5",
+      "categoria": "Câmbio",
+      "fonte": "El País Brasil",
+      "data_publicacao": "05/08/2019",
+      "data_iso": "2019-08-05T07:00:00+00:00"
     },
     {
       "titulo": "Cotações: Câmbio, conversor de moedas, bolsas e índices - UOL Economia",
